@@ -1,6 +1,6 @@
 # Games
 
-493 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+496 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -77,6 +77,7 @@
 | [Self-laying rail minecart mod](https://x.com/0xJarvi/status/2109776982200508771) | Opus 5.5 | [@0xJarvi](https://x.com/0xJarvi) | 0:54 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109776982200508771) |
 | [Voxel Dynasty Warriors style hack-and-slash](https://x.com/BubuStd/status/2102991290568954264) | Opus 5.5 | [@BubuStd](https://x.com/BubuStd) | 0:19 | — |
 | [Game Boy Pokemon-themed TV home screen](https://x.com/robbietilton/status/2111936458923851923) | Opus 5.5 | [@robbietilton](https://x.com/robbietilton) | 0:51 | — |
+| [AI-built MMORPG world in Unreal Engine](https://x.com/Stefan_3D_AI/status/2126307553269469189) | Opus 5.5 | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | 0:34 | — |
 | [Genshin-style game attempt](https://x.com/IHayato/status/2103043212869026013) | Opus 5.5 | [@IHayato](https://x.com/IHayato) | 1:09 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103043212869026013) |
 | [Halloween-themed mini game collection](https://x.com/YukaHara1019/status/2103881981985698252) | Opus 5.5 | [@YukaHara1019](https://x.com/YukaHara1019) | 3:03 | — |
 | [Browser-based basketball game demo](https://x.com/genex_games/status/2102695292113981770) | Opus 5.5 | [@genex_games](https://x.com/genex_games) | 0:29 | — |
@@ -311,6 +312,7 @@
 | [Zero-gravity movement shooter](https://x.com/0xPBIT/status/2106048668826546247) | Opus 5.5 | [@0xPBIT](https://x.com/0xPBIT) | 1:28 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106048668826546247) |
 | [Original Three.js Game Built in 24 Hours](https://x.com/midn1ghtexigent/status/2118836711480508631) | Opus 5.5 | [@midn1ghtexigent](https://x.com/midn1ghtexigent) | 0:30 | — |
 | [Platformer with generated sprites and animations](https://x.com/asynkimo/status/2115422615439392937) | Opus 5.5 | [@asynkimo](https://x.com/asynkimo) | 0:12 | — |
+| [3D game built with AI coding and meshes](https://x.com/Pumpnasterr/status/2126309843879305353) | Opus 5.5 | [@Pumpnasterr](https://x.com/Pumpnasterr) | 1:07 | — |
 | [Realistic snow scene game build](https://x.com/jumperz/status/2102486361068425247) | Opus 5.5 | [@jumperz](https://x.com/jumperz) | 2:01 | — |
 | [Card game direction redesign for a Steam festival](https://x.com/ShadeLurk/status/2102626930977870238) | Opus 5.5 | [@ShadeLurk](https://x.com/ShadeLurk) | 0:31 | — |
 | [Real-world business tycoon game](https://x.com/alexcooldev/status/2114379700802076753) | Opus 5.5 / Sonnet 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 4:11 | — |
@@ -346,6 +348,7 @@
 | [Kong Royale multiplayer battle royale](https://x.com/_MaxBlade/status/2111164202891059422) | Opus 5.5 | [@_MaxBlade](https://x.com/_MaxBlade) | 1:12 | — |
 | [Battle royale game prototype](https://x.com/ruku_practice/status/2103099638517813292) | Opus 5.5 | [@ruku_practice](https://x.com/ruku_practice) | 0:49 | — |
 | [Transformer combat browser game](https://x.com/scottstts/status/2103848386910683142) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 4:51 | — |
+| [1:1 scale San Francisco city game flythrough](https://x.com/ziwenxu_/status/2126465601811911023) | Opus 5.5 | [@ziwenxu_](https://x.com/ziwenxu_) | 8:21 | — |
 | [3D arcade shooter built with Higgsfield](https://x.com/higgsfield_ai/status/2102856698595807273) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:25 | — |
 | [Tyre Runner rolling tire game](https://x.com/oguzthedev/status/2113274109354520936) | Opus 5.5 | [@oguzthedev](https://x.com/oguzthedev) | 0:20 | — |
 | [Mini open-world driving game](https://x.com/Emremorkoc/status/2113375394929824221) | Opus 5.5 | [@Emremorkoc](https://x.com/Emremorkoc) | 3:18 | — |

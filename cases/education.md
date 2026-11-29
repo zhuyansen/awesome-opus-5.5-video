@@ -1,6 +1,6 @@
 # Explainers & education
 
-244 works, 61 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+245 works, 61 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -82,6 +82,7 @@
 | [Recursion explainer with shifting video styles](https://x.com/emollick/status/2103688362960019567) | Opus 5.5 | [@emollick](https://x.com/emollick) | 1:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103688362960019567) |
 | [Diffusion model diagram explainer](https://x.com/DotCSV/status/2102810407928819866) | Opus 5.5 | [@DotCSV](https://x.com/DotCSV) | 0:21 | — |
 | [Children's English learning animation](https://x.com/linxiaobei888/status/2120050837347258451) | Opus 5.5 | [@linxiaobei888](https://x.com/linxiaobei888) | 2:19 | — |
+| [Lumbar spine kinematics biomechanics animation](https://x.com/thegreatest_sv/status/2126385819086729300) | Opus 5.5 | [@thegreatest_sv](https://x.com/thegreatest_sv) | 0:25 | — |
 | [Animated pelican explains a shell command](https://x.com/goodside/status/2103149526244618682) | Opus 5.5 | [@goodside](https://x.com/goodside) | 0:30 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103149526244618682) |
 | [Infographic explainer animation](https://x.com/treyscalez/status/2117602113509294520) | Opus 5.5 | [@treyscalez](https://x.com/treyscalez) | 1:02 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117602113509294520) |
 | [Documentary on why people move to cities](https://x.com/JorgeGalindo/status/2103811849129234909) | Opus 5.5 | [@JorgeGalindo](https://x.com/JorgeGalindo) | 32:47 | — |

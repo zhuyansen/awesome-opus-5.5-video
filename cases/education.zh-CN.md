@@ -1,6 +1,6 @@
 # 科普讲解
 
-共 244 个作品，其中 61 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 245 个作品，其中 61 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -82,6 +82,7 @@
 | [风格多变的递归讲解视频](https://x.com/emollick/status/2103688362960019567) | Opus 5.5 | [@emollick](https://x.com/emollick) | 1:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103688362960019567) |
 | [扩散模型原理图解](https://x.com/DotCSV/status/2102810407928819866) | Opus 5.5 | [@DotCSV](https://x.com/DotCSV) | 0:21 | — |
 | [儿童英语启蒙动画](https://x.com/linxiaobei888/status/2120050837347258451) | Opus 5.5 | [@linxiaobei888](https://x.com/linxiaobei888) | 2:19 | — |
+| [腰椎生物力学运动动画](https://x.com/thegreatest_sv/status/2126385819086729300) | Opus 5.5 | [@thegreatest_sv](https://x.com/thegreatest_sv) | 0:25 | — |
 | [动画鹈鹕讲解Shell命令](https://x.com/goodside/status/2103149526244618682) | Opus 5.5 | [@goodside](https://x.com/goodside) | 0:30 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103149526244618682) |
 | [信息图解说动画](https://x.com/treyscalez/status/2117602113509294520) | Opus 5.5 | [@treyscalez](https://x.com/treyscalez) | 1:02 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2117602113509294520) |
 | [城市化经济学纪录片](https://x.com/JorgeGalindo/status/2103811849129234909) | Opus 5.5 | [@JorgeGalindo](https://x.com/JorgeGalindo) | 32:47 | — |

@@ -1,6 +1,6 @@
 # Music, editing & production
 
-205 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+206 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -169,6 +169,7 @@
 | [AI-edited short-form video](https://x.com/stevenvan_/status/2118799847293608416) | Opus 5.5 | [@stevenvan_](https://x.com/stevenvan_) | 0:56 | — |
 | [Natural-sounding AI video with TTS voice](https://x.com/unikoukokun/status/2103725637466984759) | Opus 5.5 | [@unikoukokun](https://x.com/unikoukokun) | 2:32 | — |
 | [Fully AI-produced song and music video](https://x.com/Awed_Urshy/status/2102757113227624920) | Opus 5.5 | [@Awed_Urshy](https://x.com/Awed_Urshy) | 2:21 | — |
+| [One-click 3D animated short](https://x.com/whothefukboris/status/2126310824922710094) | Opus 5.5 | [@whothefukboris](https://x.com/whothefukboris) | 0:55 | — |
 | [Vectorize raster illustration to Illustrator file](https://x.com/higgsfield_ai/status/2103519324531298783) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:09 | — |
 | [After Effects animated graph compositions](https://x.com/eback_4u/status/2119303823185612826) | Opus 5.5 | [@eback_4u](https://x.com/eback_4u) | 0:11 | — |
 | [Auto-annotated baseball broadcast clip](https://x.com/SamEhrlich/status/2105756189934141646) | Opus 5.5 | [@SamEhrlich](https://x.com/SamEhrlich) | 0:07 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105756189934141646) |

@@ -1,6 +1,6 @@
 # 动效设计
 
-共 376 个作品，其中 96 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 377 个作品，其中 96 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -246,6 +246,7 @@
 | [Roblox视觉特效展示](https://x.com/JohnKlerAI/status/2114534898237362335) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:08 | — |
 | [单提示词生成的代码库动效](https://x.com/FloWritesCode/status/2105268326381625845) | Opus 5.5 | [@FloWritesCode](https://x.com/FloWritesCode) | 0:30 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105268326381625845) |
 | [个性化风格展示动画](https://x.com/promptowy/status/2103555455700336882) | Opus 5.5 | [@promptowy](https://x.com/promptowy) | 1:00 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103555455700336882) |
+| [弹弓式拖放删除文件交互动效](https://x.com/gabriell_lab/status/2126321083116925366) | Opus 5.5 | [@gabriell_lab](https://x.com/gabriell_lab) | 0:20 | — |
 | [复刻苹果Wonderful Tools动画](https://x.com/DavidKPiano/status/2103555549929566323) | Opus 5.5 | [@DavidKPiano](https://x.com/DavidKPiano) | 1:37 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103555549929566323) |
 | [四十分钟内做出的动效宣传视频](https://x.com/ElitzaVasileva/status/2103856583667052674) | Opus 5.5 | [@ElitzaVasileva](https://x.com/ElitzaVasileva) | 0:30 | — |
 | [Cinetic 动画场景短片](https://x.com/LexnLin/status/2118327859282612400) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:45 | — |

@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-11-28T01:17:14.539Z",
- "updated_at": "2026-11-28T01:17:14.539Z",
+ "stats_checked_at": "2026-11-29T01:17:14.924Z",
+ "updated_at": "2026-11-29T01:17:14.924Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -4406,6 +4406,36 @@
    "resources": []
   },
   {
+   "id": "2126281185588555807",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "洪水前的诺亚与霸王龙",
+    "en": "Noah and the T-Rex Before the Flood"
+   },
+   "creator": {
+    "handle": "Viniai_",
+    "name": "Vini"
+   },
+   "original_post_url": "https://x.com/Viniai_/status/2126281185588555807",
+   "posted_at": "2026-11-27T11:45:13.000Z",
+   "language": "en",
+   "duration_seconds": 48,
+   "views": 394669,
+   "likes": 3411,
+   "bookmarks": 1061,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126281131792429056/img/Z2XsGuyR1nWqChby.jpg",
+   "tools_reported": [
+    "Seedance 2.5"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2119907318729245180",
    "models": [
     "opus-5.5"
@@ -6553,6 +6583,43 @@
    "resources": []
   },
   {
+   "id": "2126184852148138338",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "日式恐怖DV风格Three.js短片",
+    "en": "J-Horror MiniDV Three.js short film"
+   },
+   "creator": {
+    "handle": "teddyaisi",
+    "name": "Teddy"
+   },
+   "original_post_url": "https://x.com/teddyaisi/status/2126184852148138338",
+   "posted_at": "2026-11-27T05:22:26.000Z",
+   "language": "en",
+   "duration_seconds": 45,
+   "views": 274254,
+   "likes": 693,
+   "bookmarks": 661,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126179747235524608/img/VnBHx2T2sfwed7QE.jpg",
+   "tools_reported": [
+    "Three.js",
+    "GPT Astra 6.2",
+    "Gemini 4 Neon",
+    "ElevenLabs",
+    "FFmpeg",
+    "Codex"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": [
+    "https://github.com/wheresryan22/anatomy"
+   ]
+  },
+  {
    "id": "2102950788641501367",
    "models": [
     "opus-5.5"
@@ -8593,6 +8660,36 @@
    "tools_reported": [
     "Blender",
     "Python"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126470165609222301",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "折纸铁轨3D场景",
+    "en": "Papercraft rails 3D scene"
+   },
+   "creator": {
+    "handle": "xikhar",
+    "name": "Shikhar"
+   },
+   "original_post_url": "https://x.com/xikhar/status/2126470165609222301",
+   "posted_at": "2026-11-28T00:16:10.000Z",
+   "language": "en",
+   "duration_seconds": 39,
+   "views": 209281,
+   "likes": 3768,
+   "bookmarks": 3720,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126467337272655872/img/SEIzJRspFFTEgEWF.jpg",
+   "tools_reported": [
+    "Three.js"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -11178,6 +11275,39 @@
    "tools_reported": [
     "Claude Code",
     "fal.ai"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126307553269469189",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "虚幻引擎AI构建MMORPG世界",
+    "en": "AI-built MMORPG world in Unreal Engine"
+   },
+   "creator": {
+    "handle": "Stefan_3D_AI",
+    "name": "Stefan 3D AI"
+   },
+   "original_post_url": "https://x.com/Stefan_3D_AI/status/2126307553269469189",
+   "posted_at": "2026-11-27T13:30:00.000Z",
+   "language": "en",
+   "duration_seconds": 34,
+   "views": 164065,
+   "likes": 644,
+   "bookmarks": 320,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126285702489059328/img/0CUUUL-pk_vsKQ7J.jpg",
+   "tools_reported": [
+    "Claude Fable 5.2",
+    "ChatGPT",
+    "Unreal Engine 5.9",
+    "Tripo"
    ],
    "reference_assets": true,
    "prompt": null,
@@ -19314,6 +19444,36 @@
    ]
   },
   {
+   "id": "2126333232564109668",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "AI模型能力对比演示",
+    "en": "Model capability comparison video"
+   },
+   "creator": {
+    "handle": "Octoberry",
+    "name": "O🌷"
+   },
+   "original_post_url": "https://x.com/Octoberry/status/2126333232564109668",
+   "posted_at": "2026-11-27T15:12:02.000Z",
+   "language": "en",
+   "duration_seconds": 58,
+   "views": 95547,
+   "likes": 322,
+   "bookmarks": 173,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126331559758176256/img/mhooWnjLd-42S4TK.jpg",
+   "tools_reported": [
+    "Gemini Neon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2115421296662036905",
    "models": [
     "opus-5.5"
@@ -25765,6 +25925,34 @@
    "bookmarks": 300,
    "views_checked_at": "2026-11-23T11:55:30.830Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2103183697151401984/img/pTE0jyffpXOKapgp.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126385819086729300",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "腰椎生物力学运动动画",
+    "en": "Lumbar spine kinematics biomechanics animation"
+   },
+   "creator": {
+    "handle": "thegreatest_sv",
+    "name": "kiosa"
+   },
+   "original_post_url": "https://x.com/thegreatest_sv/status/2126385819086729300",
+   "posted_at": "2026-11-27T18:41:00.000Z",
+   "language": "en",
+   "duration_seconds": 25,
+   "views": 69183,
+   "likes": 978,
+   "bookmarks": 1270,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126331816281792512/img/oPCs3dLn3QzvEcZr.jpg",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -35038,6 +35226,34 @@
    "tools_reported": [
     "Seedance"
    ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126300067372077073",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "可拆解3D机械章鱼动画",
+    "en": "Detachable 3D robot octopus animation"
+   },
+   "creator": {
+    "handle": "NicoGarcia_IA",
+    "name": "Nico Garcia | Ingeniero de IA"
+   },
+   "original_post_url": "https://x.com/NicoGarcia_IA/status/2126300067372077073",
+   "posted_at": "2026-11-27T13:00:15.000Z",
+   "language": "es",
+   "duration_seconds": 25,
+   "views": 48614,
+   "likes": 499,
+   "bookmarks": 250,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126300024921616384/img/Ukz9LuoHVP4ZZMI4.jpg",
+   "tools_reported": [],
    "reference_assets": true,
    "prompt": null,
    "resources": []
@@ -54409,6 +54625,44 @@
    "resources": []
   },
   {
+   "id": "2126400348701278436",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "AI模型挖掘机拆楼模拟对比",
+    "en": "Excavator building demolition comparison"
+   },
+   "creator": {
+    "handle": "Lummox_eth",
+    "name": "Lummox"
+   },
+   "original_post_url": "https://x.com/Lummox_eth/status/2126400348701278436",
+   "posted_at": "2026-11-27T19:38:44.000Z",
+   "language": "en",
+   "duration_seconds": 10,
+   "views": 24197,
+   "likes": 100,
+   "bookmarks": 66,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126400281214693376/img/6uAx13BMnKnEgDS5.jpg",
+   "tools_reported": [
+    "GPT-6.2 Astra",
+    "GPT-6 Astra",
+    "Fable 5.2"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/Lummox_eth/status/2126400348701278436",
+    "length": 37,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2126400348701278436"
+   },
+   "resources": []
+  },
+  {
    "id": "2113695392705523855",
    "models": [
     "opus-5.5"
@@ -59241,6 +59495,37 @@
     "Fable 5.2"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126309843879305353",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "AI编写代码与3D资产制作的游戏",
+    "en": "3D game built with AI coding and meshes"
+   },
+   "creator": {
+    "handle": "Pumpnasterr",
+    "name": "Abbi"
+   },
+   "original_post_url": "https://x.com/Pumpnasterr/status/2126309843879305353",
+   "posted_at": "2026-11-27T13:39:06.000Z",
+   "language": "en",
+   "duration_seconds": 67,
+   "views": 20948,
+   "likes": 338,
+   "bookmarks": 135,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126016044951109633/img/KaV7fGtrkPEv1Xcq.jpg",
+   "tools_reported": [
+    "Tripo",
+    "Spawn"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -65250,6 +65535,34 @@
    "resources": []
   },
   {
+   "id": "2126321083116925366",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "弹弓式拖放删除文件交互动效",
+    "en": "Slingshot file deletion UI animation"
+   },
+   "creator": {
+    "handle": "gabriell_lab",
+    "name": "Gabriel"
+   },
+   "original_post_url": "https://x.com/gabriell_lab/status/2126321083116925366",
+   "posted_at": "2026-11-27T14:23:46.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 17776,
+   "likes": 364,
+   "bookmarks": 117,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126320822058962944/img/gz_xBM0_Ul5GZN9D.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103555549929566323",
    "models": [
     "opus-5.5"
@@ -65372,6 +65685,36 @@
     "GPT-6 Astra Max",
     "GPT-6.1 Sol",
     "Sonnet 5.5 Extra"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126133948459933802",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "河狸和企鹅大战白头鹰",
+    "en": "Beaver and Penguin vs the Bald Eagle"
+   },
+   "creator": {
+    "handle": "Viniai_",
+    "name": "Vini"
+   },
+   "original_post_url": "https://x.com/Viniai_/status/2126133948459933802",
+   "posted_at": "2026-11-27T02:00:09.000Z",
+   "language": "en",
+   "duration_seconds": 28,
+   "views": 17703,
+   "likes": 330,
+   "bookmarks": 129,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126133924464390144/img/Vx401RG31CF0AhPt.jpg",
+   "tools_reported": [
+    "Seedance 2.5"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -66120,6 +66463,38 @@
    "views_checked_at": "2026-11-23T11:55:30.830Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2105309935856664576/img/WidhX5tx4iSDTYCU.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126465601811911023",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "1:1旧金山开放世界游戏城市巡礼",
+    "en": "1:1 scale San Francisco city game flythrough"
+   },
+   "creator": {
+    "handle": "ziwenxu_",
+    "name": "Ziwen"
+   },
+   "original_post_url": "https://x.com/ziwenxu_/status/2126465601811911023",
+   "posted_at": "2026-11-27T23:58:01.000Z",
+   "language": "en",
+   "duration_seconds": 501,
+   "views": 17377,
+   "likes": 316,
+   "bookmarks": 233,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126461332304097280/img/2iZOIZNaTvdhJ-X0.jpg",
+   "tools_reported": [
+    "Fable 5.2",
+    "Three.js",
+    "Rust"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -69997,6 +70372,37 @@
     "length": 7357,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110329593441796383"
    },
+   "resources": []
+  },
+  {
+   "id": "2126141458763665525",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "互动WebGPU体验模型对比",
+    "en": "Interactive WebGPU experience model comparison"
+   },
+   "creator": {
+    "handle": "JamesMalsawm",
+    "name": "James Malsawm"
+   },
+   "original_post_url": "https://x.com/JamesMalsawm/status/2126141458763665525",
+   "posted_at": "2026-11-27T02:30:00.000Z",
+   "language": "en",
+   "duration_seconds": 12,
+   "views": 15323,
+   "likes": 114,
+   "bookmarks": 27,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2125979325615009792/img/ckJUz8ICznZVWCt4.jpg",
+   "tools_reported": [
+    "Gemini 4 Neon",
+    "WebGPU"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -77517,6 +77923,36 @@
    "resources": []
   },
   {
+   "id": "2126130203936293083",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "鸭子武术擂台喜剧短片",
+    "en": "Duck kung-fu tournament comedy short"
+   },
+   "creator": {
+    "handle": "itsshara_ai",
+    "name": "Shara"
+   },
+   "original_post_url": "https://x.com/itsshara_ai/status/2126130203936293083",
+   "posted_at": "2026-11-27T01:45:16.000Z",
+   "language": "en",
+   "duration_seconds": 160,
+   "views": 12207,
+   "likes": 305,
+   "bookmarks": 81,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126130136558993408/img/dQPCkb_raJbqZJTb.jpg",
+   "tools_reported": [
+    "Seedance 2.5"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2116919129974411584",
    "models": [
     "fable-5.5"
@@ -78459,6 +78895,37 @@
    "views_checked_at": "2026-11-23T11:55:30.830Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2117590303838437377/img/RhHbW00SF17Tw0tt.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126241762511577116",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "逼真3D涩谷十字路口场景",
+    "en": "Photorealistic 3D Shibuya Scramble Crossing"
+   },
+   "creator": {
+    "handle": "Nkondo_funtech",
+    "name": "近藤尚幸 Naoyuki Kondou"
+   },
+   "original_post_url": "https://x.com/Nkondo_funtech/status/2126241762511577116",
+   "posted_at": "2026-11-27T09:08:34.000Z",
+   "language": "ja",
+   "duration_seconds": 30,
+   "views": 11903,
+   "likes": 262,
+   "bookmarks": 141,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126241386534219776/img/j4MkIRdixBSiPP2A.jpg",
+   "tools_reported": [
+    "Blender",
+    "Fable 5.2"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -80494,6 +80961,36 @@
    "resources": []
   },
   {
+   "id": "2126310824922710094",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "一键生成的3D动画短片",
+    "en": "One-click 3D animated short"
+   },
+   "creator": {
+    "handle": "whothefukboris",
+    "name": "Boris"
+   },
+   "original_post_url": "https://x.com/whothefukboris/status/2126310824922710094",
+   "posted_at": "2026-11-27T13:43:00.000Z",
+   "language": "en",
+   "duration_seconds": 55,
+   "views": 11216,
+   "likes": 151,
+   "bookmarks": 188,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126195291409862656/img/aHKGUM2dx-6wWp1f.jpg",
+   "tools_reported": [
+    "Astrion"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2125313222488252689",
    "models": [
     "opus-5.5"
@@ -81268,6 +81765,42 @@
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126260319714705431",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "Blender 木雕羊 3D 雕塑",
+    "en": "Wood-carved sheep 3D sculpture in Blender"
+   },
+   "creator": {
+    "handle": "KanaWorks_AI",
+    "name": "KANA｜東京AI映像"
+   },
+   "original_post_url": "https://x.com/KanaWorks_AI/status/2126260319714705431",
+   "posted_at": "2026-11-27T10:22:18.000Z",
+   "language": "ja",
+   "duration_seconds": 32,
+   "views": 10917,
+   "likes": 158,
+   "bookmarks": 75,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126259842340024320/img/pHMD4g1EBvol0292.jpg",
+   "tools_reported": [
+    "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/KanaWorks_AI/status/2126260319714705431",
+    "length": 9,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2126260319714705431"
+   },
    "resources": []
   },
   {
@@ -86166,6 +86699,36 @@
     "Dots"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126289355954426274",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "不同模型同场景渲染效果对比",
+    "en": "Scene rendering comparison between models"
+   },
+   "creator": {
+    "handle": "theaidesk_",
+    "name": "AI Desk"
+   },
+   "original_post_url": "https://x.com/theaidesk_/status/2126289355954426274",
+   "posted_at": "2026-11-27T12:17:41.000Z",
+   "language": "en",
+   "duration_seconds": 10,
+   "views": 9138,
+   "likes": 104,
+   "bookmarks": 10,
+   "views_checked_at": "2026-11-29T01:17:14.924Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126286979172028416/img/lVFiIVn7yMhDPMw9.jpg",
+   "tools_reported": [
+    "Opus 5.6"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },

@@ -1,6 +1,6 @@
 # 制作流程
 
-共 205 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 206 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -169,6 +169,7 @@
 | [AI 编辑的短视频](https://x.com/stevenvan_/status/2118799847293608416) | Opus 5.5 | [@stevenvan_](https://x.com/stevenvan_) | 0:56 | — |
 | [自然配音的AI视频](https://x.com/unikoukokun/status/2103725637466984759) | Opus 5.5 | [@unikoukokun](https://x.com/unikoukokun) | 2:32 | — |
 | [AI全流程制作的歌曲与音乐视频](https://x.com/Awed_Urshy/status/2102757113227624920) | Opus 5.5 | [@Awed_Urshy](https://x.com/Awed_Urshy) | 2:21 | — |
+| [一键生成的3D动画短片](https://x.com/whothefukboris/status/2126310824922710094) | Opus 5.5 | [@whothefukboris](https://x.com/whothefukboris) | 0:55 | — |
 | [位图插画矢量化为Illustrator文件](https://x.com/higgsfield_ai/status/2103519324531298783) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:09 | — |
 | [After Effects 动态图表合成](https://x.com/eback_4u/status/2119303823185612826) | Opus 5.5 | [@eback_4u](https://x.com/eback_4u) | 0:11 | — |
 | [棒球转播片段自动标注](https://x.com/SamEhrlich/status/2105756189934141646) | Opus 5.5 | [@SamEhrlich](https://x.com/SamEhrlich) | 0:07 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105756189934141646) |

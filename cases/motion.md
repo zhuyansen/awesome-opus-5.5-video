@@ -1,6 +1,6 @@
 # Motion graphics & UI
 
-376 works, 96 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+377 works, 96 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -246,6 +246,7 @@
 | [Roblox visual effects showcase](https://x.com/JohnKlerAI/status/2114534898237362335) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:08 | — |
 | [One-prompt motion graphic from codebase](https://x.com/FloWritesCode/status/2105268326381625845) | Opus 5.5 | [@FloWritesCode](https://x.com/FloWritesCode) | 0:30 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105268326381625845) |
 | [Personalized style showcase animation](https://x.com/promptowy/status/2103555455700336882) | Opus 5.5 | [@promptowy](https://x.com/promptowy) | 1:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103555455700336882) |
+| [Slingshot file deletion UI animation](https://x.com/gabriell_lab/status/2126321083116925366) | Opus 5.5 | [@gabriell_lab](https://x.com/gabriell_lab) | 0:20 | — |
 | [Recreated Apple 'Wonderful Tools' animation](https://x.com/DavidKPiano/status/2103555549929566323) | Opus 5.5 | [@DavidKPiano](https://x.com/DavidKPiano) | 1:37 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103555549929566323) |
 | [Motion graphics promo video made in under 40 minutes](https://x.com/ElitzaVasileva/status/2103856583667052674) | Opus 5.5 | [@ElitzaVasileva](https://x.com/ElitzaVasileva) | 0:30 | — |
 | [Cinetic animated scene reel](https://x.com/LexnLin/status/2118327859282612400) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:45 | — |
