@@ -1,6 +1,6 @@
 # Characters & stories
 
-273 works, 62 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+276 works, 62 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -130,6 +130,7 @@
 | [Superintelligence slopcore short film](https://x.com/toomasb/status/2111475672019300829) | Opus 5.5 | [@toomasb](https://x.com/toomasb) | 2:49 | — |
 | [Cat chase series 40-episode compilation](https://x.com/keshiAIart/status/2114688618313003390) | Opus 5.5 | [@keshiAIart](https://x.com/keshiAIart) | 6:16 | — |
 | [Childhood Viking fleet battles a sea serpent](https://x.com/Linus_K_AI/status/2123007811722326104) | Opus 5.5 | [@Linus_K_AI](https://x.com/Linus_K_AI) | 1:20 | — |
+| [Coded 3D horror short film](https://x.com/Aygramm_/status/2127077001861406746) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 1:00 | — |
 | [Paper-cut fox film](https://x.com/LexnLin/status/2113025231732224063) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 1:00 | — |
 | [Eight-minute documentary on London's underground infrastructure](https://x.com/maxescu/status/2105619319220511010) | Opus 5.5 | [@maxescu](https://x.com/maxescu) | 7:55 | — |
 | [Hugging Face incident music video](https://x.com/chetaslua/status/2105934928483701214) | Fable 5.5 (preview) | [@chetaslua](https://x.com/chetaslua) | 2:37 | — |
@@ -212,6 +213,7 @@
 | [Anime character animation drawn in JavaScript](https://x.com/doerstokyo342/status/2105794894383968649) | Opus 5.5 | [@doerstokyo342](https://x.com/doerstokyo342) | 0:30 | — |
 | [Artificial Creativity](https://x.com/IntuitMachine/status/2105941630885016018) | Opus 5.5 | [@IntuitMachine](https://x.com/IntuitMachine) | 34:19 | — |
 | [Low-poly car fries-sharing skit](https://x.com/Classifiedv4/status/2117660101322698868) | Opus 5.5 | [@Classifiedv4](https://x.com/Classifiedv4) | 0:30 | — |
+| [Animated short about escaping a phone](https://x.com/RatteSub/status/2127049614985732465) | Opus 5.5 | [@RatteSub](https://x.com/RatteSub) | 3:58 | — |
 | [War Is the World short film](https://x.com/papadupapadu/status/2121701481204326632) | Opus 5.5 | [@papadupapadu](https://x.com/papadupapadu) | 1:40 | — |
 | [Human-centered documentary on the US-Iran war](https://x.com/sarpstar/status/2112592903809683527) | Opus 5.5 | [@sarpstar](https://x.com/sarpstar) | 9:52 | — |
 | [Girl and robot forest animation](https://x.com/ChrisGPT/status/2119140493091094672) | Opus 5.5 / Fable 5.5 (preview) | [@ChrisGPT](https://x.com/ChrisGPT) | 1:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2119140493091094672) |
@@ -246,6 +248,7 @@
 | [Workshop day animated short](https://x.com/devteamdrew/status/2112231979164873157) | Opus 5.5 / Sonnet 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:32 | — |
 | [Style-matched video recreation beside the original](https://x.com/nateherk/status/2108198548324168056) | Opus 5.5 | [@nateherk](https://x.com/nateherk) | 0:20 | — |
 | [Paper collage Momotaro animation](https://x.com/tanabe_fragm/status/2110931024469540979) | Opus 5.5 | [@tanabe_fragm](https://x.com/tanabe_fragm) | 0:46 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110931024469540979) |
+| [Absurd Infinite Jest themed short video](https://x.com/aidenybai/status/2127241702822068279) | Opus 5.5 | [@aidenybai](https://x.com/aidenybai) | 2:23 | — |
 | [Pelican riding a bike animation](https://x.com/dummerspast39/status/2111391206848503923) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 0:30 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111391206848503923) |
 | [Ink Child animated short](https://x.com/ZryMiller/status/2118365752801812710) | Opus 5.5 | [@ZryMiller](https://x.com/ZryMiller) | 1:09 | — |
 | [Paper-style stop-motion animation](https://x.com/LexnLin/status/2108567673890111948) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:30 | — |

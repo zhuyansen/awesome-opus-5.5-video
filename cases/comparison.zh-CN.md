@@ -1,6 +1,6 @@
 # 模型对比
 
-共 645 个作品，其中 210 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 653 个作品，其中 210 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -9,6 +9,7 @@
 | [可交互果冻橙片对比](https://x.com/vib3coded/status/2121646685319221546) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2121646685319221546) |
 | [Opus 5.5 对比 GPT-6 Astra 武士游戏演示](https://x.com/higgsfield_ai/status/2102471046356177001) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:28 | — |
 | [四个模型的输出对比](https://x.com/jony_palino/status/2122072152686121146) | Opus 5.5 | [@jony_palino](https://x.com/jony_palino) | 0:17 | — |
+| [模型能力对比视频](https://x.com/Nexoxh/status/2126961099807363551) | Opus 5.5 | [@Nexoxh](https://x.com/Nexoxh) | 0:35 | — |
 | [软糖熊软体物理场景](https://x.com/semichenkko/status/2110131790136401989) | Opus 5.5 | [@semichenkko](https://x.com/semichenkko) | 0:13 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2110131790136401989) |
 | [GPT-6 Astra对比Claude Opus5.5](https://x.com/Rixhabh__/status/2104225147184132310) | Opus 5.5 | [@Rixhabh__](https://x.com/Rixhabh__) | 0:30 | — |
 | [日落加油站场景对比](https://x.com/N1njaCodex/status/2125285452274126856) | Opus 5.5 | [@N1njaCodex](https://x.com/N1njaCodex) | 0:11 | — |
@@ -78,10 +79,12 @@
 | [电影感蒸汽火车流程对比](https://x.com/Lummox_eth/status/2120222728707776595) | Opus 5.5 | [@Lummox_eth](https://x.com/Lummox_eth) | 0:10 | — |
 | [Opus 5.5对比GPT-6 3D游戏开发](https://x.com/higgsfield_ai/status/2102496940047094124) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:15 | — |
 | [Astra与Opus同一3D任务对比](https://x.com/AdityaJhajhar12/status/2103487909131391180) | Opus 5.5 | [@AdityaJhajhar12](https://x.com/AdityaJhajhar12) | 0:11 | — |
+| [3D 角色泥塑与几何拼接建模对比](https://x.com/Lumitri_x/status/2127435702652588131) | Opus 5.5 | [@Lumitri_x](https://x.com/Lumitri_x) | 0:24 | — |
 | [互殴的程序坞图标动画](https://x.com/rayanabdulcader/status/2119995155625181371) | Opus 5.5 | [@rayanabdulcader](https://x.com/rayanabdulcader) | 0:56 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2119995155625181371) |
 | [软糖章鱼物理效果对比](https://x.com/vib3coded/status/2104466170275324190) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2104466170275324190) |
 | [希腊陶瓶上的特洛伊木马 20 秒动画](https://x.com/arena/status/2102854430454669767) | Opus 5.5 | [@arena](https://x.com/arena) | 0:22 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102854430454669767) |
 | [炮塔动画效果对比](https://x.com/MrTacticalX/status/2112309478137692329) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:25 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112309478137692329) |
+| [酱菜品牌落地页生成速度与成本对比](https://x.com/nebiustf/status/2127448186683793494) | Opus 5.5 | [@nebiustf](https://x.com/nebiustf) | 0:42 | — |
 | [《云端之上》影片对比](https://x.com/EnvolDev/status/2121701704139956250) | Opus 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
 | [心灵感应测试：Opus5.5对比GPT-6 Astra](https://x.com/v16v_vlad/status/2103173135944024193) | Opus 5.5 | [@v16v_vlad](https://x.com/v16v_vlad) | 0:42 | — |
 | [果冻材质效果模型对比测试](https://x.com/vib3coded/status/2109424502237016076) | Opus 5.5 / Fable 5.5 (preview) | [@vib3coded](https://x.com/vib3coded) | 0:17 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2109424502237016076) |
@@ -114,6 +117,7 @@
 | [Chrome恐龙游戏模型对比](https://x.com/noclipepe/status/2115953941808550313) | Opus 5.5 | [@noclipepe](https://x.com/noclipepe) | 0:27 | — |
 | [地毯赛车游戏模型对比](https://x.com/noclipepe/status/2117729666576302187) | Opus 5.5 / Fable 5.5 (preview) | [@noclipepe](https://x.com/noclipepe) | 1:07 | — |
 | [猜猜哪个片段是Opus 5.5](https://x.com/akokoi1/status/2111430769604546702) | Opus 5.5 | [@akokoi1](https://x.com/akokoi1) | 2:23 | — |
+| [四模型生成效果对比](https://x.com/AI_Screening/status/2127071009669005783) | Opus 5.5 | [@AI_Screening](https://x.com/AI_Screening) | 0:16 | — |
 | [多模型复刻1996年巴黎对比](https://x.com/RafaCrackYT/status/2111861310619029557) | Opus 5.5 | [@RafaCrackYT](https://x.com/RafaCrackYT) | 0:30 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2111861310619029557) |
 | [开放世界印度游戏：首发日与当下对比](https://x.com/BuildFastWithAI/status/2105866257174298841) | Opus 5.5 / Sonnet 5.5 | [@BuildFastWithAI](https://x.com/BuildFastWithAI) | 1:24 | — |
 | [3D火箭发射场景多模型对比](https://x.com/bridgebench/status/2102476831031017581) | Opus 5.5 | [@bridgebench](https://x.com/bridgebench) | 0:10 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102476831031017581) |
@@ -239,6 +243,7 @@
 | [菠萝果冻](https://x.com/vib3coded/status/2104103495020458415) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2104103495020458415) |
 | [女孩与猫的双人自行车 SVG](https://x.com/marcthecreatorr/status/2120956699951628637) | Opus 5.5 | [@marcthecreatorr](https://x.com/marcthecreatorr) | 0:28 | — |
 | [夜间列车模型对比](https://x.com/EnvolDev/status/2110408289007604165) | Opus 5.5 / Sonnet 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2110408289007604165) |
+| [模型运行耗时与质量对比](https://x.com/pr0mptcat/status/2127084673738133825) | Opus 5.5 | [@pr0mptcat](https://x.com/pr0mptcat) | 0:18 | — |
 | [GPT与Sonnet发布片对比](https://x.com/QwintyM/status/2105314602322174143) | Sonnet 5.5 | [@QwintyM](https://x.com/QwintyM) | 1:00 | — |
 | [Kimi 与 Opus 场景对比](https://x.com/nicos_ai/status/2114063235083358330) | Opus 5.5 | [@nicos_ai](https://x.com/nicos_ai) | 0:25 | — |
 | [四模型3D火箭发射对比](https://x.com/higgsfield_ai/status/2102565251883606206) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:17 | — |
@@ -497,6 +502,7 @@
 | [3D 视频生成对比](https://x.com/getviewgum/status/2119991792053387264) | Opus 5.5 | [@getviewgum](https://x.com/getviewgum) | 0:47 | — |
 | [同一提示词短视频对比](https://x.com/arieagung/status/2111746414665732342) | Opus 5.5 | [@arieagung](https://x.com/arieagung) | 1:38 | — |
 | [同一提示词的3D飞船建模对比](https://x.com/marcthecreatorr/status/2121221667619852660) | Sonnet 5.5 | [@marcthecreatorr](https://x.com/marcthecreatorr) | 0:54 | — |
+| [海盗船海景多模型生成效果对比](https://x.com/Lummox_eth/status/2127383205191848224) | Opus 5.5 | [@Lummox_eth](https://x.com/Lummox_eth) | 0:07 | — |
 | [模型输出并排对比测试](https://x.com/andriy_uiux/status/2120426989702320501) | Opus 5.5 | [@andriy_uiux](https://x.com/andriy_uiux) | 0:07 | — |
 | [浮空岛 3D 应用效果对比](https://x.com/0xShoopy/status/2123518721981374468) | Opus 5.5 | [@0xShoopy](https://x.com/0xShoopy) | 0:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2123518721981374468) |
 | [飞机瀑布场景多模型对比](https://x.com/pegonch/status/2111365849793593530) | Opus 5.5 / Sonnet 5.5 | [@pegonch](https://x.com/pegonch) | 0:25 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2111365849793593530) |
@@ -549,12 +555,14 @@
 | [果冻潮池三维海岸生态对比](https://x.com/vib3coded/status/2109015574177075610) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2109015574177075610) |
 | [三维建模基准对比](https://x.com/LLMJunky/status/2113707413006143727) | Opus 5.5 | [@LLMJunky](https://x.com/LLMJunky) | 1:58 | — |
 | [毛绒龙物理效果对比](https://x.com/vib3coded/status/2107020311380033949) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2107020311380033949) |
+| [雪景3D场景并排对比](https://x.com/pr0mptcat/status/2127447181577900387) | Opus 5.5 | [@pr0mptcat](https://x.com/pr0mptcat) | 0:19 | — |
 | [互动果冻火龙果对比测试](https://x.com/noclipepe/status/2103529884173664387) | Opus 5.5 | [@noclipepe](https://x.com/noclipepe) | 0:25 | — |
 | [艾布拉姆斯坦克Three.js转台模型对比](https://x.com/vib3coded/status/2125313222488252689) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2125313222488252689) |
 | [编程代理成本与耗时对比](https://x.com/jumperz/status/2112226308868436154) | Opus 5.5 | [@jumperz](https://x.com/jumperz) | 0:40 | — |
 | [Blender摇晃橡树物理效果模型对比](https://x.com/MrTacticalX/status/2115833056208560526) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:16 | — |
 | [3D控制器模型版本对比](https://x.com/notjazii/status/2106050222828998967) | Fable 5.5 (preview) | [@notjazii](https://x.com/notjazii) | 0:34 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2106050222828998967) |
 | [Opus 与 Gemini 效果对比](https://x.com/Haleeeemahh/status/2116813166009106935) | Opus 5.5 | [@Haleeeemahh](https://x.com/Haleeeemahh) | 0:26 | — |
+| [完整视频生成效果对比](https://x.com/satyaXBT/status/2126971930930475189) | Opus 5.5 | [@satyaXBT](https://x.com/satyaXBT) | 0:10 | — |
 | [Opus 3 与 Opus 5.5 任务对比](https://x.com/Avenoxai/status/2109029664169541842) | Opus 5.5 | [@Avenoxai](https://x.com/Avenoxai) | 0:20 | — |
 | [冰冻西瓜融化爆炸四模型对比](https://x.com/AIMind_Ai/status/2124474268079567329) | Opus 5.5 | [@AIMind_Ai](https://x.com/AIMind_Ai) | 0:32 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2124474268079567329) |
 | [浏览器果冻河豚对比](https://x.com/vib3coded/status/2105957241148813340) | Opus 5.5 / Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105957241148813340) |

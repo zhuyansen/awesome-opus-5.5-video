@@ -1,6 +1,6 @@
 # 角色故事
 
-共 273 个作品，其中 62 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 276 个作品，其中 62 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -130,6 +130,7 @@
 | [超级智能讽刺短片](https://x.com/toomasb/status/2111475672019300829) | Opus 5.5 | [@toomasb](https://x.com/toomasb) | 2:49 | — |
 | [猫咪追逐系列四十集合集](https://x.com/keshiAIart/status/2114688618313003390) | Opus 5.5 | [@keshiAIart](https://x.com/keshiAIart) | 6:16 | — |
 | [童年想象中的维京舰队大战海蛇](https://x.com/Linus_K_AI/status/2123007811722326104) | Opus 5.5 | [@Linus_K_AI](https://x.com/Linus_K_AI) | 1:20 | — |
+| [纯代码生成的3D恐怖短片](https://x.com/Aygramm_/status/2127077001861406746) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 1:00 | — |
 | [剪纸风狐狸短片](https://x.com/LexnLin/status/2113025231732224063) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 1:00 | — |
 | [伦敦地下管网八分钟纪录片](https://x.com/maxescu/status/2105619319220511010) | Opus 5.5 | [@maxescu](https://x.com/maxescu) | 7:55 | — |
 | [Hugging Face事件音乐动画](https://x.com/chetaslua/status/2105934928483701214) | Fable 5.5 (preview) | [@chetaslua](https://x.com/chetaslua) | 2:37 | — |
@@ -212,6 +213,7 @@
 | [用JavaScript绘制的动画角色演出](https://x.com/doerstokyo342/status/2105794894383968649) | Opus 5.5 | [@doerstokyo342](https://x.com/doerstokyo342) | 0:30 | — |
 | [人工创造力](https://x.com/IntuitMachine/status/2105941630885016018) | Opus 5.5 | [@IntuitMachine](https://x.com/IntuitMachine) | 34:19 | — |
 | [低多边形汽车分薯条短剧](https://x.com/Classifiedv4/status/2117660101322698868) | Opus 5.5 | [@Classifiedv4](https://x.com/Classifiedv4) | 0:30 | — |
+| [手机应用大逃亡动画短片](https://x.com/RatteSub/status/2127049614985732465) | Opus 5.5 | [@RatteSub](https://x.com/RatteSub) | 3:58 | — |
 | [《战争即世界》短片](https://x.com/papadupapadu/status/2121701481204326632) | Opus 5.5 | [@papadupapadu](https://x.com/papadupapadu) | 1:40 | — |
 | [以人为本的美伊战争纪录片](https://x.com/sarpstar/status/2112592903809683527) | Opus 5.5 | [@sarpstar](https://x.com/sarpstar) | 9:52 | — |
 | [森林中的女孩与机器人动画](https://x.com/ChrisGPT/status/2119140493091094672) | Opus 5.5 / Fable 5.5 (preview) | [@ChrisGPT](https://x.com/ChrisGPT) | 1:00 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2119140493091094672) |
@@ -246,6 +248,7 @@
 | [工坊一日动画短片](https://x.com/devteamdrew/status/2112231979164873157) | Opus 5.5 / Sonnet 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:32 | — |
 | [仿原片风格重制视频与原片对比](https://x.com/nateherk/status/2108198548324168056) | Opus 5.5 | [@nateherk](https://x.com/nateherk) | 0:20 | — |
 | [纸拼贴风桃太郎动画](https://x.com/tanabe_fragm/status/2110931024469540979) | Opus 5.5 | [@tanabe_fragm](https://x.com/tanabe_fragm) | 0:46 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2110931024469540979) |
+| [《无尽的玩笑》风格荒诞短片](https://x.com/aidenybai/status/2127241702822068279) | Opus 5.5 | [@aidenybai](https://x.com/aidenybai) | 2:23 | — |
 | [骑自行车的鹈鹕动画](https://x.com/dummerspast39/status/2111391206848503923) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 0:30 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2111391206848503923) |
 | [《墨水孩子》动画短片](https://x.com/ZryMiller/status/2118365752801812710) | Opus 5.5 | [@ZryMiller](https://x.com/ZryMiller) | 1:09 | — |
 | [纸艺风格动画短片](https://x.com/LexnLin/status/2108567673890111948) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:30 | — |

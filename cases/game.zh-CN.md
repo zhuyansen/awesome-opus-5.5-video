@@ -1,6 +1,6 @@
 # 游戏
 
-共 498 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 499 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -276,6 +276,7 @@
 | [兽人英雄单人剧情角色扮演游戏](https://x.com/theparuchh/status/2115133076904759611) | Opus 5.5 | [@theparuchh](https://x.com/theparuchh) | 3:52 | — |
 | [从零构建的我的世界风格游戏](https://x.com/ai_for_success/status/2103699277826740425) | Opus 5.5 | [@ai_for_success](https://x.com/ai_for_success) | 1:32 | — |
 | [一句提示词生成可玩Game Boy场景](https://x.com/numaausaumon/status/2112186912060654023) | Opus 5.5 | [@numaausaumon](https://x.com/numaausaumon) | 1:09 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112186912060654023) |
+| [网页端PvP大型多人在线游戏早期原型](https://x.com/mbkcry_burak/status/2127033628215390447) | Opus 5.5 | [@mbkcry_burak](https://x.com/mbkcry_burak) | 2:43 | — |
 | [为新游戏快速搭建的界面](https://x.com/MyCodeCoach/status/2102755825911845128) | Opus 5.5 | [@MyCodeCoach](https://x.com/MyCodeCoach) | 0:24 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102755825911845128) |
 | [永久死亡网络角色扮演游戏 Aestra](https://x.com/M__Houser/status/2115438489995190285) | Opus 5.5 | [@M__Houser](https://x.com/M__Houser) | 0:20 | — |
 | [Roblox 中的 Windows 7](https://x.com/foxgamin_/status/2116103363012223217) | Opus 5.5 | [@foxgamin_](https://x.com/foxgamin_) | 0:35 | — |

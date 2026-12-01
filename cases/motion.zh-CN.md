@@ -1,6 +1,6 @@
 # 动效设计
 
-共 380 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 382 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -290,6 +290,7 @@
 | [西尾泰和个人成就 15 秒介绍片](https://x.com/nishio/status/2103467539485671862) | Opus 5.5 | [@nishio](https://x.com/nishio) | 0:15 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103467539485671862) |
 | [动效网站设计](https://x.com/viktoroddy/status/2113819964536951243) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:07 | — |
 | [代码生成的像素艺术人生故事短片](https://x.com/twoclipping/status/2107822293653041659) | Opus 5.5 | [@twoclipping](https://x.com/twoclipping) | 0:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2107822293653041659) |
+| [模型生成视频展示](https://x.com/yungsiege_/status/2127020835286528041) | Opus 5.5 | [@yungsiege_](https://x.com/yungsiege_) | 1:49 | — |
 | [基于设计技能生成的动画短片](https://x.com/elayadesigns/status/2109921298889785836) | Opus 5.5 | [@elayadesigns](https://x.com/elayadesigns) | 0:10 | — |
 | [动效作品合集](https://x.com/CallMeDiegoJr/status/2113911787565236646) | Opus 5.5 | [@CallMeDiegoJr](https://x.com/CallMeDiegoJr) | 1:10 | — |
 | [咖啡历史动态信息图](https://x.com/ai4everyday/status/2106130713439256844) | Opus 5.5 | [@ai4everyday](https://x.com/ai4everyday) | 1:00 | — |
@@ -377,6 +378,7 @@
 | [幕末题材第一人称射击视频](https://x.com/CHIBIKURO_QnQ/status/2119399349511934269) | Opus 5.5 | [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ) | 0:30 | — |
 | [代码绘图动画制作流程演示](https://x.com/p2ecoin91/status/2103398218793168921) | Opus 5.5 | [@p2ecoin91](https://x.com/p2ecoin91) | 2:37 | — |
 | [足球传球路线AR分析](https://x.com/virtual_amir/status/2106387068070826373) | Opus 5.5 | [@virtual_amir](https://x.com/virtual_amir) | 0:31 | — |
+| [随滚动交互的等距风作品集界面](https://x.com/viktoroddy/status/2126867738228645962) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:07 | — |
 | [短篇动画](https://x.com/fakharkamario/status/2110218646689599861) | Opus 5.5 | [@fakharkamario](https://x.com/fakharkamario) | 0:10 | — |
 | [代码生成音画同步孔版印刷风动画](https://x.com/yoshi_yurutsuri/status/2124503876456038461) | Opus 5.5 | [@yoshi_yurutsuri](https://x.com/yoshi_yurutsuri) | 1:03 | — |
 | [令人惊叹的AI演示反应视频](https://x.com/dcbruck/status/2103549268321783859) | Opus 5.5 | [@dcbruck](https://x.com/dcbruck) | 0:15 | — |

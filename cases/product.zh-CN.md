@@ -1,6 +1,6 @@
 # 产品广告
 
-共 291 个作品，其中 51 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 293 个作品，其中 51 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -123,6 +123,7 @@
 | [Roblox Studio UI生成插件演示](https://x.com/MyCodeCoach/status/2103235914273370394) | Opus 5.5 | [@MyCodeCoach](https://x.com/MyCodeCoach) | 6:33 | — |
 | [AI生成的品牌指南演示](https://x.com/PancaSeptiana/status/2103024285174673413) | Opus 5.5 | [@PancaSeptiana](https://x.com/PancaSeptiana) | 0:15 | — |
 | [亚克力手帐本封面设计](https://x.com/Xian0063/status/2120135845453947205) | Opus 5.5 | [@Xian0063](https://x.com/Xian0063) | 1:22 | — |
+| [产品发布宣传视频](https://x.com/Varcyyyy/status/2127432595998904636) | Opus 5.5 | [@Varcyyyy](https://x.com/Varcyyyy) | 0:11 | — |
 | [双比例输出的产品宣传片](https://x.com/aiwarts/status/2103419586964316483) | Opus 5.5 | [@aiwarts](https://x.com/aiwarts) | 0:30 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103419586964316483) |
 | [CapLog应用更新宣传视频](https://x.com/mommmkan/status/2105242269536354704) | Opus 5.5 | [@mommmkan](https://x.com/mommmkan) | 0:26 | — |
 | [用一句Opus 5.5提示词复刻的改装车应用](https://x.com/ErnestoSOFTWARE/status/2104955803492864077) | Opus 5.5 | [@ErnestoSOFTWARE](https://x.com/ErnestoSOFTWARE) | 0:14 | — |
@@ -170,6 +171,7 @@
 | [Run&Grow应用展示视频](https://x.com/utkarshbuilds_/status/2104039850060173761) | Opus 5.5 | [@utkarshbuilds_](https://x.com/utkarshbuilds_) | 0:15 | — |
 | [漫画风格产品广告](https://x.com/ladprofit/status/2103551010522399116) | Opus 5.5 | [@ladprofit](https://x.com/ladprofit) | 0:32 | — |
 | [基于科学文章创作图书的宣传视频](https://x.com/M_Adrian2/status/2103904736160120935) | Opus 5.5 | [@M_Adrian2](https://x.com/M_Adrian2) | 1:00 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103904736160120935) |
+| [MCP辅助界面设计演示](https://x.com/oiharshit/status/2126915515746759141) | Opus 5.5 | [@oiharshit](https://x.com/oiharshit) | 0:09 | — |
 | [仪表板改版原型](https://x.com/PostiauxCharles/status/2117624804664647707) | Opus 5.5 | [@PostiauxCharles](https://x.com/PostiauxCharles) | 0:14 | — |
 | [带运镜设计的产品广告片](https://x.com/aresotik/status/2105356128129597559) | Opus 5.5 | [@aresotik](https://x.com/aresotik) | 0:49 | — |
 | [皮克斯风格动画歌曲广告](https://x.com/0xROAS/status/2120520242136826183) | Opus 5.5 | [@0xROAS](https://x.com/0xROAS) | 1:51 | — |

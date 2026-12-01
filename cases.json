@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-11-30T13:01:42.614Z",
- "updated_at": "2026-11-30T13:01:42.614Z",
+ "stats_checked_at": "2026-12-01T17:23:40.324Z",
+ "updated_at": "2026-12-01T17:23:40.324Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -2479,6 +2479,36 @@
    "resources": []
   },
   {
+   "id": "2126961099807363551",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "模型能力对比视频",
+    "en": "Model comparison video"
+   },
+   "creator": {
+    "handle": "Nexoxh",
+    "name": "Nexo"
+   },
+   "original_post_url": "https://x.com/Nexoxh/status/2126961099807363551",
+   "posted_at": "2026-11-29T08:46:57.000Z",
+   "language": "en",
+   "duration_seconds": 35,
+   "views": 646328,
+   "likes": 6744,
+   "bookmarks": 2220,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126961021461950464/img/_-r5GaW6BFC26FUa.jpg",
+   "tools_reported": [
+    "Gemini 4 Argon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2104285370951012504",
    "models": [
     "opus-5.5"
@@ -4903,6 +4933,38 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2103059810547568640/img/yU6y3fQtRO9dTJEm.jpg",
    "tools_reported": [
     "crhq.ai"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126866422928126402",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "一战索姆河战役炮击模拟",
+    "en": "WWI Battle of the Somme artillery simulation"
+   },
+   "creator": {
+    "handle": "john__allard",
+    "name": "john allard"
+   },
+   "original_post_url": "https://x.com/john__allard/status/2126866422928126402",
+   "posted_at": "2026-11-29T02:30:45.000Z",
+   "language": "en",
+   "duration_seconds": 773,
+   "views": 379024,
+   "likes": 4203,
+   "bookmarks": 3266,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126852651350446080/img/0nB_dwBdxfgsEf84.jpg",
+   "tools_reported": [
+    "Astra",
+    "Codex",
+    "Blender"
    ],
    "reference_assets": true,
    "prompt": null,
@@ -11978,6 +12040,36 @@
    "resources": []
   },
   {
+   "id": "2127435702652588131",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "3D 角色泥塑与几何拼接建模对比",
+    "en": "3D character sculpting vs primitives comparison"
+   },
+   "creator": {
+    "handle": "Lumitri_x",
+    "name": "Lumitrix"
+   },
+   "original_post_url": "https://x.com/Lumitri_x/status/2127435702652588131",
+   "posted_at": "2026-11-30T16:12:52.000Z",
+   "language": "en",
+   "duration_seconds": 24,
+   "views": 154237,
+   "likes": 977,
+   "bookmarks": 881,
+   "views_checked_at": "2026-12-01T17:23:40.324Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127435230705332224/img/KAlAHkLQqetcNV80.jpg",
+   "tools_reported": [
+    "Gemini 4 Neon"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2122724998846775553",
    "models": [
     "opus-5.5"
@@ -12702,6 +12794,39 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116501114442989568/img/1fumM2lXlOzeSkIz.jpg",
    "tools_reported": [],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127448186683793494",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "酱菜品牌落地页生成速度与成本对比",
+    "en": "Pickle and mustard brand landing page speed test"
+   },
+   "creator": {
+    "handle": "nebiustf",
+    "name": "Nebius Token Factory"
+   },
+   "original_post_url": "https://x.com/nebiustf/status/2127448186683793494",
+   "posted_at": "2026-11-30T17:02:28.000Z",
+   "language": "en",
+   "duration_seconds": 42,
+   "views": 148069,
+   "likes": 371,
+   "bookmarks": 36,
+   "views_checked_at": "2026-12-01T17:23:40.324Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127447649158574080/img/TpdeTuYp11Ype6lr.jpg",
+   "tools_reported": [
+    "DeepSeek V4.1 Flash FAST",
+    "Nebius Token Factory",
+    "OpenCode",
+    "Claude Code"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -16937,6 +17062,38 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111428924748275712/img/ZMK9eZZdrkTsp2rS.jpg",
    "tools_reported": [
     "DeepSeek-V4.1-Flash-1017"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127071009669005783",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "四模型生成效果对比",
+    "en": "Four-model output comparison"
+   },
+   "creator": {
+    "handle": "AI_Screening",
+    "name": "Pranav Reddy"
+   },
+   "original_post_url": "https://x.com/AI_Screening/status/2127071009669005783",
+   "posted_at": "2026-11-29T16:03:42.000Z",
+   "language": "en",
+   "duration_seconds": 16,
+   "views": 112128,
+   "likes": 108,
+   "bookmarks": 27,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127070921039237120/img/uCxl7UHtTIwmJzry.jpg",
+   "tools_reported": [
+    "Gemini 4 Neon",
+    "GPT-6.2 Astra",
+    "GPT-6.2 Sol"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -22806,6 +22963,34 @@
     "Codex CLI"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127031529847095450",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "手指肌腱解剖动画",
+    "en": "Finger tendon anatomy animation"
+   },
+   "creator": {
+    "handle": "thegreatest_sv",
+    "name": "kiosa"
+   },
+   "original_post_url": "https://x.com/thegreatest_sv/status/2127031529847095450",
+   "posted_at": "2026-11-29T13:26:49.000Z",
+   "language": "en",
+   "duration_seconds": 30,
+   "views": 81042,
+   "likes": 1091,
+   "bookmarks": 1317,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127030523692273664/img/9u-a1-4e5KIN8oMI.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -34455,6 +34640,36 @@
    ]
   },
   {
+   "id": "2127084673738133825",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "模型运行耗时与质量对比",
+    "en": "Model runtime and quality comparison"
+   },
+   "creator": {
+    "handle": "pr0mptcat",
+    "name": "PromptCat"
+   },
+   "original_post_url": "https://x.com/pr0mptcat/status/2127084673738133825",
+   "posted_at": "2026-11-29T16:58:00.000Z",
+   "language": "en",
+   "duration_seconds": 18,
+   "views": 50883,
+   "likes": 251,
+   "bookmarks": 66,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127081151185514496/img/-gNuv_FdMIdpv3-S.jpg",
+   "tools_reported": [
+    "Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2105314602322174143",
    "models": [
     "sonnet-5.5"
@@ -37891,6 +38106,41 @@
    "resources": []
   },
   {
+   "id": "2127029072429830199",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "可交互3D视觉场景与运镜",
+    "en": "Interactive 3D visual scene with camera control"
+   },
+   "creator": {
+    "handle": "yoshi_visuals",
+    "name": "Yoshi / よっしぃ"
+   },
+   "original_post_url": "https://x.com/yoshi_visuals/status/2127029072429830199",
+   "posted_at": "2026-11-29T13:17:03.000Z",
+   "language": "ja",
+   "duration_seconds": 60,
+   "views": 44695,
+   "likes": 415,
+   "bookmarks": 482,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127028771387838465/img/7j7mnMwnKzkPat7M.jpg",
+   "tools_reported": [
+    "Three.js",
+    "WebGL2",
+    "GLSL",
+    "Claude Code",
+    "Gemini",
+    "Python"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2108644023330390194",
    "models": [
     "opus-5.5"
@@ -40217,6 +40467,34 @@
    "resources": []
   },
   {
+   "id": "2127432595998904636",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "产品发布宣传视频",
+    "en": "Product launch video showcase"
+   },
+   "creator": {
+    "handle": "Varcyyyy",
+    "name": "Varchasva"
+   },
+   "original_post_url": "https://x.com/Varcyyyy/status/2127432595998904636",
+   "posted_at": "2026-11-30T16:00:31.000Z",
+   "language": "en",
+   "duration_seconds": 11,
+   "views": 41193,
+   "likes": 1038,
+   "bookmarks": 913,
+   "views_checked_at": "2026-12-01T17:23:40.324Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127432524062486528/img/JjHQUXlv7g0-enzo.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103410995272020375",
    "models": [
     "opus-5.5"
@@ -42077,6 +42355,36 @@
     "fal",
     "Seedance",
     "Seedream"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127077001861406746",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "纯代码生成的3D恐怖短片",
+    "en": "Coded 3D horror short film"
+   },
+   "creator": {
+    "handle": "Aygramm_",
+    "name": "Ayomide Adeji"
+   },
+   "original_post_url": "https://x.com/Aygramm_/status/2127077001861406746",
+   "posted_at": "2026-11-29T16:27:31.000Z",
+   "language": "en",
+   "duration_seconds": 60,
+   "views": 38083,
+   "likes": 682,
+   "bookmarks": 758,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127076863533002752/img/bJQFEy-3G1qNdUqQ.jpg",
+   "tools_reported": [
+    "Three.js"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -45813,6 +46121,43 @@
     "Tripo P2",
     "JEF",
     "Blender MCP"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126966477441929257",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "动漫角色合成实景散步汇报视频",
+    "en": "Anime character reporter composited into walk vlog"
+   },
+   "creator": {
+    "handle": "nakazakifam",
+    "name": "中崎工房 | AIで1時間の仕事を5分で終わらせる人"
+   },
+   "original_post_url": "https://x.com/nakazakifam/status/2126966477441929257",
+   "posted_at": "2026-11-29T09:08:20.000Z",
+   "language": "ja",
+   "duration_seconds": 52,
+   "views": 32882,
+   "likes": 450,
+   "bookmarks": 486,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126965869196570624/img/moS_zvFgImn2CG2D.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Fable 5.2",
+    "Codex",
+    "GPT-Image",
+    "Gemini TTS",
+    "FFmpeg",
+    "Epidemic Sound",
+    "効果音ラボ"
    ],
    "reference_assets": true,
    "prompt": null,
@@ -52966,6 +53311,37 @@
    "resources": []
   },
   {
+   "id": "2127033628215390447",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "网页端PvP大型多人在线游戏早期原型",
+    "en": "Browser-based PvP MMORPG early prototype"
+   },
+   "creator": {
+    "handle": "mbkcry_burak",
+    "name": "restoremysoulll"
+   },
+   "original_post_url": "https://x.com/mbkcry_burak/status/2127033628215390447",
+   "posted_at": "2026-11-29T13:35:09.000Z",
+   "language": "tr",
+   "duration_seconds": 163,
+   "views": 26099,
+   "likes": 98,
+   "bookmarks": 43,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127031989718900736/img/USbi5OgpFcdPsoPa.jpg",
+   "tools_reported": [
+    "ChatGPT Astra",
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2109570204556824624",
    "models": [
     "opus-5.5"
@@ -55822,6 +56198,34 @@
    "bookmarks": 153,
    "views_checked_at": "2026-11-30T13:01:42.614Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112362021958426624/img/XIQV3x6_Q8z_mdxE.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126915515746759141",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "MCP辅助界面设计演示",
+    "en": "MCP-guided UI design showcase"
+   },
+   "creator": {
+    "handle": "oiharshit",
+    "name": "Harshit"
+   },
+   "original_post_url": "https://x.com/oiharshit/status/2126915515746759141",
+   "posted_at": "2026-11-29T05:45:49.000Z",
+   "language": "en",
+   "duration_seconds": 9,
+   "views": 23698,
+   "likes": 474,
+   "bookmarks": 519,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126914208973672448/img/RXuUSHM5JKP9E3uf.jpg",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -59690,6 +60094,48 @@
    ],
    "reference_assets": true,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127098680083693694",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "玻璃头骨内眼肌与颅神经联动动画",
+    "en": "Animated eye muscles and cranial nerves in glass skull"
+   },
+   "creator": {
+    "handle": "thegreatest_sv",
+    "name": "kiosa"
+   },
+   "original_post_url": "https://x.com/thegreatest_sv/status/2127098680083693694",
+   "posted_at": "2026-11-29T17:53:39.000Z",
+   "language": "en",
+   "duration_seconds": 30,
+   "views": 21446,
+   "likes": 398,
+   "bookmarks": 444,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127098589620912128/img/gQ_L0AoyGr_9VqCe.jpg",
+   "tools_reported": [
+    "Frontend Design",
+    "Superdesign",
+    "Skill Creator",
+    "Context7",
+    "Firecrawl",
+    "Superpowers",
+    "Ralph Loop"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/thegreatest_sv/status/2127098680083693694",
+    "length": 366,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2127098680083693694"
+   },
    "resources": []
   },
   {
@@ -69582,6 +70028,38 @@
    "resources": []
   },
   {
+   "id": "2127383205191848224",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "海盗船海景多模型生成效果对比",
+    "en": "Pirate ship ocean scene model comparison"
+   },
+   "creator": {
+    "handle": "Lummox_eth",
+    "name": "Lummox"
+   },
+   "original_post_url": "https://x.com/Lummox_eth/status/2127383205191848224",
+   "posted_at": "2026-11-30T12:44:15.000Z",
+   "language": "en",
+   "duration_seconds": 7,
+   "views": 16134,
+   "likes": 109,
+   "bookmarks": 72,
+   "views_checked_at": "2026-12-01T17:23:40.324Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127383145813102592/img/-FMnzf9ZsALZYWC0.jpg",
+   "tools_reported": [
+    "Fable 5.2",
+    "GPT-6 Astra",
+    "Kimi K3.1"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103830430189486358",
    "models": [
     "opus-5.5"
@@ -69805,6 +70283,37 @@
     "length": 46,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111365849793593530"
    },
+   "resources": []
+  },
+  {
+   "id": "2126968854505300365",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "角色3D模型微调进展",
+    "en": "Character 3D model fine-tuning in progress"
+   },
+   "creator": {
+    "handle": "kakowara24",
+    "name": "Kakko🌈"
+   },
+   "original_post_url": "https://x.com/kakowara24/status/2126968854505300365",
+   "posted_at": "2026-11-29T09:17:46.000Z",
+   "language": "ja",
+   "duration_seconds": 20,
+   "views": 16060,
+   "likes": 125,
+   "bookmarks": 79,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126968083810258944/img/MRegM9KjmagU9z72.jpg",
+   "tools_reported": [
+    "Codex",
+    "Gemini 4 Neon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -70117,6 +70626,41 @@
    "resources": []
   },
   {
+   "id": "2127049614985732465",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "手机应用大逃亡动画短片",
+    "en": "Animated short about escaping a phone"
+   },
+   "creator": {
+    "handle": "RatteSub",
+    "name": "Ratte*【らて☕】🎬AI動画クリエイター"
+   },
+   "original_post_url": "https://x.com/RatteSub/status/2127049614985732465",
+   "posted_at": "2026-11-29T14:38:41.000Z",
+   "language": "ja",
+   "duration_seconds": 238,
+   "views": 15814,
+   "likes": 487,
+   "bookmarks": 17,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127048202868400128/img/DV23Qwxzm1y82Ivl.jpg",
+   "tools_reported": [
+    "Seedance 2.5",
+    "GPT Sunburst 2.6",
+    "Nano Banana Pro",
+    "Suno",
+    "ElevenLabs",
+    "Fable 5.2"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2116466573846438062",
    "models": [
     "opus-5.5"
@@ -70324,6 +70868,39 @@
     "ESA WorldCover",
     "TomTom API",
     "Open-Meteo"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126976460724564358",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "Blender 3D模型迭代优化",
+    "en": "Iterative 3D modeling in Blender"
+   },
+   "creator": {
+    "handle": "evilrabbit_",
+    "name": "Evil Rabbit"
+   },
+   "original_post_url": "https://x.com/evilrabbit_/status/2126976460724564358",
+   "posted_at": "2026-11-29T09:48:00.000Z",
+   "language": "en",
+   "duration_seconds": 44,
+   "views": 15734,
+   "likes": 205,
+   "bookmarks": 160,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126975780442062848/img/1ASS2O4tnaFDCVj8.jpg",
+   "tools_reported": [
+    "Evil Code",
+    "Tripo API",
+    "GPT Image 2",
+    "Blender"
    ],
    "reference_assets": true,
    "prompt": null,
@@ -73323,6 +73900,36 @@
    "resources": []
   },
   {
+   "id": "2127011444713799914",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "纸艺立体书风格动物动画",
+    "en": "Paper pop-up book animal animation"
+   },
+   "creator": {
+    "handle": "ai_am_furufuru",
+    "name": "ふるふるの大冒険/Furufuru’s Epic Adventure"
+   },
+   "original_post_url": "https://x.com/ai_am_furufuru/status/2127011444713799914",
+   "posted_at": "2026-11-29T12:07:01.000Z",
+   "language": "ja",
+   "duration_seconds": 60,
+   "views": 14311,
+   "likes": 149,
+   "bookmarks": 119,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127011301197254656/img/K0MrrMuNm3JGdQYn.jpg",
+   "tools_reported": [
+    "Nano Banana"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103836147277345052",
    "models": [
     "opus-5.5"
@@ -74797,6 +75404,42 @@
    "resources": []
   },
   {
+   "id": "2127390984183095364",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "肯尼迪机场实时3D数字孪生",
+    "en": "Live 3D digital twin of JFK Airport"
+   },
+   "creator": {
+    "handle": "KevinVaghasiya5",
+    "name": "Kevin"
+   },
+   "original_post_url": "https://x.com/KevinVaghasiya5/status/2127390984183095364",
+   "posted_at": "2026-11-30T13:15:10.000Z",
+   "language": "en",
+   "duration_seconds": 34,
+   "views": 13706,
+   "likes": 148,
+   "bookmarks": 102,
+   "views_checked_at": "2026-12-01T17:23:40.324Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127390250322604032/img/DNv3otFHbfdwAwy9.jpg",
+   "tools_reported": [
+    "Fable 5.2"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/KevinVaghasiya5/status/2127754080634462513",
+    "length": 298,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2127390984183095364"
+   },
+   "resources": []
+  },
+  {
    "id": "2102634536660316557",
    "models": [
     "opus-5.5"
@@ -75016,6 +75659,34 @@
     "Roblox Studio MCP"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127020835286528041",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "模型生成视频展示",
+    "en": "Model-generated video showcase"
+   },
+   "creator": {
+    "handle": "yungsiege_",
+    "name": "Yung Siege"
+   },
+   "original_post_url": "https://x.com/yungsiege_/status/2127020835286528041",
+   "posted_at": "2026-11-29T12:44:19.000Z",
+   "language": "en",
+   "duration_seconds": 109,
+   "views": 13673,
+   "likes": 282,
+   "bookmarks": 357,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127020736720367616/img/PXx8GPTYaLPz2D4l.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -77022,6 +77693,34 @@
    "resources": []
   },
   {
+   "id": "2127349766879158340",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "可自由漫游的3D梦境场景",
+    "en": "Explorable 3D Dream World"
+   },
+   "creator": {
+    "handle": "Keyfobe",
+    "name": "سلطان"
+   },
+   "original_post_url": "https://x.com/Keyfobe/status/2127349766879158340",
+   "posted_at": "2026-11-30T10:31:23.000Z",
+   "language": "ar",
+   "duration_seconds": 42,
+   "views": 12868,
+   "likes": 136,
+   "bookmarks": 96,
+   "views_checked_at": "2026-12-01T17:23:40.324Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127349213235204096/img/JkapWjhLi37Tw9N2.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103540805575278645",
    "models": [
     "opus-5.5"
@@ -77139,6 +77838,36 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2102869783410855936/img/W9gqz2XicYmNbTn7.jpg",
    "tools_reported": [],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127447181577900387",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "雪景3D场景并排对比",
+    "en": "Snowy 3D Scene Side-by-Side"
+   },
+   "creator": {
+    "handle": "pr0mptcat",
+    "name": "PromptCat"
+   },
+   "original_post_url": "https://x.com/pr0mptcat/status/2127447181577900387",
+   "posted_at": "2026-11-30T16:58:28.000Z",
+   "language": "en",
+   "duration_seconds": 19,
+   "views": 12801,
+   "likes": 126,
+   "bookmarks": 41,
+   "views_checked_at": "2026-12-01T17:23:40.324Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127447047506628608/img/H8DKQA3Kr8BOUDpE.jpg",
+   "tools_reported": [
+    "Opus 5.6"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -78045,6 +78774,36 @@
     "FFmpeg",
     "OpenCV",
     "Playwright/Chromium"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126971930930475189",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "完整视频生成效果对比",
+    "en": "Side-by-side full video generation comparison"
+   },
+   "creator": {
+    "handle": "satyaXBT",
+    "name": "satyaxbt"
+   },
+   "original_post_url": "https://x.com/satyaXBT/status/2126971930930475189",
+   "posted_at": "2026-11-29T09:30:00.000Z",
+   "language": "in",
+   "duration_seconds": 10,
+   "views": 12517,
+   "likes": 171,
+   "bookmarks": 111,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126949943525195776/img/lIxkiIy7vGktkRLd.jpg",
+   "tools_reported": [
+    "Gemini Neon"
    ],
    "reference_assets": true,
    "prompt": null,
@@ -84627,6 +85386,34 @@
     "GPT-5.4"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127241702822068279",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "《无尽的玩笑》风格荒诞短片",
+    "en": "Absurd Infinite Jest themed short video"
+   },
+   "creator": {
+    "handle": "aidenybai",
+    "name": "Aiden Bai"
+   },
+   "original_post_url": "https://x.com/aidenybai/status/2127241702822068279",
+   "posted_at": "2026-11-30T03:21:58.000Z",
+   "language": "en",
+   "duration_seconds": 143,
+   "views": 10290,
+   "likes": 127,
+   "bookmarks": 30,
+   "views_checked_at": "2026-12-01T17:23:40.324Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127241111135727616/img/VICLffZ3xYXJk1EN.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -94726,6 +95513,39 @@
    "resources": []
   },
   {
+   "id": "2127414033221554241",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "纯代码生成的3D汽车模型合集",
+    "en": "Procedural 3D car models collection"
+   },
+   "creator": {
+    "handle": "_satyam_ai",
+    "name": "Satyam Kumar"
+   },
+   "original_post_url": "https://x.com/_satyam_ai/status/2127414033221554241",
+   "posted_at": "2026-11-30T14:46:45.000Z",
+   "language": "en",
+   "duration_seconds": 16,
+   "views": 6334,
+   "likes": 140,
+   "bookmarks": 135,
+   "views_checked_at": "2026-12-01T17:23:40.324Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127409005077409792/img/nEbuO19RBKFZYpDm.jpg",
+   "tools_reported": [
+    "Python",
+    "gpt-6.2-astra",
+    "Three.js",
+    "Cycles"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2123055984243511482",
    "models": [
     "opus-5.5"
@@ -94791,6 +95611,36 @@
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103089094666686850"
    },
    "resources": []
+  },
+  {
+   "id": "2126867738228645962",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "随滚动交互的等距风作品集界面",
+    "en": "Scroll-reactive isometric portfolio UI"
+   },
+   "creator": {
+    "handle": "viktoroddy",
+    "name": "Viktor Oddy"
+   },
+   "original_post_url": "https://x.com/viktoroddy/status/2126867738228645962",
+   "posted_at": "2026-11-29T02:35:58.000Z",
+   "language": "en",
+   "duration_seconds": 7,
+   "views": 6283,
+   "likes": 129,
+   "bookmarks": 77,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126867605566980096/img/y8rrdoFm-m1_vWRE.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": [
+    "https://motionsites.ai/?prompt=photo-room"
+   ]
   },
   {
    "id": "2110423328016220179",
@@ -95420,6 +96270,34 @@
     "Luna 6",
     "Sonnet 5.5"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126937152395325493",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "极寒天气电网运行模拟",
+    "en": "Cold weather power grid simulation"
+   },
+   "creator": {
+    "handle": "konstantinsaifo",
+    "name": "Konstantin Saifoulline"
+   },
+   "original_post_url": "https://x.com/konstantinsaifo/status/2126937152395325493",
+   "posted_at": "2026-11-29T07:11:48.000Z",
+   "language": "en",
+   "duration_seconds": 36,
+   "views": 5945,
+   "likes": 124,
+   "bookmarks": 104,
+   "views_checked_at": "2026-12-01T01:17:14.964Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126936872995704832/img/43tApC0_dNlw6AcU.jpg",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []

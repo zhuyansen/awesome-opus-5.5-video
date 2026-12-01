@@ -1,6 +1,6 @@
 # Product demos & ads
 
-291 works, 51 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+293 works, 51 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -123,6 +123,7 @@
 | [Roblox Studio UI builder plugin demo](https://x.com/MyCodeCoach/status/2103235914273370394) | Opus 5.5 | [@MyCodeCoach](https://x.com/MyCodeCoach) | 6:33 | — |
 | [AI-generated brand guideline demo](https://x.com/PancaSeptiana/status/2103024285174673413) | Opus 5.5 | [@PancaSeptiana](https://x.com/PancaSeptiana) | 0:15 | — |
 | [Acrylic planner cover design](https://x.com/Xian0063/status/2120135845453947205) | Opus 5.5 | [@Xian0063](https://x.com/Xian0063) | 1:22 | — |
+| [Product launch video showcase](https://x.com/Varcyyyy/status/2127432595998904636) | Opus 5.5 | [@Varcyyyy](https://x.com/Varcyyyy) | 0:11 | — |
 | [Product promo video in two aspect ratios](https://x.com/aiwarts/status/2103419586964316483) | Opus 5.5 | [@aiwarts](https://x.com/aiwarts) | 0:30 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103419586964316483) |
 | [CapLog app update promo video](https://x.com/mommmkan/status/2105242269536354704) | Opus 5.5 | [@mommmkan](https://x.com/mommmkan) | 0:26 | — |
 | [Car-modifying app recreated with one Opus 5.5 prompt](https://x.com/ErnestoSOFTWARE/status/2104955803492864077) | Opus 5.5 | [@ErnestoSOFTWARE](https://x.com/ErnestoSOFTWARE) | 0:14 | — |
@@ -170,6 +171,7 @@
 | [Run&Grow app showcase](https://x.com/utkarshbuilds_/status/2104039850060173761) | Opus 5.5 | [@utkarshbuilds_](https://x.com/utkarshbuilds_) | 0:15 | — |
 | [Comic-book style product ad](https://x.com/ladprofit/status/2103551010522399116) | Opus 5.5 | [@ladprofit](https://x.com/ladprofit) | 0:32 | — |
 | [Promo video for a science-based book](https://x.com/M_Adrian2/status/2103904736160120935) | Opus 5.5 | [@M_Adrian2](https://x.com/M_Adrian2) | 1:00 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103904736160120935) |
+| [MCP-guided UI design showcase](https://x.com/oiharshit/status/2126915515746759141) | Opus 5.5 | [@oiharshit](https://x.com/oiharshit) | 0:09 | — |
 | [Dashboard redesign prototype](https://x.com/PostiauxCharles/status/2117624804664647707) | Opus 5.5 | [@PostiauxCharles](https://x.com/PostiauxCharles) | 0:14 | — |
 | [Directed-camera product ad spot](https://x.com/aresotik/status/2105356128129597559) | Opus 5.5 | [@aresotik](https://x.com/aresotik) | 0:49 | — |
 | [Pixar-style animated song ad](https://x.com/0xROAS/status/2120520242136826183) | Opus 5.5 | [@0xROAS](https://x.com/0xROAS) | 1:51 | — |
