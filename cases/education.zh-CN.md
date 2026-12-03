@@ -1,6 +1,6 @@
 # 科普讲解
 
-共 252 个作品，其中 62 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 253 个作品，其中 63 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -211,6 +211,7 @@
 | [板块漂移主题音乐动画视频](https://x.com/kevin_t_ngo/status/2108208479358026208) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 2:21 | — |
 | [特斯拉Roadster科普讲解视频](https://x.com/KeWai386772/status/2111440772998599022) | Opus 5.5 | [@KeWai386772](https://x.com/KeWai386772) | 2:54 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2111440772998599022) |
 | [互动式机器人工程实验室](https://x.com/0xForem/status/2113624961822646351) | Opus 5.5 | [@0xForem](https://x.com/0xForem) | 0:46 | — |
+| [扁平矢量风小狗逐周成长科普动画](https://x.com/TAYL7N/status/2127811870211887612) | Opus 5.5 | [@TAYL7N](https://x.com/TAYL7N) | 2:47 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2127811870211887612) |
 | [家庭网络设备交互式图解](https://x.com/0xCodila/status/2113693154130215237) | Opus 5.5 | [@0xCodila](https://x.com/0xCodila) | 0:28 | — |
 | [人体解剖科普视频](https://x.com/zeuuss_01/status/2115889104617431257) | Opus 5.5 | [@zeuuss_01](https://x.com/zeuuss_01) | 0:54 | — |
 | [明亮风格地形地图解说](https://x.com/lemomo_ai/status/2120084499736457604) | Opus 5.5 | [@lemomo_ai](https://x.com/lemomo_ai) | 0:52 | — |

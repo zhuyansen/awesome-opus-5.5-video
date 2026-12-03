@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 542 个作品，其中 114 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 546 个作品，其中 116 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -449,6 +449,7 @@
 | [程序化法术特效与音效](https://x.com/majidmanzarpour/status/2102586912993116411) | Opus 5.5 | [@majidmanzarpour](https://x.com/majidmanzarpour) | 1:39 | — |
 | [斯特林发动机三维设计与渲染](https://x.com/sibucho_labo/status/2125882250872946865) | Opus 5.5 | [@sibucho_labo](https://x.com/sibucho_labo) | 0:29 | — |
 | [像素艺术与高斯泼溅实验](https://x.com/nao3art/status/2123523032362967180) | Opus 5.5 | [@nao3art](https://x.com/nao3art) | 0:44 | — |
+| [极夜中倾覆的冰山](https://x.com/AIMevzulari/status/2127733025265848559) | Opus 5.5 | [@AIMevzulari](https://x.com/AIMevzulari) | 1:02 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2127733025265848559) |
 | [用Blender和代码制作的像素世界](https://x.com/aicreataro/status/2109598040889942476) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 1:06 | — |
 | [机械圣甲虫动画](https://x.com/Lummox_eth/status/2117649956777361809) | Opus 5.5 | [@Lummox_eth](https://x.com/Lummox_eth) | 0:17 | — |
 | [西瓜果冻Three.js互动实验](https://x.com/Abmankendrick/status/2105675232954474831) | Opus 5.5 | [@Abmankendrick](https://x.com/Abmankendrick) | 0:27 | — |
@@ -507,6 +508,7 @@
 | [黏土风格贴图村庄地图](https://x.com/rehan_shei/status/2114863015577465302) | Opus 5.5 | [@rehan_shei](https://x.com/rehan_shei) | 0:18 | — |
 | [用JS和WebGL制作的程序化森林场景](https://x.com/measure_plan/status/2104634071628337167) | Sonnet 5.5 | [@measure_plan](https://x.com/measure_plan) | 0:35 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2104634071628337167) |
 | [环绕船只的海蛇动画](https://x.com/Stefan_3D_AI/status/2120039417981333599) | Opus 5.5 | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | 0:32 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2120039417981333599) |
+| [Three.js 自然水景与树林三维场景](https://x.com/Frtnel/status/2127745674045268431) | Opus 5.5 | [@Frtnel](https://x.com/Frtnel) | 0:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2127745674045268431) |
 | [程序化材质测试](https://x.com/wizardbrainz/status/2112599376438907310) | Opus 5.5 | [@wizardbrainz](https://x.com/wizardbrainz) | 0:10 | — |
 | [像素风宣传动画](https://x.com/dummerspast39/status/2111957286620930535) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 4:32 | — |
 | [Blender制作山手线电车三维场景](https://x.com/GobunmeS/status/2126548961855246716) | Opus 5.5 | [@GobunmeS](https://x.com/GobunmeS) | 0:21 | — |
@@ -515,6 +517,7 @@
 | [吊顶管线碰撞自动重排](https://x.com/Solvaix/status/2118782889806467483) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 1:06 | — |
 | [平面图转制的3D模型与视频](https://x.com/uncle_render/status/2103707225646936402) | Opus 5.5 | [@uncle_render](https://x.com/uncle_render) | 0:47 | — |
 | [基于像素画制作的3D直播间](https://x.com/balaena01/status/2103450061275586618) | Opus 5.5 | [@balaena01](https://x.com/balaena01) | 0:14 | — |
+| [浏览器纯代码生成的 3D 世界与武士场景](https://x.com/OmedVibeCodes/status/2127735965846208588) | Sonnet 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:30 | — |
 | [大阪城线条生成3D动画](https://x.com/ria_aicreator/status/2102574373886697648) | Opus 5.5 | [@ria_aicreator](https://x.com/ria_aicreator) | 0:37 | — |
 | [黑洞吞噬恒星动画](https://x.com/adonis_singh/status/2103816126778003746) | Opus 5.5 | [@adonis_singh](https://x.com/adonis_singh) | 0:28 | — |
 | [Three.js 制作的 H200 GPU 三维模型](https://x.com/dummerspast39/status/2113749909065101494) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 0:30 | — |
@@ -529,6 +532,7 @@
 | [卡通渲染海洋中的鲸鱼跃出模拟](https://x.com/camperaigg/status/2118069524306284556) | Fable 5.5 (preview) | [@camperaigg](https://x.com/camperaigg) | 0:31 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2118069524306284556) |
 | [汇集果冻鱼群的泳池场景](https://x.com/vib3coded/status/2115912302272618696) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:16 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2115912302272618696) |
 | [仿生模拟植物合成器](https://x.com/parhelion318/status/2123982460090503626) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 0:23 | — |
+| [SpaceX星舰抵达火星3D动画](https://x.com/ThreeDeDaniel/status/2127812644233003128) | Opus 5.5 | [@ThreeDeDaniel](https://x.com/ThreeDeDaniel) | 2:21 | — |
 | [训练Opus绘制像素画技能](https://x.com/BeamManP/status/2103555482095149320) | Opus 5.5 | [@BeamManP](https://x.com/BeamManP) | 0:45 | — |
 | [雨中日式庭院鹿威模拟](https://x.com/mizugame_22/status/2103822799580307674) | Opus 5.5 | [@mizugame_22](https://x.com/mizugame_22) | 0:15 | — |
 | [纯代码生成的3D汽车模型合集](https://x.com/_satyam_ai/status/2127414033221554241) | Opus 5.5 | [@_satyam_ai](https://x.com/_satyam_ai) | 0:16 | — |

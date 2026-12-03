@@ -1,6 +1,6 @@
 # Explainers & education
 
-252 works, 62 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+253 works, 63 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -211,6 +211,7 @@
 | [Plate tectonics music video animation](https://x.com/kevin_t_ngo/status/2108208479358026208) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 2:21 | — |
 | [Tesla Roadster explainer video](https://x.com/KeWai386772/status/2111440772998599022) | Opus 5.5 | [@KeWai386772](https://x.com/KeWai386772) | 2:54 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111440772998599022) |
 | [Interactive robotics engineering lab](https://x.com/0xForem/status/2113624961822646351) | Opus 5.5 | [@0xForem](https://x.com/0xForem) | 0:46 | — |
+| [Flat-vector puppy-by-week explainer animation](https://x.com/TAYL7N/status/2127811870211887612) | Opus 5.5 | [@TAYL7N](https://x.com/TAYL7N) | 2:47 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2127811870211887612) |
 | [Interactive diagram of home network devices](https://x.com/0xCodila/status/2113693154130215237) | Opus 5.5 | [@0xCodila](https://x.com/0xCodila) | 0:28 | — |
 | [Human anatomy explainer video](https://x.com/zeuuss_01/status/2115889104617431257) | Opus 5.5 | [@zeuuss_01](https://x.com/zeuuss_01) | 0:54 | — |
 | [Bright terrain map explainer](https://x.com/lemomo_ai/status/2120084499736457604) | Opus 5.5 | [@lemomo_ai](https://x.com/lemomo_ai) | 0:52 | — |

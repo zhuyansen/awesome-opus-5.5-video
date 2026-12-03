@@ -1,6 +1,6 @@
 # 模型对比
 
-共 653 个作品，其中 210 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 659 个作品，其中 210 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -126,6 +126,7 @@
 | [四种模型同一提示词的生成效果对比](https://x.com/EnvolDev/status/2116613174409748591) | Opus 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
 | [游戏构建模型对比](https://x.com/quadcode_ai/status/2103493431238570124) | Opus 5.5 | [@quadcode_ai](https://x.com/quadcode_ai) | 0:25 | — |
 | [果冻物理效果对比](https://x.com/MatoToushi/status/2104819480664936749) | Opus 5.5 | [@MatoToushi](https://x.com/MatoToushi) | 0:31 | — |
+| [不同版本模型生成效果对比](https://x.com/pr0mptcat/status/2127696590420795501) | Opus 5.5 | [@pr0mptcat](https://x.com/pr0mptcat) | 0:27 | — |
 | [真人与 Opus 5.5 对比视频](https://x.com/Papaocus/status/2103188829004050700) | Opus 5.5 | [@Papaocus](https://x.com/Papaocus) | 0:48 | — |
 | [植被与火焰场景效果对比](https://x.com/rubenssoto_ai/status/2122879969420566740) | Opus 5.5 | [@rubenssoto_ai](https://x.com/rubenssoto_ai) | 0:30 | — |
 | [山地卡车场景对比](https://x.com/0xmurasame/status/2122740421256474787) | Opus 5.5 | [@0xmurasame](https://x.com/0xmurasame) | 0:09 | — |
@@ -151,6 +152,7 @@
 | [AI模型发布视频对比](https://x.com/whydeso/status/2112171076184584469) | Opus 5.5 | [@whydeso](https://x.com/whydeso) | 0:46 | — |
 | [像素骑士：纯模型与技能加持对比](https://x.com/yugen_matuni/status/2102623847166116294) | Opus 5.5 | [@yugen_matuni](https://x.com/yugen_matuni) | 0:15 | — |
 | [彩虹弹簧走楼梯模型测试](https://x.com/noclipepe/status/2110351087089647783) | Opus 5.5 | [@noclipepe](https://x.com/noclipepe) | 0:34 | — |
+| [体素风荷马云端滑板](https://x.com/aimlapi/status/2127887176876609721) | Opus 5.5 | [@aimlapi](https://x.com/aimlapi) | 0:20 | — |
 | [多模型同提示词生成效果与速度对比](https://x.com/JamesMalsawm/status/2123967133084516858) | Opus 5.5 | [@JamesMalsawm](https://x.com/JamesMalsawm) | 0:29 | — |
 | [多模型生成生物竞速对比](https://x.com/muratomo_app/status/2103677323090505926) | Opus 5.5 | [@muratomo_app](https://x.com/muratomo_app) | 0:15 | — |
 | [三维游戏并排对比](https://x.com/gigabit_million/status/2120083155281670630) | Opus 5.5 | [@gigabit_million](https://x.com/gigabit_million) | 0:28 | — |
@@ -162,6 +164,7 @@
 | [AK-47 3D模型并排对比](https://x.com/luckeyfaraday/status/2111886984440381903) | Opus 5.5 | [@luckeyfaraday](https://x.com/luckeyfaraday) | 0:24 | — |
 | [AI实验室像素画风格对比](https://x.com/DotCSV/status/2102896366909358276) | Opus 5.5 | [@DotCSV](https://x.com/DotCSV) | 2:38 | — |
 | [熔岩灯三维场景对比](https://x.com/bridgemindai/status/2110050421184360718) | Opus 5.5 | [@bridgemindai](https://x.com/bridgemindai) | 0:10 | — |
+| [纯代码生成视频模型效果对比](https://x.com/SUOHA_AI/status/2127671743905231056) | Opus 5.5 | [@SUOHA_AI](https://x.com/SUOHA_AI) | 1:01 | — |
 | [果冻物理效果迭代对比](https://x.com/vib3coded/status/2103822857155313953) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103822857155313953) |
 | [Opus 5.5对比Gemini 4与GPT 6](https://x.com/AdityaJhajhar12/status/2110223026549850196) | Opus 5.5 | [@AdityaJhajhar12](https://x.com/AdityaJhajhar12) | 0:30 | — |
 | [夏日火车生成效果对比](https://x.com/SamgreyAi/status/2120635583089234195) | Opus 5.5 | [@SamgreyAi](https://x.com/SamgreyAi) | 0:10 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2120635583089234195) |
@@ -173,6 +176,7 @@
 | [Sonnet 与 Opus 动效视频对比](https://x.com/Jakartalk/status/2117914542768353747) | Opus 5.5 / Sonnet 5.5 | [@Jakartalk](https://x.com/Jakartalk) | 0:41 | — |
 | [Fable 5.5与GPT 6.1对比测试](https://x.com/SPAC89/status/2105783511433318451) | Fable 5.5 (preview) | [@SPAC89](https://x.com/SPAC89) | 0:20 | — |
 | [黑洞场景对比](https://x.com/yohakujpn/status/2113690050538164603) | Opus 5.5 | [@yohakujpn](https://x.com/yohakujpn) | 0:45 | — |
+| [同提示词不同时期生成效果对比](https://x.com/remoteugur/status/2127746687083196877) | Opus 5.5 | [@remoteugur](https://x.com/remoteugur) | 0:16 | — |
 | [Opus 与 Fable 场景对比](https://x.com/developedbyed/status/2119898145777983634) | Opus 5.5 | [@developedbyed](https://x.com/developedbyed) | 0:12 | — |
 | [单文件 Minecraft 游戏](https://x.com/dummerspast39/status/2106834027332411885) | Opus 5.5 | [@dummerspast39](https://x.com/dummerspast39) | 1:10 | — |
 | [风暴海上直升机救援3D场景对比](https://x.com/pr0mptcat/status/2125301257439170740) | Opus 5.5 | [@pr0mptcat](https://x.com/pr0mptcat) | 0:19 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2125301257439170740) |
@@ -275,6 +279,7 @@
 | [太阳朋克城市着色器基准测试](https://x.com/danveloper/status/2102483043252424986) | Opus 5.5 | [@danveloper](https://x.com/danveloper) | 0:18 | — |
 | [四冲程发动机原理讲解对比](https://x.com/higgsfield_ai/status/2114859793173324075) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:44 | — |
 | [AI模型对决动画](https://x.com/blueemi99/status/2107129409576599730) | Fable 5.5 (preview) | [@blueemi99](https://x.com/blueemi99) | 3:00 | — |
+| [多模型同提示词耗时与成本对比](https://x.com/vibecoderoliver/status/2127764674213302380) | Sonnet 5.5 | [@vibecoderoliver](https://x.com/vibecoderoliver) | 0:12 | — |
 | [微型角色动画对比](https://x.com/0xPorterio/status/2116108534051905642) | Opus 5.5 | [@0xPorterio](https://x.com/0xPorterio) | 0:29 | — |
 | [瓶中风暴Blender对比测试](https://x.com/MrTacticalX/status/2112184796419883354) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:25 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112184796419883354) |
 | [萤火虫罐场景对比](https://x.com/0xRhinoX/status/2110382089476407630) | Opus 5.5 | [@0xRhinoX](https://x.com/0xRhinoX) | 0:39 | — |
@@ -381,6 +386,7 @@
 | [Opus 5.5 与 Fable 5.2 照片级动画对比测试](https://x.com/DanielZambrini/status/2124959671714812281) | Opus 5.5 | [@DanielZambrini](https://x.com/DanielZambrini) | 0:30 | — |
 | [3D AK-47 生成对比](https://x.com/luckeyfaraday/status/2120157341102276769) | Opus 5.5 | [@luckeyfaraday](https://x.com/luckeyfaraday) | 0:21 | — |
 | [动漫格斗游戏开发对比测试](https://x.com/higgsfield_ai/status/2110449758439723292) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:30 | — |
+| [三大模型游戏生成效果对比](https://x.com/PlayAstrocade/status/2127837074363674715) | Opus 5.5 | [@PlayAstrocade](https://x.com/PlayAstrocade) | 0:12 | — |
 | [四款模型生成的雪中东京站3D场景](https://x.com/muku_sns/status/2123350518856597619) | Opus 5.5 | [@muku_sns](https://x.com/muku_sns) | 0:10 | — |
 | [诺基亚3310重设计对比](https://x.com/AIMind_Ai/status/2117595286109315107) | Opus 5.5 | [@AIMind_Ai](https://x.com/AIMind_Ai) | 0:25 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2117595286109315107) |
 | [发动机构造模型对比](https://x.com/kinderlayer/status/2116486096771043419) | Opus 5.5 | [@kinderlayer](https://x.com/kinderlayer) | 0:12 | — |

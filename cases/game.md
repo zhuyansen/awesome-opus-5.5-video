@@ -1,6 +1,6 @@
 # Games
 
-499 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+502 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -202,6 +202,7 @@
 | [Family-built Roblox squishy game](https://x.com/minchoi/status/2106114830780223567) | Opus 5.5 | [@minchoi](https://x.com/minchoi) | 1:25 | — |
 | [Turn-based fantasy game](https://x.com/MengTo/status/2118590363225210899) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:00 | — |
 | [Interactive jelly watermelon toy](https://x.com/vib3coded/status/2106056420131029473) | Opus 5.5 / Fable 5.5 (preview) | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106056420131029473) |
+| [Wedding videographer simulator prototype](https://x.com/fal/status/2127882554216706405) | Opus 5.5 | [@fal](https://x.com/fal) | 0:40 | — |
 | [Roblox game UI kit](https://x.com/netgraphicss/status/2120860182901305465) | Opus 5.5 | [@netgraphicss](https://x.com/netgraphicss) | 0:30 | — |
 | [Roblox agent-built game interface](https://x.com/killahdev/status/2114175291451187460) | Opus 5.5 | [@killahdev](https://x.com/killahdev) | 0:25 | — |
 | [Procedural magic FPS game evolution](https://x.com/izumisatoshi05/status/2103438227885703299) | Opus 5.5 | [@izumisatoshi05](https://x.com/izumisatoshi05) | 1:12 | — |
@@ -276,6 +277,7 @@
 | [Single-player story RPG with orc hero](https://x.com/theparuchh/status/2115133076904759611) | Opus 5.5 | [@theparuchh](https://x.com/theparuchh) | 3:52 | — |
 | [Minecraft-style clone built from scratch](https://x.com/ai_for_success/status/2103699277826740425) | Opus 5.5 | [@ai_for_success](https://x.com/ai_for_success) | 1:32 | — |
 | [Playable Game Boy scene from one prompt](https://x.com/numaausaumon/status/2112186912060654023) | Opus 5.5 | [@numaausaumon](https://x.com/numaausaumon) | 1:09 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112186912060654023) |
+| [Playable 3D snowy mountain survival game](https://x.com/Pluvio9yte/status/2127681690504167908) | Opus 5.5 | [@Pluvio9yte](https://x.com/Pluvio9yte) | 0:45 | — |
 | [Browser-based PvP MMORPG early prototype](https://x.com/mbkcry_burak/status/2127033628215390447) | Opus 5.5 | [@mbkcry_burak](https://x.com/mbkcry_burak) | 2:43 | — |
 | [Vibe-coded UI for an upcoming game](https://x.com/MyCodeCoach/status/2102755825911845128) | Opus 5.5 | [@MyCodeCoach](https://x.com/MyCodeCoach) | 0:24 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102755825911845128) |
 | [Aestra permadeath online RPG](https://x.com/M__Houser/status/2115438489995190285) | Opus 5.5 | [@M__Houser](https://x.com/M__Houser) | 0:20 | — |
@@ -454,6 +456,7 @@
 | [Playable island game preview](https://x.com/maxt3chno/status/2106838003561672708) | Opus 5.5 / Fable 5.5 (preview) | [@maxt3chno](https://x.com/maxt3chno) | 1:58 | — |
 | [Spinning apples Roblox game](https://x.com/JohnKlerAI/status/2103582509699313804) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:54 | — |
 | [Custom-character Smash Bros-like game](https://x.com/shi3z/status/2102693511124713497) | Opus 5.5 | [@shi3z](https://x.com/shi3z) | 0:37 | — |
+| [Mobile game prototype](https://x.com/Peache0e/status/2127795564800536732) | Opus 5.5 | [@Peache0e](https://x.com/Peache0e) | 0:28 | — |
 | [Superhero flying game world](https://x.com/ashen_one/status/2114414708270739508) | Opus 5.5 | [@ashen_one](https://x.com/ashen_one) | 2:03 | — |
 | [Sci-fi FPS boss fight](https://x.com/Rubzem/status/2119449738592571559) | Opus 5.5 | [@Rubzem](https://x.com/Rubzem) | 0:51 | — |
 | [Another World ZX Spectrum Next port](https://x.com/em00k_/status/2103837016186339466) | Opus 5.5 | [@em00k_](https://x.com/em00k_) | 4:48 | — |

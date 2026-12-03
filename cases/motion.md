@@ -1,6 +1,6 @@
 # Motion graphics & UI
 
-382 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+386 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@
 | [Code-Generated Audiovisual Animation](https://x.com/AndyL5cc/status/2104060535415476361) | Opus 5.5 | [@AndyL5cc](https://x.com/AndyL5cc) | 2:48 | — |
 | [Day-of-week kinetic motion graphic with BGM](https://x.com/nokonoko_1203/status/2105922366190784915) | Opus 5.5 | [@nokonoko_1203](https://x.com/nokonoko_1203) | 0:30 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105922366190784915) |
 | [CoAnimator app animation demo](https://x.com/rege_dev/status/2102498682931441977) | Opus 5.5 | [@rege_dev](https://x.com/rege_dev) | 0:50 | — |
+| [Code-generated audiovisual animation](https://x.com/pradeepXkapoor/status/2127874867366449265) | Opus 5.5 | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 0:40 | — |
 | [80-second glass and gold-leaf mosaic film](https://x.com/LCSlates/status/2102503027340988559) | Opus 5.5 | [@LCSlates](https://x.com/LCSlates) | 1:20 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102503027340988559) |
 | [Code-built visual effects sequence](https://x.com/Ssr360535694/status/2122934850407510386) | Opus 5.5 | [@Ssr360535694](https://x.com/Ssr360535694) | 0:15 | — |
 | [Code-generated frame animation](https://x.com/LexnLin/status/2119558994352304202) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:37 | — |
@@ -234,12 +235,14 @@
 | [Motion design piece with custom 3D models](https://x.com/MengTo/status/2103825139964227999) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 0:41 | — |
 | [Ideas turned into motion graphics](https://x.com/0xnicc0/status/2117231169301369311) | Opus 5.5 | [@0xnicc0](https://x.com/0xnicc0) | 0:14 | — |
 | [Lesmana template preloader animation](https://x.com/RalconStudio/status/2122302314476343667) | Opus 5.5 | [@RalconStudio](https://x.com/RalconStudio) | 0:09 | — |
+| [Motion graphics video edited from generated footage](https://x.com/noel_ai_lab/status/2127747713014063208) | Opus 5.5 | [@noel_ai_lab](https://x.com/noel_ai_lab) | 0:15 | — |
 | [10-second motion showreel remake](https://x.com/mattiapomelli/status/2103757371357229129) | Opus 5.5 | [@mattiapomelli](https://x.com/mattiapomelli) | 0:10 | — |
 | [Motion design animation recreation](https://x.com/kaif9998/status/2109923678607876522) | Opus 5.5 | [@kaif9998](https://x.com/kaif9998) | 0:29 | — |
 | [GrokBot motion animation](https://x.com/0xMovez/status/2106078367833591915) | Opus 5.5 | [@0xMovez](https://x.com/0xMovez) | 2:12 | — |
 | [Self-portrait website with piano score and spiral line](https://x.com/chetaslua/status/2108902793797091808) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:53 | — |
 | [Single-prompt AI-generated video](https://x.com/akshaymarch7/status/2103546306849644678) | Opus 5.5 | [@akshaymarch7](https://x.com/akshaymarch7) | 0:52 | — |
 | [30-second showreel as a niche branding agency](https://x.com/jacksonfall/status/2103925420211229164) | Opus 5.5 | [@jacksonfall](https://x.com/jacksonfall) | 0:36 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103925420211229164) |
+| [Brand identity concepts from inspiration references](https://x.com/Jacob_Treb/status/2127518566668714143) | Opus 5.5 | [@Jacob_Treb](https://x.com/Jacob_Treb) | 0:10 | — |
 | [Motion graphic video made from GrotBot icon collection](https://x.com/Multi_Serio_Ai/status/2105722219892789560) | Opus 5.5 | [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai) | 3:04 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105722219892789560) |
 | [2.5D parallax animation technique](https://x.com/higgsfield_ai/status/2103964599737536831) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:11 | — |
 | [Hand-directed motion graphics piece](https://x.com/johncodunayo/status/2105283066604454395) | Opus 5.5 | [@johncodunayo](https://x.com/johncodunayo) | 0:08 | — |
@@ -364,6 +367,7 @@
 | [Yams at three o'clock](https://x.com/bomberfish77/status/2121694414058017157) | Fable 5.5 (preview) | [@bomberfish77](https://x.com/bomberfish77) | 0:03 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2121694414058017157) |
 | [Liquid glass motion experiment](https://x.com/basit_designs/status/2118674355735667135) | Opus 5.5 | [@basit_designs](https://x.com/basit_designs) | 0:38 | — |
 | [Chaotic brain-rot style motion video](https://x.com/kloss_xyz/status/2103664956482941143) | Opus 5.5 | [@kloss_xyz](https://x.com/kloss_xyz) | 2:34 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103664956482941143) |
+| [Paper planes animation](https://x.com/LexnLin/status/2127485648575529155) | Sonnet 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:50 | — |
 | [Flat illustration mole animation via code](https://x.com/onofumi_AI/status/2102696204249526348) | Opus 5.5 | [@onofumi_AI](https://x.com/onofumi_AI) | 0:20 | — |
 | [Pure-code motion design animation](https://x.com/Jimosax/status/2126537613498778107) | Sonnet 5.5 | [@Jimosax](https://x.com/Jimosax) | 0:15 | — |
 | [Animated wireframe diver](https://x.com/devteamdrew/status/2119100405892190657) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:23 | — |

@@ -1,6 +1,6 @@
 # 游戏
 
-共 499 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 502 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -202,6 +202,7 @@
 | [亲子共创的Roblox解压玩具游戏](https://x.com/minchoi/status/2106114830780223567) | Opus 5.5 | [@minchoi](https://x.com/minchoi) | 1:25 | — |
 | [回合制奇幻游戏](https://x.com/MengTo/status/2118590363225210899) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:00 | — |
 | [可互动的果冻西瓜玩具](https://x.com/vib3coded/status/2106056420131029473) | Opus 5.5 / Fable 5.5 (preview) | [@vib3coded](https://x.com/vib3coded) | 0:17 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2106056420131029473) |
+| [婚礼摄像师模拟器原型](https://x.com/fal/status/2127882554216706405) | Opus 5.5 | [@fal](https://x.com/fal) | 0:40 | — |
 | [Roblox 游戏界面套件](https://x.com/netgraphicss/status/2120860182901305465) | Opus 5.5 | [@netgraphicss](https://x.com/netgraphicss) | 0:30 | — |
 | [智能体构建的 Roblox 游戏界面](https://x.com/killahdev/status/2114175291451187460) | Opus 5.5 | [@killahdev](https://x.com/killahdev) | 0:25 | — |
 | [程序化魔法FPS游戏进化](https://x.com/izumisatoshi05/status/2103438227885703299) | Opus 5.5 | [@izumisatoshi05](https://x.com/izumisatoshi05) | 1:12 | — |
@@ -276,6 +277,7 @@
 | [兽人英雄单人剧情角色扮演游戏](https://x.com/theparuchh/status/2115133076904759611) | Opus 5.5 | [@theparuchh](https://x.com/theparuchh) | 3:52 | — |
 | [从零构建的我的世界风格游戏](https://x.com/ai_for_success/status/2103699277826740425) | Opus 5.5 | [@ai_for_success](https://x.com/ai_for_success) | 1:32 | — |
 | [一句提示词生成可玩Game Boy场景](https://x.com/numaausaumon/status/2112186912060654023) | Opus 5.5 | [@numaausaumon](https://x.com/numaausaumon) | 1:09 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112186912060654023) |
+| [浏览器3D雪山生存小游戏](https://x.com/Pluvio9yte/status/2127681690504167908) | Opus 5.5 | [@Pluvio9yte](https://x.com/Pluvio9yte) | 0:45 | — |
 | [网页端PvP大型多人在线游戏早期原型](https://x.com/mbkcry_burak/status/2127033628215390447) | Opus 5.5 | [@mbkcry_burak](https://x.com/mbkcry_burak) | 2:43 | — |
 | [为新游戏快速搭建的界面](https://x.com/MyCodeCoach/status/2102755825911845128) | Opus 5.5 | [@MyCodeCoach](https://x.com/MyCodeCoach) | 0:24 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102755825911845128) |
 | [永久死亡网络角色扮演游戏 Aestra](https://x.com/M__Houser/status/2115438489995190285) | Opus 5.5 | [@M__Houser](https://x.com/M__Houser) | 0:20 | — |
@@ -454,6 +456,7 @@
 | [可玩的岛屿游戏预览](https://x.com/maxt3chno/status/2106838003561672708) | Opus 5.5 / Fable 5.5 (preview) | [@maxt3chno](https://x.com/maxt3chno) | 1:58 | — |
 | [旋转苹果Roblox游戏](https://x.com/JohnKlerAI/status/2103582509699313804) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:54 | — |
 | [自定义角色大乱斗游戏](https://x.com/shi3z/status/2102693511124713497) | Opus 5.5 | [@shi3z](https://x.com/shi3z) | 0:37 | — |
+| [手机游戏原型](https://x.com/Peache0e/status/2127795564800536732) | Opus 5.5 | [@Peache0e](https://x.com/Peache0e) | 0:28 | — |
 | [超级英雄飞行游戏世界](https://x.com/ashen_one/status/2114414708270739508) | Opus 5.5 | [@ashen_one](https://x.com/ashen_one) | 2:03 | — |
 | [科幻第一人称射击游戏首领战](https://x.com/Rubzem/status/2119449738592571559) | Opus 5.5 | [@Rubzem](https://x.com/Rubzem) | 0:51 | — |
 | [《另一个世界》ZX Next移植](https://x.com/em00k_/status/2103837016186339466) | Opus 5.5 | [@em00k_](https://x.com/em00k_) | 4:48 | — |

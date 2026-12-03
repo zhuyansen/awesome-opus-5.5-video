@@ -1,6 +1,6 @@
 # Music, editing & production
 
-208 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+210 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -116,6 +116,7 @@
 | [Manga panel music video edit](https://x.com/aimikoda/status/2114477295574425988) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:35 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2114477295574425988) |
 | [Previs-guided action video](https://x.com/aichof21/status/2121863059664973915) | Opus 5.5 | [@aichof21](https://x.com/aichof21) | 0:10 | — |
 | [Fully automated YouTube video edit](https://x.com/shikamarurobo/status/2115565614475759838) | Opus 5.5 | [@shikamarurobo](https://x.com/shikamarurobo) | 1:00 | — |
+| [Hyperbaroque harsh noise modular synthesizer](https://x.com/parhelion318/status/2127619858322079827) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 0:23 | — |
 | [YouTube intro edit next to raw footage and team cut](https://x.com/AasilKhan14/status/2120127394191409319) | Opus 5.5 | [@AasilKhan14](https://x.com/AasilKhan14) | 0:33 | — |
 | [Video editor automation via AI control](https://x.com/FantasistaAI/status/2103117722741854377) | Opus 5.5 | [@FantasistaAI](https://x.com/FantasistaAI) | 0:25 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103117722741854377) |
 | [Podcast clip edited without a timeline](https://x.com/Aygramm_/status/2118074468295700937) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:50 | — |
@@ -193,6 +194,7 @@
 | [AI video editing from raw footage](https://x.com/lewangx/status/2103523508957446423) | Opus 5.5 | [@lewangx](https://x.com/lewangx) | 0:42 | — |
 | [Custom video editor app built with AI](https://x.com/SoyMrBro/status/2103135398226735139) | Opus 5.5 | [@SoyMrBro](https://x.com/SoyMrBro) | 0:31 | — |
 | [Sofia travel mini-vlog edit](https://x.com/yulikay/status/2123499388605808890) | Opus 5.5 | [@yulikay](https://x.com/yulikay) | 0:36 | — |
+| [Laser lighting rig with real GDTF fixtures](https://x.com/cerspense/status/2127801555198087199) | Opus 5.5 | [@cerspense](https://x.com/cerspense) | 1:48 | — |
 | [28-second short film](https://x.com/N01ennn/status/2112882581809025189) | Opus 5.5 | [@N01ennn](https://x.com/N01ennn) | 0:37 | — |
 | [Chinese diner cooking clip edited as comic book pages](https://x.com/aicreataro/status/2113252901405819014) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:30 | — |
 | [GTA 5 to GTA 6 transition edit](https://x.com/Aygramm_/status/2125665054368702531) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:31 | — |

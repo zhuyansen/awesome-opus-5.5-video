@@ -1,6 +1,6 @@
 # 动效设计
 
-共 382 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 386 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@
 | [代码生成的视听动画](https://x.com/AndyL5cc/status/2104060535415476361) | Opus 5.5 | [@AndyL5cc](https://x.com/AndyL5cc) | 2:48 | — |
 | [带背景音乐的星期提示动效](https://x.com/nokonoko_1203/status/2105922366190784915) | Opus 5.5 | [@nokonoko_1203](https://x.com/nokonoko_1203) | 0:30 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105922366190784915) |
 | [CoAnimator 应用动画演示](https://x.com/rege_dev/status/2102498682931441977) | Opus 5.5 | [@rege_dev](https://x.com/rege_dev) | 0:50 | — |
+| [纯代码生成的视听动画作品](https://x.com/pradeepXkapoor/status/2127874867366449265) | Opus 5.5 | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 0:40 | — |
 | [金箔玻璃马赛克墙 80 秒动画短片](https://x.com/LCSlates/status/2102503027340988559) | Opus 5.5 | [@LCSlates](https://x.com/LCSlates) | 1:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102503027340988559) |
 | [代码构建的视觉特效短片](https://x.com/Ssr360535694/status/2122934850407510386) | Opus 5.5 | [@Ssr360535694](https://x.com/Ssr360535694) | 0:15 | — |
 | [代码生成的逐帧动画](https://x.com/LexnLin/status/2119558994352304202) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:37 | — |
@@ -234,12 +235,14 @@
 | [含自制3D模型的动态设计作品](https://x.com/MengTo/status/2103825139964227999) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 0:41 | — |
 | [把想法变成动效](https://x.com/0xnicc0/status/2117231169301369311) | Opus 5.5 | [@0xnicc0](https://x.com/0xnicc0) | 0:14 | — |
 | [Lesmana模板预加载动画](https://x.com/RalconStudio/status/2122302314476343667) | Opus 5.5 | [@RalconStudio](https://x.com/RalconStudio) | 0:09 | — |
+| [基于生成素材剪辑的动效视频](https://x.com/noel_ai_lab/status/2127747713014063208) | Opus 5.5 | [@noel_ai_lab](https://x.com/noel_ai_lab) | 0:15 | — |
 | [10秒版动感设计展示视频](https://x.com/mattiapomelli/status/2103757371357229129) | Opus 5.5 | [@mattiapomelli](https://x.com/mattiapomelli) | 0:10 | — |
 | [动态设计动画复刻](https://x.com/kaif9998/status/2109923678607876522) | Opus 5.5 | [@kaif9998](https://x.com/kaif9998) | 0:29 | — |
 | [GrokBot动态动画](https://x.com/0xMovez/status/2106078367833591915) | Opus 5.5 | [@0xMovez](https://x.com/0xMovez) | 2:12 | — |
 | [钢琴乐曲与螺旋线自画像的自述网站](https://x.com/chetaslua/status/2108902793797091808) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:53 | — |
 | [单句提示词生成的视频](https://x.com/akshaymarch7/status/2103546306849644678) | Opus 5.5 | [@akshaymarch7](https://x.com/akshaymarch7) | 0:52 | — |
 | [以品牌代理公司为设定的 30 秒自荐片](https://x.com/jacksonfall/status/2103925420211229164) | Opus 5.5 | [@jacksonfall](https://x.com/jacksonfall) | 0:36 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103925420211229164) |
+| [基于灵感参考的品牌视觉概念](https://x.com/Jacob_Treb/status/2127518566668714143) | Opus 5.5 | [@Jacob_Treb](https://x.com/Jacob_Treb) | 0:10 | — |
 | [用Grot Bot图标集制作的动效视频](https://x.com/Multi_Serio_Ai/status/2105722219892789560) | Opus 5.5 | [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai) | 3:04 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105722219892789560) |
 | [2.5D视差动画制作演示](https://x.com/higgsfield_ai/status/2103964599737536831) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:11 | — |
 | [人工指导的动效作品](https://x.com/johncodunayo/status/2105283066604454395) | Opus 5.5 | [@johncodunayo](https://x.com/johncodunayo) | 0:08 | — |
@@ -364,6 +367,7 @@
 | [三点钟方向的山药](https://x.com/bomberfish77/status/2121694414058017157) | Fable 5.5 (preview) | [@bomberfish77](https://x.com/bomberfish77) | 0:03 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2121694414058017157) |
 | [液态玻璃动效实验](https://x.com/basit_designs/status/2118674355735667135) | Opus 5.5 | [@basit_designs](https://x.com/basit_designs) | 0:38 | — |
 | [混乱风格的短视频动效](https://x.com/kloss_xyz/status/2103664956482941143) | Opus 5.5 | [@kloss_xyz](https://x.com/kloss_xyz) | 2:34 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103664956482941143) |
+| [纸飞机动画效果](https://x.com/LexnLin/status/2127485648575529155) | Sonnet 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:50 | — |
 | [代码生成的扁平插画鼹鼠动画](https://x.com/onofumi_AI/status/2102696204249526348) | Opus 5.5 | [@onofumi_AI](https://x.com/onofumi_AI) | 0:20 | — |
 | [纯代码生成的动效设计](https://x.com/Jimosax/status/2126537613498778107) | Sonnet 5.5 | [@Jimosax](https://x.com/Jimosax) | 0:15 | — |
 | [线框潜水员动画](https://x.com/devteamdrew/status/2119100405892190657) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:23 | — |

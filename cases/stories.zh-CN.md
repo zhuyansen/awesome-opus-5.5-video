@@ -1,6 +1,6 @@
 # 角色故事
 
-共 276 个作品，其中 62 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 279 个作品，其中 62 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -72,6 +72,7 @@
 | [AI自述身世纪录片](https://x.com/SkyeSharkie/status/2103167053737980177) | Opus 5.5 | [@SkyeSharkie](https://x.com/SkyeSharkie) | 5:29 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103167053737980177) |
 | [代码生成的竖屏动画短片](https://x.com/treyscalez/status/2118357912624005300) | Opus 5.5 | [@treyscalez](https://x.com/treyscalez) | 0:34 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2118357912624005300) |
 | [机器人故事十二种画风演绎](https://x.com/pradeepXkapoor/status/2103099194693271874) | Opus 5.5 | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 1:15 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103099194693271874) |
+| [三角色吐槽作画预算缩水的搞笑动画](https://x.com/nakazakifam/status/2127657602318270867) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 1:12 | — |
 | [随节拍切换的角色短片动画](https://x.com/ishuagra02/status/2106369929813594134) | Fable 5.5 (preview) | [@ishuagra02](https://x.com/ishuagra02) | 0:51 | — |
 | [纯代码制作的3D动画视频](https://x.com/ai_am_furufuru/status/2120146478983520257) | Opus 5.5 | [@ai_am_furufuru](https://x.com/ai_am_furufuru) | 8:09 | — |
 | [Arcane风格Blender动画](https://x.com/xikhar/status/2105315982525014067) | Opus 5.5 | [@xikhar](https://x.com/xikhar) | 0:15 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105315982525014067) |
@@ -179,6 +180,7 @@
 | [观众互动式互动电影平台](https://x.com/henloitsjoyce/status/2103261956375466225) | Opus 5.5 | [@henloitsjoyce](https://x.com/henloitsjoyce) | 0:42 | — |
 | [葡萄牙语歌曲音乐视频](https://x.com/goncalo_canhoto/status/2103945822085738890) | Opus 5.5 | [@goncalo_canhoto](https://x.com/goncalo_canhoto) | 2:52 | — |
 | [为Claude创作歌曲制作的动画音乐视频](https://x.com/Skoorbkaz/status/2102973119115690211) | Opus 5.5 | [@Skoorbkaz](https://x.com/Skoorbkaz) | 5:13 | — |
+| [2.5D赛璐珞风叙事动画短片](https://x.com/seergioo_gil/status/2127795730450378922) | Opus 5.5 | [@seergioo_gil](https://x.com/seergioo_gil) | 0:37 | — |
 | [有声手绘故事绘本动画](https://x.com/HaileyAILabs/status/2110975805899825394) | Opus 5.5 | [@HaileyAILabs](https://x.com/HaileyAILabs) | 3:47 | — |
 | [关于世界如何形成的创世故事](https://x.com/Iamshankhadeep/status/2103087123503177752) | Opus 5.5 | [@Iamshankhadeep](https://x.com/Iamshankhadeep) | 1:00 | — |
 | [魔性爆款音乐视频](https://x.com/servasyy_ai/status/2114311579277893791) | Opus 5.5 | [@servasyy_ai](https://x.com/servasyy_ai) | 1:50 | — |
@@ -233,6 +235,7 @@
 | [动漫火柴人剑斗](https://x.com/camperaigg/status/2117717189059026969) | Fable 5.5 (preview) | [@camperaigg](https://x.com/camperaigg) | 0:46 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2117717189059026969) |
 | [代码渲染的动画短片](https://x.com/sai0xgen/status/2118398623834878078) | Opus 5.5 / Fable 5.5 (preview) | [@sai0xgen](https://x.com/sai0xgen) | 1:19 | — |
 | [超级机器人大战风格机甲战斗动画](https://x.com/PDyv9gdatT4132/status/2105401665360986275) | Opus 5.5 | [@PDyv9gdatT4132](https://x.com/PDyv9gdatT4132) | 0:32 | — |
+| [Roblox Studio还原街头霸王隆动作](https://x.com/JohnKlerAI/status/2127888722372784405) | Sonnet 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:12 | — |
 | [三维文字与AI视频融合短片](https://x.com/aicreataro/status/2126094054836650147) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:40 | — |
 | [鸭子武术擂台喜剧短片](https://x.com/itsshara_ai/status/2126130203936293083) | Opus 5.5 | [@itsshara_ai](https://x.com/itsshara_ai) | 2:40 | — |
 | [《我的世界》风格故事短片](https://x.com/fuckscales/status/2120542368827097253) | Opus 5.5 | [@fuckscales](https://x.com/fuckscales) | 1:21 | — |

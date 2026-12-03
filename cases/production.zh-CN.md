@@ -1,6 +1,6 @@
 # 制作流程
 
-共 208 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 210 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -116,6 +116,7 @@
 | [漫画分格风音乐视频剪辑](https://x.com/aimikoda/status/2114477295574425988) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:35 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2114477295574425988) |
 | [预演引导的动作视频](https://x.com/aichof21/status/2121863059664973915) | Opus 5.5 | [@aichof21](https://x.com/aichof21) | 0:10 | — |
 | [全自动剪辑的 YouTube 视频](https://x.com/shikamarurobo/status/2115565614475759838) | Opus 5.5 | [@shikamarurobo](https://x.com/shikamarurobo) | 1:00 | — |
+| [超巴洛克风格噪声模块化合成器](https://x.com/parhelion318/status/2127619858322079827) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 0:23 | — |
 | [YouTube 片头剪辑：原始素材、团队版与 AI 版对比](https://x.com/AasilKhan14/status/2120127394191409319) | Opus 5.5 | [@AasilKhan14](https://x.com/AasilKhan14) | 0:33 | — |
 | [AI控制视频编辑软件自动化](https://x.com/FantasistaAI/status/2103117722741854377) | Opus 5.5 | [@FantasistaAI](https://x.com/FantasistaAI) | 0:25 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103117722741854377) |
 | [无时间线剪辑播客片段](https://x.com/Aygramm_/status/2118074468295700937) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:50 | — |
@@ -193,6 +194,7 @@
 | [用原始素材剪辑出的AI视频](https://x.com/lewangx/status/2103523508957446423) | Opus 5.5 | [@lewangx](https://x.com/lewangx) | 0:42 | — |
 | [AI搭建的自制视频编辑器](https://x.com/SoyMrBro/status/2103135398226735139) | Opus 5.5 | [@SoyMrBro](https://x.com/SoyMrBro) | 0:31 | — |
 | [索非亚旅行短片剪辑](https://x.com/yulikay/status/2123499388605808890) | Opus 5.5 | [@yulikay](https://x.com/yulikay) | 0:36 | — |
+| [基于真实 GDTF 灯具的激光灯光系统](https://x.com/cerspense/status/2127801555198087199) | Opus 5.5 | [@cerspense](https://x.com/cerspense) | 1:48 | — |
 | [28秒短片](https://x.com/N01ennn/status/2112882581809025189) | Opus 5.5 | [@N01ennn](https://x.com/N01ennn) | 0:37 | — |
 | [町中华料理变身美漫分格的卡点剪辑](https://x.com/aicreataro/status/2113252901405819014) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:30 | — |
 | [GTA 5到GTA 6转场剪辑](https://x.com/Aygramm_/status/2125665054368702531) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:31 | — |

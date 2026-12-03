@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-542 works, 114 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+546 works, 116 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -449,6 +449,7 @@
 | [Procedural spell VFX with sound](https://x.com/majidmanzarpour/status/2102586912993116411) | Opus 5.5 | [@majidmanzarpour](https://x.com/majidmanzarpour) | 1:39 | — |
 | [Stirling engine 3D design and render](https://x.com/sibucho_labo/status/2125882250872946865) | Opus 5.5 | [@sibucho_labo](https://x.com/sibucho_labo) | 0:29 | — |
 | [Pixel art and Gaussian splatting experiment](https://x.com/nao3art/status/2123523032362967180) | Opus 5.5 | [@nao3art](https://x.com/nao3art) | 0:44 | — |
+| [Iceberg capsizing in the polar night](https://x.com/AIMevzulari/status/2127733025265848559) | Opus 5.5 | [@AIMevzulari](https://x.com/AIMevzulari) | 1:02 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2127733025265848559) |
 | [Pixel World built with Blender and code](https://x.com/aicreataro/status/2109598040889942476) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 1:06 | — |
 | [Mechanical scarab animation](https://x.com/Lummox_eth/status/2117649956777361809) | Opus 5.5 | [@Lummox_eth](https://x.com/Lummox_eth) | 0:17 | — |
 | [Watermelon jelly Three.js experiment](https://x.com/Abmankendrick/status/2105675232954474831) | Opus 5.5 | [@Abmankendrick](https://x.com/Abmankendrick) | 0:27 | — |
@@ -507,6 +508,7 @@
 | [Clay-style textured village map](https://x.com/rehan_shei/status/2114863015577465302) | Opus 5.5 | [@rehan_shei](https://x.com/rehan_shei) | 0:18 | — |
 | [Procedural forest scene in JS/WebGL](https://x.com/measure_plan/status/2104634071628337167) | Sonnet 5.5 | [@measure_plan](https://x.com/measure_plan) | 0:35 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104634071628337167) |
 | [Sea serpent circling a ship](https://x.com/Stefan_3D_AI/status/2120039417981333599) | Opus 5.5 | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | 0:32 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2120039417981333599) |
+| [Three.js nature scene with water, trees, and deer](https://x.com/Frtnel/status/2127745674045268431) | Opus 5.5 | [@Frtnel](https://x.com/Frtnel) | 0:20 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2127745674045268431) |
 | [Procedural texturing test](https://x.com/wizardbrainz/status/2112599376438907310) | Opus 5.5 | [@wizardbrainz](https://x.com/wizardbrainz) | 0:10 | — |
 | [Voxel propaganda animation](https://x.com/dummerspast39/status/2111957286620930535) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 4:32 | — |
 | [Yamanote Line train 3D model in Blender](https://x.com/GobunmeS/status/2126548961855246716) | Opus 5.5 | [@GobunmeS](https://x.com/GobunmeS) | 0:21 | — |
@@ -515,6 +517,7 @@
 | [Ceiling services clash rerouting](https://x.com/Solvaix/status/2118782889806467483) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 1:06 | — |
 | [Floor plan turned into 3D model and video](https://x.com/uncle_render/status/2103707225646936402) | Opus 5.5 | [@uncle_render](https://x.com/uncle_render) | 0:47 | — |
 | [3D streaming room built from pixel art](https://x.com/balaena01/status/2103450061275586618) | Opus 5.5 | [@balaena01](https://x.com/balaena01) | 0:14 | — |
+| [Procedural 3D worlds and katana character in browser](https://x.com/OmedVibeCodes/status/2127735965846208588) | Sonnet 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:30 | — |
 | [Osaka Castle rising 3D animation](https://x.com/ria_aicreator/status/2102574373886697648) | Opus 5.5 | [@ria_aicreator](https://x.com/ria_aicreator) | 0:37 | — |
 | [Black hole swallowing a star animation](https://x.com/adonis_singh/status/2103816126778003746) | Opus 5.5 | [@adonis_singh](https://x.com/adonis_singh) | 0:28 | — |
 | [H200 GPU in Three.js](https://x.com/dummerspast39/status/2113749909065101494) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 0:30 | — |
@@ -529,6 +532,7 @@
 | [Whale breaching a cel-shaded ocean simulation](https://x.com/camperaigg/status/2118069524306284556) | Fable 5.5 (preview) | [@camperaigg](https://x.com/camperaigg) | 0:31 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2118069524306284556) |
 | [Pool scene with jelly fish from earlier projects](https://x.com/vib3coded/status/2115912302272618696) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:16 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115912302272618696) |
 | [Bio-inspired generative plant synth](https://x.com/parhelion318/status/2123982460090503626) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 0:23 | — |
+| [SpaceX Starship Mars arrival 3D animation](https://x.com/ThreeDeDaniel/status/2127812644233003128) | Opus 5.5 | [@ThreeDeDaniel](https://x.com/ThreeDeDaniel) | 2:21 | — |
 | [Teaching Opus pixel art skills](https://x.com/BeamManP/status/2103555482095149320) | Opus 5.5 | [@BeamManP](https://x.com/BeamManP) | 0:45 | — |
 | [Rainy Japanese garden deer scarer simulation](https://x.com/mizugame_22/status/2103822799580307674) | Opus 5.5 | [@mizugame_22](https://x.com/mizugame_22) | 0:15 | — |
 | [Procedural 3D car models collection](https://x.com/_satyam_ai/status/2127414033221554241) | Opus 5.5 | [@_satyam_ai](https://x.com/_satyam_ai) | 0:16 | — |

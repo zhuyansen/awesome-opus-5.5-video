@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-01T17:23:40.324Z",
- "updated_at": "2026-12-01T17:23:40.324Z",
+ "stats_checked_at": "2026-12-02T22:42:55.257Z",
+ "updated_at": "2026-12-02T22:42:55.257Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -14194,6 +14194,37 @@
    "resources": []
   },
   {
+   "id": "2127874867366449265",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "纯代码生成的视听动画作品",
+    "en": "Code-generated audiovisual animation"
+   },
+   "creator": {
+    "handle": "pradeepXkapoor",
+    "name": "Pradeep Kapoor"
+   },
+   "original_post_url": "https://x.com/pradeepXkapoor/status/2127874867366449265",
+   "posted_at": "2026-12-01T21:17:57.000Z",
+   "language": "en",
+   "duration_seconds": 40,
+   "views": 134671,
+   "likes": 1947,
+   "bookmarks": 999,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127873919789244416/img/vMjO-mgt2pLWlNGo.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Python"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2102487989381156991",
    "models": [
     "opus-5.5"
@@ -18545,6 +18576,36 @@
    "resources": []
   },
   {
+   "id": "2127696590420795501",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "不同版本模型生成效果对比",
+    "en": "Model version output quality comparison"
+   },
+   "creator": {
+    "handle": "pr0mptcat",
+    "name": "PromptCat"
+   },
+   "original_post_url": "https://x.com/pr0mptcat/status/2127696590420795501",
+   "posted_at": "2026-12-01T09:29:32.000Z",
+   "language": "en",
+   "duration_seconds": 27,
+   "views": 103001,
+   "likes": 548,
+   "bookmarks": 210,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127696486968254464/img/05cnUbhsCY9LGIhu.jpg",
+   "tools_reported": [
+    "Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2104391577091407965",
    "models": [
     "opus-5.5"
@@ -21933,6 +21994,36 @@
    "resources": []
   },
   {
+   "id": "2127887176876609721",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "体素风荷马云端滑板",
+    "en": "Voxel Homer skateboarding through the clouds"
+   },
+   "creator": {
+    "handle": "aimlapi",
+    "name": "AI/ML API"
+   },
+   "original_post_url": "https://x.com/aimlapi/status/2127887176876609721",
+   "posted_at": "2026-12-01T22:06:51.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 84585,
+   "likes": 419,
+   "bookmarks": 118,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127887089425350656/img/itdMvkmAXTD791V_.jpg",
+   "tools_reported": [
+    "Ergo 1.0"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2118352769534894202",
    "models": [
     "opus-5.5"
@@ -23613,6 +23704,37 @@
    "resources": []
   },
   {
+   "id": "2127671743905231056",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "纯代码生成视频模型效果对比",
+    "en": "Pure-code video generation model comparison"
+   },
+   "creator": {
+    "handle": "SUOHA_AI",
+    "name": "梭哈.AI"
+   },
+   "original_post_url": "https://x.com/SUOHA_AI/status/2127671743905231056",
+   "posted_at": "2026-12-01T07:50:48.000Z",
+   "language": "zh",
+   "duration_seconds": 61,
+   "views": 79226,
+   "likes": 446,
+   "bookmarks": 439,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127670365652398080/img/Z8dYG3QqD3-gtffB.jpg",
+   "tools_reported": [
+    "Gemini 4",
+    "Gemini 4 Neon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103822857155313953",
    "models": [
     "opus-5.5"
@@ -23831,6 +23953,43 @@
     "length": 326,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106052083040256293"
    },
+   "resources": []
+  },
+  {
+   "id": "2127657602318270867",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "三角色吐槽作画预算缩水的搞笑动画",
+    "en": "Comedic cel-layered animation on shrinking budgets"
+   },
+   "creator": {
+    "handle": "nakazakifam",
+    "name": "中崎工房 | AIで1時間の仕事を5分で終わらせる人"
+   },
+   "original_post_url": "https://x.com/nakazakifam/status/2127657602318270867",
+   "posted_at": "2026-12-01T06:54:37.000Z",
+   "language": "ja",
+   "duration_seconds": 72,
+   "views": 78471,
+   "likes": 991,
+   "bookmarks": 1074,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127656828007854080/img/7kO6Kdaz4iMR3Lq9.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Fable 5.2",
+    "Codex",
+    "GPT-Image",
+    "ElevenLabs",
+    "Soniox",
+    "BiRefNet",
+    "効果音ラボ"
+   ],
+   "reference_assets": true,
+   "prompt": null,
    "resources": []
   },
   {
@@ -25651,6 +25810,34 @@
    "tools_reported": [
     "Kimi K3.1"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127746687083196877",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "同提示词不同时期生成效果对比",
+    "en": "Same-prompt output comparison across time"
+   },
+   "creator": {
+    "handle": "remoteugur",
+    "name": "Uğur Keşkekçi"
+   },
+   "original_post_url": "https://x.com/remoteugur/status/2127746687083196877",
+   "posted_at": "2026-12-01T12:48:36.000Z",
+   "language": "tr",
+   "duration_seconds": 16,
+   "views": 71719,
+   "likes": 209,
+   "bookmarks": 126,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127746018032640000/img/CdonWOCA4oTZccRI.jpg",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -37187,6 +37374,36 @@
    "resources": []
   },
   {
+   "id": "2127882554216706405",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "婚礼摄像师模拟器原型",
+    "en": "Wedding videographer simulator prototype"
+   },
+   "creator": {
+    "handle": "fal",
+    "name": "fal"
+   },
+   "original_post_url": "https://x.com/fal/status/2127882554216706405",
+   "posted_at": "2026-12-01T21:48:29.000Z",
+   "language": "en",
+   "duration_seconds": 40,
+   "views": 45942,
+   "likes": 257,
+   "bookmarks": 193,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2127882479256129536/pu/img/NGhBxkPdwvZ-hIp2.jpg",
+   "tools_reported": [
+    "Unreal Engine 5.9"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2108156546056433826",
    "models": [
     "haiku-5.5"
@@ -39412,6 +39629,34 @@
     "Unity MCP"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127764674213302380",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "多模型同提示词耗时与成本对比",
+    "en": "Multi-model prompt speed and cost comparison"
+   },
+   "creator": {
+    "handle": "vibecoderoliver",
+    "name": "Oliver"
+   },
+   "original_post_url": "https://x.com/vibecoderoliver/status/2127764674213302380",
+   "posted_at": "2026-12-01T14:00:04.000Z",
+   "language": "en",
+   "duration_seconds": 12,
+   "views": 43050,
+   "likes": 299,
+   "bookmarks": 117,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127614945093148672/img/1ez1QsLsUmJBo6ea.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -52936,6 +53181,42 @@
    "resources": []
   },
   {
+   "id": "2127681690504167908",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "浏览器3D雪山生存小游戏",
+    "en": "Playable 3D snowy mountain survival game"
+   },
+   "creator": {
+    "handle": "Pluvio9yte",
+    "name": "雪踏乌云"
+   },
+   "original_post_url": "https://x.com/Pluvio9yte/status/2127681690504167908",
+   "posted_at": "2026-12-01T08:30:20.000Z",
+   "language": "zh",
+   "duration_seconds": 45,
+   "views": 26480,
+   "likes": 259,
+   "bookmarks": 15,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127681614247579648/img/4k1Mqs8sNeMzNSP1.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Tripo API",
+    "Three.js",
+    "Codex",
+    "GPT-6",
+    "Midjourney",
+    "Blender"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2106248621519978867",
    "models": [
     "fable-5.5"
@@ -52960,6 +53241,37 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2106248252194725888/img/WUlBrxYh4SrTEXmz.jpg",
    "tools_reported": [
     "Fable 5.5"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127837074363674715",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "三大模型游戏生成效果对比",
+    "en": "Three-model game generation comparison"
+   },
+   "creator": {
+    "handle": "PlayAstrocade",
+    "name": "Astrocade"
+   },
+   "original_post_url": "https://x.com/PlayAstrocade/status/2127837074363674715",
+   "posted_at": "2026-12-01T18:47:46.000Z",
+   "language": "en",
+   "duration_seconds": 12,
+   "views": 26404,
+   "likes": 239,
+   "bookmarks": 102,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127836810621378560/img/8MxQAzsJrQzRRf_1.jpg",
+   "tools_reported": [
+    "GPT-6 Astra",
+    "Gemini 4 Neon"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -58046,6 +58358,38 @@
    "resources": []
   },
   {
+   "id": "2127795730450378922",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "2.5D赛璐珞风叙事动画短片",
+    "en": "2.5D cel-ink animated storytelling short"
+   },
+   "creator": {
+    "handle": "seergioo_gil",
+    "name": "Sergio Gil"
+   },
+   "original_post_url": "https://x.com/seergioo_gil/status/2127795730450378922",
+   "posted_at": "2026-12-01T16:03:29.000Z",
+   "language": "en",
+   "duration_seconds": 37,
+   "views": 22576,
+   "likes": 140,
+   "bookmarks": 310,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127795623831216128/img/wlWsfCNh3oF-Fizv.jpg",
+   "tools_reported": [
+    "Python",
+    "FFmpeg",
+    "OpenCV"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2120520242136826183",
    "models": [
     "opus-5.5"
@@ -59813,6 +60157,37 @@
    "resources": []
   },
   {
+   "id": "2127619858322079827",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "超巴洛克风格噪声模块化合成器",
+    "en": "Hyperbaroque harsh noise modular synthesizer"
+   },
+   "creator": {
+    "handle": "parhelion318",
+    "name": "Dr. Apolotary"
+   },
+   "original_post_url": "https://x.com/parhelion318/status/2127619858322079827",
+   "posted_at": "2026-12-01T04:24:38.000Z",
+   "language": "en",
+   "duration_seconds": 23,
+   "views": 21605,
+   "likes": 623,
+   "bookmarks": 327,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127619632391700480/img/0Q8hUAVI9w6ziW2z.jpg",
+   "tools_reported": [
+    "Fable 5.2",
+    "Astra 6.2"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2121627795566567577",
    "models": [
     "opus-5.5"
@@ -60637,6 +61012,37 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115882143360397312/img/Rcn-k46ojSVSQUzl.jpg",
    "tools_reported": [],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127747713014063208",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "基于生成素材剪辑的动效视频",
+    "en": "Motion graphics video edited from generated footage"
+   },
+   "creator": {
+    "handle": "noel_ai_lab",
+    "name": "のえる｜AI動画クリエイター"
+   },
+   "original_post_url": "https://x.com/noel_ai_lab/status/2127747713014063208",
+   "posted_at": "2026-12-01T12:52:41.000Z",
+   "language": "ja",
+   "duration_seconds": 15,
+   "views": 21149,
+   "likes": 256,
+   "bookmarks": 235,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127747656823042049/img/hlwh_WFSthNd1u8m.jpg",
+   "tools_reported": [
+    "MiniMax H3",
+    "Google Colab"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -63475,6 +63881,36 @@
     "FFmpeg"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127518566668714143",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "基于灵感参考的品牌视觉概念",
+    "en": "Brand identity concepts from inspiration references"
+   },
+   "creator": {
+    "handle": "Jacob_Treb",
+    "name": "Jacob Trebecki"
+   },
+   "original_post_url": "https://x.com/Jacob_Treb/status/2127518566668714143",
+   "posted_at": "2026-11-30T21:42:08.000Z",
+   "language": "en",
+   "duration_seconds": 10,
+   "views": 19512,
+   "likes": 664,
+   "bookmarks": 542,
+   "views_checked_at": "2026-12-02T01:17:22.080Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127515869945143296/img/fS8QFL71h4exbs4o.jpg",
+   "tools_reported": [
+    "toolcraft.sh"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -77600,6 +78036,47 @@
    "resources": []
   },
   {
+   "id": "2127811870211887612",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "扁平矢量风小狗逐周成长科普动画",
+    "en": "Flat-vector puppy-by-week explainer animation"
+   },
+   "creator": {
+    "handle": "TAYL7N",
+    "name": "Taylan"
+   },
+   "original_post_url": "https://x.com/TAYL7N/status/2127811870211887612",
+   "posted_at": "2026-12-01T17:07:37.000Z",
+   "language": "en",
+   "duration_seconds": 167,
+   "views": 12918,
+   "likes": 190,
+   "bookmarks": 369,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127811389670494208/img/py_fskXW9bb0xrl7.jpg",
+   "tools_reported": [
+    "Three.js",
+    "Vite",
+    "TypeScript",
+    "Playwright",
+    "ffmpeg",
+    "Whisper"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/TAYL7N/status/2127811870211887612",
+    "length": 3576,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2127811870211887612"
+   },
+   "resources": []
+  },
+  {
    "id": "2103591755564085589",
    "models": [
     "opus-5.5"
@@ -77690,6 +78167,36 @@
     "length": 2099,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109015574177075610"
    },
+   "resources": []
+  },
+  {
+   "id": "2127888722372784405",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "Roblox Studio还原街头霸王隆动作",
+    "en": "Ryu Street Fighter animation in Roblox Studio"
+   },
+   "creator": {
+    "handle": "JohnKlerAI",
+    "name": "John Kler"
+   },
+   "original_post_url": "https://x.com/JohnKlerAI/status/2127888722372784405",
+   "posted_at": "2026-12-01T22:13:00.000Z",
+   "language": "en",
+   "duration_seconds": 12,
+   "views": 12880,
+   "likes": 154,
+   "bookmarks": 123,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127794058965725184/img/wFufmJ-ANVfETUil.jpg",
+   "tools_reported": [
+    "Roblox Studio"
+   ],
+   "reference_assets": true,
+   "prompt": null,
    "resources": []
   },
   {
@@ -80944,6 +81451,43 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127733025265848559",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "极夜中倾覆的冰山",
+    "en": "Iceberg capsizing in the polar night"
+   },
+   "creator": {
+    "handle": "AIMevzulari",
+    "name": "Eray’la Yapay Zeka"
+   },
+   "original_post_url": "https://x.com/AIMevzulari/status/2127733025265848559",
+   "posted_at": "2026-12-01T11:54:19.000Z",
+   "language": "tr",
+   "duration_seconds": 62,
+   "views": 11824,
+   "likes": 101,
+   "bookmarks": 104,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127731495146078208/img/-LNBvGjF9aEerC6o.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/AIMevzulari/status/2127733025265848559",
+    "length": 88,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2127733025265848559"
+   },
    "resources": []
   },
   {
@@ -89225,6 +89769,37 @@
    "resources": []
   },
   {
+   "id": "2127801555198087199",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "基于真实 GDTF 灯具的激光灯光系统",
+    "en": "Laser lighting rig with real GDTF fixtures"
+   },
+   "creator": {
+    "handle": "cerspense",
+    "name": "Spencer Sterling"
+   },
+   "original_post_url": "https://x.com/cerspense/status/2127801555198087199",
+   "posted_at": "2026-12-01T16:26:38.000Z",
+   "language": "en",
+   "duration_seconds": 108,
+   "views": 8828,
+   "likes": 284,
+   "bookmarks": 122,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127800828211924992/img/WGogHGK0RKHXQoON.jpg",
+   "tools_reported": [
+    "Sentinel",
+    "HLSL"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2113670412055740452",
    "models": [
     "opus-5.5"
@@ -89469,6 +90044,34 @@
     "length": 52,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109595253879816337"
    },
+   "resources": []
+  },
+  {
+   "id": "2127795564800536732",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "手机游戏原型",
+    "en": "Mobile game prototype"
+   },
+   "creator": {
+    "handle": "Peache0e",
+    "name": "Peach"
+   },
+   "original_post_url": "https://x.com/Peache0e/status/2127795564800536732",
+   "posted_at": "2026-12-01T16:02:49.000Z",
+   "language": "ko",
+   "duration_seconds": 28,
+   "views": 8727,
+   "likes": 147,
+   "bookmarks": 47,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127795529392230401/img/L6uTKHvI0dRGixs2.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -91407,6 +92010,42 @@
    "resources": []
   },
   {
+   "id": "2127745674045268431",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "Three.js 自然水景与树林三维场景",
+    "en": "Three.js nature scene with water, trees, and deer"
+   },
+   "creator": {
+    "handle": "Frtnel",
+    "name": "Fortune"
+   },
+   "original_post_url": "https://x.com/Frtnel/status/2127745674045268431",
+   "posted_at": "2026-12-01T12:44:34.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 8030,
+   "likes": 174,
+   "bookmarks": 81,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127745004646858752/img/vtVqTmcvxW_DflD3.jpg",
+   "tools_reported": [
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/Frtnel/status/2128111693297250683",
+    "length": 249,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2127745674045268431"
+   },
+   "resources": []
+  },
+  {
    "id": "2109593857889583467",
    "models": [
     "opus-5.5"
@@ -92875,6 +93514,34 @@
    "resources": []
   },
   {
+   "id": "2127735965846208588",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "浏览器纯代码生成的 3D 世界与武士场景",
+    "en": "Procedural 3D worlds and katana character in browser"
+   },
+   "creator": {
+    "handle": "OmedVibeCodes",
+    "name": "OmedTheVibeCoder"
+   },
+   "original_post_url": "https://x.com/OmedVibeCodes/status/2127735965846208588",
+   "posted_at": "2026-12-01T12:06:00.000Z",
+   "language": "en",
+   "duration_seconds": 30,
+   "views": 7551,
+   "likes": 111,
+   "bookmarks": 91,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127414169330720768/img/ffuTYeH0-pECN3tl.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2118674355735667135",
    "models": [
     "opus-5.5"
@@ -93534,6 +94201,34 @@
     "Skills"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127485648575529155",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "纸飞机动画效果",
+    "en": "Paper planes animation"
+   },
+   "creator": {
+    "handle": "LexnLin",
+    "name": "Leon Lin"
+   },
+   "original_post_url": "https://x.com/LexnLin/status/2127485648575529155",
+   "posted_at": "2026-11-30T19:31:20.000Z",
+   "language": "en",
+   "duration_seconds": 50,
+   "views": 7236,
+   "likes": 154,
+   "bookmarks": 24,
+   "views_checked_at": "2026-12-02T01:17:22.080Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127484908343836674/img/YWDRGrL-1Rg_8E_K.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -95075,6 +95770,36 @@
    "tools_reported": [
     "CapCut AI Seedance 2.5",
     "なんでも実況エンジン"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127812644233003128",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "SpaceX星舰抵达火星3D动画",
+    "en": "SpaceX Starship Mars arrival 3D animation"
+   },
+   "creator": {
+    "handle": "ThreeDeDaniel",
+    "name": "3DDaniel"
+   },
+   "original_post_url": "https://x.com/ThreeDeDaniel/status/2127812644233003128",
+   "posted_at": "2026-12-01T17:10:41.000Z",
+   "language": "en",
+   "duration_seconds": 141,
+   "views": 6595,
+   "likes": 112,
+   "bookmarks": 39,
+   "views_checked_at": "2026-12-02T22:42:55.257Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127811926801391617/img/s_mhQH4CQxQQcyHr.jpg",
+   "tools_reported": [
+    "Blender"
    ],
    "reference_assets": true,
    "prompt": null,

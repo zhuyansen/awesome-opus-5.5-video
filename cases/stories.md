@@ -1,6 +1,6 @@
 # Characters & stories
 
-276 works, 62 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+279 works, 62 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -72,6 +72,7 @@
 | [AI self-history documentary video](https://x.com/SkyeSharkie/status/2103167053737980177) | Opus 5.5 | [@SkyeSharkie](https://x.com/SkyeSharkie) | 5:29 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103167053737980177) |
 | [Code-built vertical cartoon short](https://x.com/treyscalez/status/2118357912624005300) | Opus 5.5 | [@treyscalez](https://x.com/treyscalez) | 0:34 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2118357912624005300) |
 | [Animated robot story across 12 art styles](https://x.com/pradeepXkapoor/status/2103099194693271874) | Opus 5.5 | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 1:15 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103099194693271874) |
+| [Comedic cel-layered animation on shrinking budgets](https://x.com/nakazakifam/status/2127657602318270867) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 1:12 | — |
 | [Character vignette animation synced to a beat](https://x.com/ishuagra02/status/2106369929813594134) | Fable 5.5 (preview) | [@ishuagra02](https://x.com/ishuagra02) | 0:51 | — |
 | [Code-built 3D animated video](https://x.com/ai_am_furufuru/status/2120146478983520257) | Opus 5.5 | [@ai_am_furufuru](https://x.com/ai_am_furufuru) | 8:09 | — |
 | [Arcane-style Blender animation](https://x.com/xikhar/status/2105315982525014067) | Opus 5.5 | [@xikhar](https://x.com/xikhar) | 0:15 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105315982525014067) |
@@ -179,6 +180,7 @@
 | [Audience-directed choose-your-own-adventure movie](https://x.com/henloitsjoyce/status/2103261956375466225) | Opus 5.5 | [@henloitsjoyce](https://x.com/henloitsjoyce) | 0:42 | — |
 | [Music video for a Portuguese song](https://x.com/goncalo_canhoto/status/2103945822085738890) | Opus 5.5 | [@goncalo_canhoto](https://x.com/goncalo_canhoto) | 2:52 | — |
 | [Animated music video for a Claude-written song](https://x.com/Skoorbkaz/status/2102973119115690211) | Opus 5.5 | [@Skoorbkaz](https://x.com/Skoorbkaz) | 5:13 | — |
+| [2.5D cel-ink animated storytelling short](https://x.com/seergioo_gil/status/2127795730450378922) | Opus 5.5 | [@seergioo_gil](https://x.com/seergioo_gil) | 0:37 | — |
 | [Illustrated storybook animation with narration](https://x.com/HaileyAILabs/status/2110975805899825394) | Opus 5.5 | [@HaileyAILabs](https://x.com/HaileyAILabs) | 3:47 | — |
 | [Creation-myth style story on how the world formed](https://x.com/Iamshankhadeep/status/2103087123503177752) | Opus 5.5 | [@Iamshankhadeep](https://x.com/Iamshankhadeep) | 1:00 | — |
 | [Viral-style music video](https://x.com/servasyy_ai/status/2114311579277893791) | Opus 5.5 | [@servasyy_ai](https://x.com/servasyy_ai) | 1:50 | — |
@@ -233,6 +235,7 @@
 | [Anime stickman sword fight](https://x.com/camperaigg/status/2117717189059026969) | Fable 5.5 (preview) | [@camperaigg](https://x.com/camperaigg) | 0:46 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117717189059026969) |
 | [Code-rendered anime film](https://x.com/sai0xgen/status/2118398623834878078) | Opus 5.5 / Fable 5.5 (preview) | [@sai0xgen](https://x.com/sai0xgen) | 1:19 | — |
 | [Super Robot Wars style mecha battle animation](https://x.com/PDyv9gdatT4132/status/2105401665360986275) | Opus 5.5 | [@PDyv9gdatT4132](https://x.com/PDyv9gdatT4132) | 0:32 | — |
+| [Ryu Street Fighter animation in Roblox Studio](https://x.com/JohnKlerAI/status/2127888722372784405) | Sonnet 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:12 | — |
 | [3D typography and video music piece](https://x.com/aicreataro/status/2126094054836650147) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:40 | — |
 | [Duck kung-fu tournament comedy short](https://x.com/itsshara_ai/status/2126130203936293083) | Opus 5.5 | [@itsshara_ai](https://x.com/itsshara_ai) | 2:40 | — |
 | [Minecraft-style story short](https://x.com/fuckscales/status/2120542368827097253) | Opus 5.5 | [@fuckscales](https://x.com/fuckscales) | 1:21 | — |
