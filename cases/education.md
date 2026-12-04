@@ -1,6 +1,6 @@
 # Explainers & education
 
-253 works, 63 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+256 works, 63 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -219,6 +219,7 @@
 | [Bacterium scientific visualization](https://x.com/thegreatest_sv/status/2116967509735747833) | Opus 5.5 | [@thegreatest_sv](https://x.com/thegreatest_sv) | 0:25 | — |
 | [Vietnamese tube house typhoon preparation simulation](https://x.com/anxuanng/status/2115175640198783107) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
 | [Gemini plans comparison chart video](https://x.com/ksa8Turky/status/2111508035482825171) | Opus 5.5 | [@ksa8Turky](https://x.com/ksa8Turky) | 0:30 | — |
+| [Interactive 3D ESP32 electronics lab](https://x.com/0xKapri/status/2128204313457561749) | Opus 5.5 | [@0xKapri](https://x.com/0xKapri) | 1:29 | — |
 | [Query fan-out explainer video](https://x.com/harpreetchatha_/status/2103591810253914585) | Opus 5.5 | [@harpreetchatha_](https://x.com/harpreetchatha_) | 0:20 | — |
 | [Atomic bomb history 3D film](https://x.com/imjustnewatai/status/2106238699872956427) | Fable 5.5 (preview) | [@imjustnewatai](https://x.com/imjustnewatai) | 3:00 | — |
 | [History of AI animated timeline video](https://x.com/kloss_xyz/status/2103652674336067876) | Opus 5.5 | [@kloss_xyz](https://x.com/kloss_xyz) | 2:52 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103652674336067876) |
@@ -231,6 +232,8 @@
 | [Interactive AI server explainer](https://x.com/0xbobaaa/status/2113557631025455294) | Opus 5.5 | [@0xbobaaa](https://x.com/0xbobaaa) | 0:29 | — |
 | [Earth's dinosaur-to-Jomon-era explainer](https://x.com/mellow_neet2000/status/2103487198758834408) | Opus 5.5 | [@mellow_neet2000](https://x.com/mellow_neet2000) | 2:20 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103487198758834408) |
 | [WebXR camera focus lens lab](https://x.com/RyanSael/status/2122324810223304734) | Opus 5.5 | [@RyanSael](https://x.com/RyanSael) | 0:35 | — |
+| [Hand-written CartPole RL network weights](https://x.com/KotechaNiki/status/2128164792099918213) | Opus 5.5 | [@KotechaNiki](https://x.com/KotechaNiki) | 0:11 | — |
+| [Slow-motion beating human heart simulation](https://x.com/averix_official/status/2128129598718091716) | Opus 5.5 | [@averix_official](https://x.com/averix_official) | 0:30 | — |
 | [How water becomes urine](https://x.com/AdamPrabata/status/2121451941624713588) | Opus 5.5 | [@AdamPrabata](https://x.com/AdamPrabata) | 0:30 | — |
 | [Pointers explainer video (Manim)](https://x.com/Hesamation/status/2103822595993018838) | Opus 5.5 | [@Hesamation](https://x.com/Hesamation) | 1:32 | — |
 | [Relativity bike ride 3D explainer](https://x.com/techartist_/status/2107151400472088835) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:28 | — |

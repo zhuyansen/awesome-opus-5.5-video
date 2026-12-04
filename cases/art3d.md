@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-546 works, 116 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+550 works, 116 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@
 | [3D apartment furnished from floor plan](https://x.com/Nyxera0x/status/2125236477667758136) | Opus 5.5 | [@Nyxera0x](https://x.com/Nyxera0x) | 0:25 | — |
 | [One-shot 3D model pipeline test](https://x.com/santisiri/status/2111466480357244992) | Opus 5.5 | [@santisiri](https://x.com/santisiri) | 0:28 | — |
 | [Procedural Blender scene with making-of](https://x.com/arafune/status/2118582485412131107) | Opus 5.5 | [@arafune](https://x.com/arafune) | 0:36 | — |
+| [True-scale Terafab 3D placement on Manhattan](https://x.com/konstantinsaifo/status/2128031229119443229) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:36 | — |
 | [Physics correction of AI-generated videos](https://x.com/gokayfem/status/2114819508032684289) | Opus 5.5 | [@gokayfem](https://x.com/gokayfem) | 0:51 | — |
 | [3D bed placement room visualization](https://x.com/scheemunai/status/2103059885361598633) | Opus 5.5 | [@scheemunai](https://x.com/scheemunai) | 1:27 | — |
 | [WWI Battle of the Somme artillery simulation](https://x.com/john__allard/status/2126866422928126402) | Opus 5.5 | [@john__allard](https://x.com/john__allard) | 12:53 | — |
@@ -444,6 +445,7 @@
 | [Wood-carved sheep 3D sculpture in Blender](https://x.com/KanaWorks_AI/status/2126260319714705431) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:32 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2126260319714705431) |
 | [Lanternweb Matriarch 3D character](https://x.com/theparuchh/status/2116920743392907274) | Opus 5.5 | [@theparuchh](https://x.com/theparuchh) | 0:49 | — |
 | [Interactive jelly dam simulation](https://x.com/vib3coded/status/2114512807500615723) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2114512807500615723) |
+| [Rigged 3D character of GTA 6 Lucia Maria](https://x.com/rewind02/status/2128186995012698488) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:04 | — |
 | [Logistics palletizing robot simulation](https://x.com/neka_nat/status/2103728863666896933) | Opus 5.5 | [@neka_nat](https://x.com/neka_nat) | 0:26 | — |
 | [Browser sky and cloud rendering project](https://x.com/maxt3chno/status/2110832228775371226) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 1:39 | — |
 | [Procedural spell VFX with sound](https://x.com/majidmanzarpour/status/2102586912993116411) | Opus 5.5 | [@majidmanzarpour](https://x.com/majidmanzarpour) | 1:39 | — |
@@ -523,6 +525,7 @@
 | [H200 GPU in Three.js](https://x.com/dummerspast39/status/2113749909065101494) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 0:30 | — |
 | [Jelly octopus soft-body toy](https://x.com/vib3coded/status/2121757715881963715) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2121757715881963715) |
 | [Blender and Three.js 3D scene](https://x.com/aakkshhayy/status/2122180195000164838) | Opus 5.5 | [@aakkshhayy](https://x.com/aakkshhayy) | 0:23 | — |
+| [Mont Saint-Michel scene](https://x.com/LexnLin/status/2128153123193495954) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 1:00 | — |
 | [Three.js 3D animated video showcase](https://x.com/euviz/status/2124718701035553237) | Opus 5.5 / Sonnet 5.5 / Haiku 5.5 | [@euviz](https://x.com/euviz) | 1:20 | — |
 | [Real-time UE5 VJ visuals excerpt](https://x.com/MasanoriYoshii/status/2108198854017606086) | Opus 5.5 | [@MasanoriYoshii](https://x.com/MasanoriYoshii) | 1:00 | — |
 | [Cyberpunk pixel art animation](https://x.com/L_ARCH_01/status/2103137546662515107) | Opus 5.5 | [@L_ARCH_01](https://x.com/L_ARCH_01) | 1:04 | — |
@@ -535,6 +538,7 @@
 | [SpaceX Starship Mars arrival 3D animation](https://x.com/ThreeDeDaniel/status/2127812644233003128) | Opus 5.5 | [@ThreeDeDaniel](https://x.com/ThreeDeDaniel) | 2:21 | — |
 | [Teaching Opus pixel art skills](https://x.com/BeamManP/status/2103555482095149320) | Opus 5.5 | [@BeamManP](https://x.com/BeamManP) | 0:45 | — |
 | [Rainy Japanese garden deer scarer simulation](https://x.com/mizugame_22/status/2103822799580307674) | Opus 5.5 | [@mizugame_22](https://x.com/mizugame_22) | 0:15 | — |
+| [Cozy 3D Blender animation](https://x.com/notjazii/status/2128121535818776936) | Opus 5.5 | [@notjazii](https://x.com/notjazii) | 0:37 | — |
 | [Procedural 3D car models collection](https://x.com/_satyam_ai/status/2127414033221554241) | Opus 5.5 | [@_satyam_ai](https://x.com/_satyam_ai) | 0:16 | — |
 | [JRPG-style voxel scene made in Blender](https://x.com/gunsturn_tw/status/2103089094666686850) | Opus 5.5 | [@gunsturn_tw](https://x.com/gunsturn_tw) | 1:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103089094666686850) |
 | [Single-file Three.js scene](https://x.com/beyondwudan/status/2109432722250957122) | Opus 5.5 / Fable 5.5 (preview) | [@beyondwudan](https://x.com/beyondwudan) | 0:48 | — |

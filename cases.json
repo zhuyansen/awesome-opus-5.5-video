@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-02T22:42:55.257Z",
- "updated_at": "2026-12-02T22:42:55.257Z",
+ "stats_checked_at": "2026-12-04T01:17:19.894Z",
+ "updated_at": "2026-12-04T01:17:19.894Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -4718,6 +4718,36 @@
    "views_checked_at": "2026-11-30T13:01:42.614Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2102512551380619264/img/bRsZ7nsJGMppd8Sl.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128031229119443229",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "曼哈顿真实比例超级工厂3D场景",
+    "en": "True-scale Terafab 3D placement on Manhattan"
+   },
+   "creator": {
+    "handle": "konstantinsaifo",
+    "name": "Konstantin Saifoulline"
+   },
+   "original_post_url": "https://x.com/konstantinsaifo/status/2128031229119443229",
+   "posted_at": "2026-12-02T07:39:16.000Z",
+   "language": "en",
+   "duration_seconds": 36,
+   "views": 388902,
+   "likes": 1982,
+   "bookmarks": 481,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128030799526031360/img/DMiBUSaBeGX385FC.jpg",
+   "tools_reported": [
+    "Three.js"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -15192,6 +15222,43 @@
    ],
    "reference_assets": true,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128262127496659153",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "spawn7产品15分钟发布会视频",
+    "en": "15-minute spawn7 product launch event"
+   },
+   "creator": {
+    "handle": "jsnnsa",
+    "name": "jacob"
+   },
+   "original_post_url": "https://x.com/jsnnsa/status/2128262127496659153",
+   "posted_at": "2026-12-02T22:56:47.000Z",
+   "language": "en",
+   "duration_seconds": 883,
+   "views": 126090,
+   "likes": 682,
+   "bookmarks": 194,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128260354396622848/img/UeT9ngTWYGw5sDQd.jpg",
+   "tools_reported": [
+    "Savi",
+    "spawn7"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/jsnnsa/status/2128262127496659153",
+    "length": 31,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128262127496659153"
+   },
    "resources": []
   },
   {
@@ -35400,6 +35467,34 @@
    "resources": []
   },
   {
+   "id": "2128121009949556948",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "单提示词自动视频剪辑",
+    "en": "Single-prompt automated video edit"
+   },
+   "creator": {
+    "handle": "davydavincii",
+    "name": "Davy ⚡️"
+   },
+   "original_post_url": "https://x.com/davydavincii/status/2128121009949556948",
+   "posted_at": "2026-12-02T13:36:02.000Z",
+   "language": "en",
+   "duration_seconds": 69,
+   "views": 49561,
+   "likes": 1078,
+   "bookmarks": 727,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2077106658300321792/img/rlJdqaTfJMt3aSOh.jpg",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2117222592536789149",
    "models": [
     "opus-5.5",
@@ -39595,6 +39690,36 @@
     "length": 101,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104095944686051492"
    },
+   "resources": []
+  },
+  {
+   "id": "2128142948978356423",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "赛博朋克摩托游戏资产双版本对比",
+    "en": "Cyberpunk game bike asset comparison"
+   },
+   "creator": {
+    "handle": "PSDWizzard",
+    "name": "Rabbit"
+   },
+   "original_post_url": "https://x.com/PSDWizzard/status/2128142948978356423",
+   "posted_at": "2026-12-02T15:03:12.000Z",
+   "language": "en",
+   "duration_seconds": 30,
+   "views": 43152,
+   "likes": 1306,
+   "bookmarks": 157,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128142696778764288/img/UvdeyvTB5TI9th-e.jpg",
+   "tools_reported": [
+    "Gemini Neon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -50282,6 +50407,42 @@
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127963830340698481",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "单文件塔防游戏模型对比",
+    "en": "Tower defense HTML game comparison"
+   },
+   "creator": {
+    "handle": "evanpark99",
+    "name": "Evan James Park"
+   },
+   "original_post_url": "https://x.com/evanpark99/status/2127963830340698481",
+   "posted_at": "2026-12-02T03:11:27.000Z",
+   "language": "en",
+   "duration_seconds": 17,
+   "views": 28846,
+   "likes": 437,
+   "bookmarks": 84,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127960448980922368/img/2XlyxOk6wO7_IGNA.jpg",
+   "tools_reported": [
+    "Amazon Ergo"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/evanpark99/status/2128114577875361987",
+    "length": 749,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2127963830340698481"
+   },
    "resources": []
   },
   {
@@ -63495,6 +63656,34 @@
    "resources": []
   },
   {
+   "id": "2128266334236495878",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "浏览器开放世界地下城战斗游戏",
+    "en": "Browser open-world dungeon combat game"
+   },
+   "creator": {
+    "handle": "OmedVibeCodes",
+    "name": "OmedTheVibeCoder"
+   },
+   "original_post_url": "https://x.com/OmedVibeCodes/status/2128266334236495878",
+   "posted_at": "2026-12-02T23:13:30.000Z",
+   "language": "en",
+   "duration_seconds": 52,
+   "views": 19695,
+   "likes": 310,
+   "bookmarks": 215,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128266197397340160/img/7ZmB__DqGi7gsuxM.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2126797559599710624",
    "models": [
     "opus-5.5"
@@ -75626,6 +75815,34 @@
    "resources": []
   },
   {
+   "id": "2128256082925556106",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "动效设计作品",
+    "en": "Motion design animation"
+   },
+   "creator": {
+    "handle": "ZAKEditing",
+    "name": "ZAK"
+   },
+   "original_post_url": "https://x.com/ZAKEditing/status/2128256082925556106",
+   "posted_at": "2026-12-02T22:32:45.000Z",
+   "language": "en",
+   "duration_seconds": 17,
+   "views": 13823,
+   "likes": 263,
+   "bookmarks": 202,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128225623986360320/img/jlqTMEvOrrr6zMV_.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2113819964536951243",
    "models": [
     "opus-5.5"
@@ -80703,6 +80920,38 @@
    "resources": []
   },
   {
+   "id": "2128186995012698488",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "GTA 6 露西亚·玛丽亚 3D 绑定角色",
+    "en": "Rigged 3D character of GTA 6 Lucia Maria"
+   },
+   "creator": {
+    "handle": "rewind02",
+    "name": "rewind"
+   },
+   "original_post_url": "https://x.com/rewind02/status/2128186995012698488",
+   "posted_at": "2026-12-02T17:58:14.000Z",
+   "language": "en",
+   "duration_seconds": 4,
+   "views": 12036,
+   "likes": 184,
+   "bookmarks": 209,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128186930227523584/img/aEgkFd0oXzuQKn4x.jpg",
+   "tools_reported": [
+    "Blender",
+    "Unreal Engine",
+    "Higgsfield"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103728863666896933",
    "models": [
     "opus-5.5"
@@ -81327,6 +81576,34 @@
    "tools_reported": [
     "Claude Sonnet 5.5"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128264611313148213",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "游戏开发原型演示",
+    "en": "Vibe-coded game development demo"
+   },
+   "creator": {
+    "handle": "OmedVibeCodes",
+    "name": "OmedTheVibeCoder"
+   },
+   "original_post_url": "https://x.com/OmedVibeCodes/status/2128264611313148213",
+   "posted_at": "2026-12-02T23:06:39.000Z",
+   "language": "en",
+   "duration_seconds": 41,
+   "views": 11856,
+   "likes": 179,
+   "bookmarks": 106,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128263793717194752/img/qOGIsLnD3ofMt1rY.jpg",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -82978,6 +83255,34 @@
     "length": 112,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103521677259026878"
    },
+   "resources": []
+  },
+  {
+   "id": "2128204313457561749",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "ESP32 交互式 3D 电子实验课",
+    "en": "Interactive 3D ESP32 electronics lab"
+   },
+   "creator": {
+    "handle": "0xKapri",
+    "name": "Kapri"
+   },
+   "original_post_url": "https://x.com/0xKapri/status/2128204313457561749",
+   "posted_at": "2026-12-02T19:07:03.000Z",
+   "language": "es",
+   "duration_seconds": 89,
+   "views": 11321,
+   "likes": 283,
+   "bookmarks": 242,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128135948995047426/img/w-l4PevT4VkG_XOV.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -87981,6 +88286,62 @@
    "bookmarks": 55,
    "views_checked_at": "2026-11-30T13:01:42.614Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2118888005100343297/img/QUNaLiX-TFxnOHFz.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128164792099918213",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "倒立摆手写权重强化学习演示",
+    "en": "Hand-written CartPole RL network weights"
+   },
+   "creator": {
+    "handle": "KotechaNiki",
+    "name": "Niki Kotecha"
+   },
+   "original_post_url": "https://x.com/KotechaNiki/status/2128164792099918213",
+   "posted_at": "2026-12-02T16:30:00.000Z",
+   "language": "en",
+   "duration_seconds": 11,
+   "views": 9444,
+   "likes": 124,
+   "bookmarks": 57,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127893084876771328/img/zozjFTkVPQYfFoD-.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128129598718091716",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "25倍慢放人类心脏跳动可视化",
+    "en": "Slow-motion beating human heart simulation"
+   },
+   "creator": {
+    "handle": "averix_official",
+    "name": "Averix"
+   },
+   "original_post_url": "https://x.com/averix_official/status/2128129598718091716",
+   "posted_at": "2026-12-02T14:10:09.000Z",
+   "language": "en",
+   "duration_seconds": 30,
+   "views": 9443,
+   "likes": 166,
+   "bookmarks": 137,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128127952982249472/img/JNZhRdpNidV5QMI0.jpg",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -93954,6 +94315,34 @@
    "resources": []
   },
   {
+   "id": "2128153123193495954",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "圣米歇尔山场景",
+    "en": "Mont Saint-Michel scene"
+   },
+   "creator": {
+    "handle": "LexnLin",
+    "name": "Leon Lin"
+   },
+   "original_post_url": "https://x.com/LexnLin/status/2128153123193495954",
+   "posted_at": "2026-12-02T15:43:38.000Z",
+   "language": "fr",
+   "duration_seconds": 60,
+   "views": 7367,
+   "likes": 193,
+   "bookmarks": 44,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128152871191330816/img/IOUU2pC30XqHyxJz.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2124718701035553237",
    "models": [
     "opus-5.5",
@@ -94467,6 +94856,36 @@
     "length": 3832,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2113934291818221665"
    },
+   "resources": []
+  },
+  {
+   "id": "2127960953769848955",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "编剧配音动画短片",
+    "en": "Scripted and narrated animated video"
+   },
+   "creator": {
+    "handle": "NVTDanh",
+    "name": "ToaiDanh"
+   },
+   "original_post_url": "https://x.com/NVTDanh/status/2127960953769848955",
+   "posted_at": "2026-12-02T03:00:01.000Z",
+   "language": "en",
+   "duration_seconds": 195,
+   "views": 7159,
+   "likes": 164,
+   "bookmarks": 184,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127804675865120770/img/ZXzYF8xj1RK6umH2.jpg",
+   "tools_reported": [
+    "CapCut"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -96008,6 +96427,37 @@
     "RF-DETR",
     "BoT-SORT",
     "DINOv2"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128121535818776936",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "温馨Blender 3D动画",
+    "en": "Cozy 3D Blender animation"
+   },
+   "creator": {
+    "handle": "notjazii",
+    "name": "J A Z I I"
+   },
+   "original_post_url": "https://x.com/notjazii/status/2128121535818776936",
+   "posted_at": "2026-12-02T13:38:07.000Z",
+   "language": "en",
+   "duration_seconds": 37,
+   "views": 6479,
+   "likes": 101,
+   "bookmarks": 22,
+   "views_checked_at": "2026-12-04T01:17:19.894Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128119677453058048/img/kemPflt5IEz2jJjM.jpg",
+   "tools_reported": [
+    "Blender",
+    "Higgsfield"
    ],
    "reference_assets": true,
    "prompt": null,

@@ -1,6 +1,6 @@
 # Product demos & ads
 
-293 works, 51 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+294 works, 52 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -53,6 +53,7 @@
 | [iPhone Duo piano app concept demo](https://x.com/rameshsrivats/status/2103094473882509700) | Opus 5.5 | [@rameshsrivats](https://x.com/rameshsrivats) | 0:26 | — |
 | [Self-introduction PR video in flat design](https://x.com/mmmiyama_D/status/2103384986661671058) | Opus 5.5 | [@mmmiyama_D](https://x.com/mmmiyama_D) | 0:15 | — |
 | [30-second flat design promo video coded with Claude](https://x.com/mmmiyama_D/status/2103319199817064764) | Opus 5.5 | [@mmmiyama_D](https://x.com/mmmiyama_D) | 0:30 | — |
+| [15-minute spawn7 product launch event](https://x.com/jsnnsa/status/2128262127496659153) | Opus 5.5 | [@jsnnsa](https://x.com/jsnnsa) | 14:43 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128262127496659153) |
 | [Guest sharing feature demo](https://x.com/theo/status/2114238361967988747) | Opus 5.5 | [@theo](https://x.com/theo) | 0:19 | — |
 | [Machine-vision product inspection film](https://x.com/AmirMushich/status/2121982602122760352) | Opus 5.5 | [@AmirMushich](https://x.com/AmirMushich) | 0:10 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2121982602122760352) |
 | [Interactive truck load tracking view](https://x.com/konstantinsaifo/status/2112801199099637785) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:26 | — |

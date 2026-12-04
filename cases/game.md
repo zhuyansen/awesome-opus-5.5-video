@@ -1,6 +1,6 @@
 # Games
 
-502 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+504 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -329,6 +329,7 @@
 | [Pizza making simulator game](https://x.com/MrTacticalX/status/2113987724260872333) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:56 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2113987724260872333) |
 | [Roblox game with trailer](https://x.com/Hamzaa_i/status/2121165425052402063) | Opus 5.5 | [@Hamzaa_i](https://x.com/Hamzaa_i) | 1:46 | — |
 | [Business tycoon management game](https://x.com/alexcooldev/status/2110742093404729651) | Opus 5.5 / Sonnet 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 2:42 | — |
+| [Browser open-world dungeon combat game](https://x.com/OmedVibeCodes/status/2128266334236495878) | Sonnet 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:52 | — |
 | [Hand-drawn style chess game with move analysis](https://x.com/higgsfield_ai/status/2102534514228822197) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:20 | — |
 | [Tower defense game recreated in Roblox](https://x.com/friedPotato2722/status/2115785281445982233) | Opus 5.5 | [@friedPotato2722](https://x.com/friedPotato2722) | 0:30 | — |
 | [Zen Garden puzzle game](https://x.com/jipvandervelde/status/2113335762850615298) | Opus 5.5 | [@jipvandervelde](https://x.com/jipvandervelde) | 0:25 | — |
@@ -414,6 +415,7 @@
 | [Pokemon-inspired browser game](https://x.com/Rubzem/status/2103547220922663048) | Opus 5.5 | [@Rubzem](https://x.com/Rubzem) | 1:17 | — |
 | [Multiplayer browser climbing game clone](https://x.com/_MaxBlade/status/2104763837777854923) | Sonnet 5.5 | [@_MaxBlade](https://x.com/_MaxBlade) | 0:57 | — |
 | [Gem mining and jewelry crafting browser game](https://x.com/maiwai1168/status/2119374866604544488) | Sonnet 5.5 | [@maiwai1168](https://x.com/maiwai1168) | 0:18 | — |
+| [Vibe-coded game development demo](https://x.com/OmedVibeCodes/status/2128264611313148213) | Sonnet 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:41 | — |
 | [Open-world fantasy sci-fi game](https://x.com/aniketjart/status/2103642635726680460) | Opus 5.5 | [@aniketjart](https://x.com/aniketjart) | 0:20 | — |
 | [Siegebloom castle defense game](https://x.com/cluckworksgames/status/2121740651033403745) | Opus 5.5 / Sonnet 5.5 | [@cluckworksgames](https://x.com/cluckworksgames) | 0:58 | — |
 | [Pokeidle game quick intro](https://x.com/pedrofasi/status/2110500370241765787) | Opus 5.5 | [@pedrofasi](https://x.com/pedrofasi) | 5:03 | — |

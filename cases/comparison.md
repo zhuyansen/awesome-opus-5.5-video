@@ -1,6 +1,6 @@
 # Model comparisons
 
-659 works, 210 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+661 works, 211 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -279,6 +279,7 @@
 | [Solarpunk city shader benchmark result](https://x.com/danveloper/status/2102483043252424986) | Opus 5.5 | [@danveloper](https://x.com/danveloper) | 0:18 | — |
 | [Four-stroke engine explainer comparison](https://x.com/higgsfield_ai/status/2114859793173324075) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:44 | — |
 | [AI Model Showdown Animation](https://x.com/blueemi99/status/2107129409576599730) | Fable 5.5 (preview) | [@blueemi99](https://x.com/blueemi99) | 3:00 | — |
+| [Cyberpunk game bike asset comparison](https://x.com/PSDWizzard/status/2128142948978356423) | Opus 5.5 | [@PSDWizzard](https://x.com/PSDWizzard) | 0:30 | — |
 | [Multi-model prompt speed and cost comparison](https://x.com/vibecoderoliver/status/2127764674213302380) | Sonnet 5.5 | [@vibecoderoliver](https://x.com/vibecoderoliver) | 0:12 | — |
 | [Tiny character animation comparison](https://x.com/0xPorterio/status/2116108534051905642) | Opus 5.5 | [@0xPorterio](https://x.com/0xPorterio) | 0:29 | — |
 | [Storm in a bottle Blender comparison](https://x.com/MrTacticalX/status/2112184796419883354) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:25 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112184796419883354) |
@@ -363,6 +364,7 @@
 | [Halloween Claude theme comparison](https://x.com/AIMind_Ai/status/2116612954728624346) | Opus 5.5 / Sonnet 5.5 / Haiku 5.5 | [@AIMind_Ai](https://x.com/AIMind_Ai) | 0:32 | — |
 | [Opus 5.5 vs GPT-6 Sol flight simulator build](https://x.com/higgsfield_ai/status/2102776229489496205) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:29 | — |
 | [3D model quality comparison](https://x.com/AIPlus_AISchool/status/2102628619952804168) | Opus 5.5 | [@AIPlus_AISchool](https://x.com/AIPlus_AISchool) | 0:23 | — |
+| [Tower defense HTML game comparison](https://x.com/evanpark99/status/2127963830340698481) | Opus 5.5 | [@evanpark99](https://x.com/evanpark99) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2127963830340698481) |
 | [Paint balloon effort-level comparison](https://x.com/AIMind_Ai/status/2110230768018485522) | Opus 5.5 | [@AIMind_Ai](https://x.com/AIMind_Ai) | 0:34 | — |
 | [Regenerating rainbow jelly test](https://x.com/0xRhinoX/status/2118415577299460432) | Fable 5.5 (preview) | [@0xRhinoX](https://x.com/0xRhinoX) | 0:37 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2118415577299460432) |
 | [Skill vs no skill UI generation comparison](https://x.com/LexnLin/status/2124662724219068510) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:40 | — |

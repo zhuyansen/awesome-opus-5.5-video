@@ -1,6 +1,6 @@
 # 模型对比
 
-共 659 个作品，其中 210 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 661 个作品，其中 211 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -279,6 +279,7 @@
 | [太阳朋克城市着色器基准测试](https://x.com/danveloper/status/2102483043252424986) | Opus 5.5 | [@danveloper](https://x.com/danveloper) | 0:18 | — |
 | [四冲程发动机原理讲解对比](https://x.com/higgsfield_ai/status/2114859793173324075) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:44 | — |
 | [AI模型对决动画](https://x.com/blueemi99/status/2107129409576599730) | Fable 5.5 (preview) | [@blueemi99](https://x.com/blueemi99) | 3:00 | — |
+| [赛博朋克摩托游戏资产双版本对比](https://x.com/PSDWizzard/status/2128142948978356423) | Opus 5.5 | [@PSDWizzard](https://x.com/PSDWizzard) | 0:30 | — |
 | [多模型同提示词耗时与成本对比](https://x.com/vibecoderoliver/status/2127764674213302380) | Sonnet 5.5 | [@vibecoderoliver](https://x.com/vibecoderoliver) | 0:12 | — |
 | [微型角色动画对比](https://x.com/0xPorterio/status/2116108534051905642) | Opus 5.5 | [@0xPorterio](https://x.com/0xPorterio) | 0:29 | — |
 | [瓶中风暴Blender对比测试](https://x.com/MrTacticalX/status/2112184796419883354) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:25 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112184796419883354) |
@@ -363,6 +364,7 @@
 | [万圣节 Claude 主题对比](https://x.com/AIMind_Ai/status/2116612954728624346) | Opus 5.5 / Sonnet 5.5 / Haiku 5.5 | [@AIMind_Ai](https://x.com/AIMind_Ai) | 0:32 | — |
 | [Opus 5.5 与 GPT-6 Sol 飞行模拟器对比](https://x.com/higgsfield_ai/status/2102776229489496205) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:29 | — |
 | [3D模型效果对比](https://x.com/AIPlus_AISchool/status/2102628619952804168) | Opus 5.5 | [@AIPlus_AISchool](https://x.com/AIPlus_AISchool) | 0:23 | — |
+| [单文件塔防游戏模型对比](https://x.com/evanpark99/status/2127963830340698481) | Opus 5.5 | [@evanpark99](https://x.com/evanpark99) | 0:17 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2127963830340698481) |
 | [颜料气球不同算力等级对比](https://x.com/AIMind_Ai/status/2110230768018485522) | Opus 5.5 | [@AIMind_Ai](https://x.com/AIMind_Ai) | 0:34 | — |
 | [彩虹果冻自我修复测试](https://x.com/0xRhinoX/status/2118415577299460432) | Fable 5.5 (preview) | [@0xRhinoX](https://x.com/0xRhinoX) | 0:37 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2118415577299460432) |
 | [使用技能包前后的界面生成对比](https://x.com/LexnLin/status/2124662724219068510) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:40 | — |

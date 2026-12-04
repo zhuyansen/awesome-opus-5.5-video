@@ -1,6 +1,6 @@
 # 角色故事
 
-共 279 个作品，其中 62 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 280 个作品，其中 62 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -277,6 +277,7 @@
 | [哈利波特风格动画片段](https://x.com/CCICC1024/status/2112027568203534798) | Opus 5.5 | [@CCICC1024](https://x.com/CCICC1024) | 1:00 | — |
 | [小探险家3D角色动画](https://x.com/dingchilling/status/2124166516476461488) | Opus 5.5 | [@dingchilling](https://x.com/dingchilling) | 0:27 | — |
 | [JavaScript编写的儿童短片](https://x.com/thebuggeddev/status/2103677413913976912) | Opus 5.5 | [@thebuggeddev](https://x.com/thebuggeddev) | 1:44 | — |
+| [编剧配音动画短片](https://x.com/NVTDanh/status/2127960953769848955) | Opus 5.5 | [@NVTDanh](https://x.com/NVTDanh) | 3:15 | — |
 | [原创角色动画短片](https://x.com/naxweb3/status/2123385665425641846) | Opus 5.5 | [@naxweb3](https://x.com/naxweb3) | 1:16 | — |
 | [代码渲染的动漫短片](https://x.com/zodchiii/status/2118363287738073343) | Fable 5.5 (preview) | [@zodchiii](https://x.com/zodchiii) | 1:23 | — |
 | [纯代码制作的动漫风格视频](https://x.com/makwanatejas170/status/2103703815514173697) | Opus 5.5 | [@makwanatejas170](https://x.com/makwanatejas170) | 1:20 | — |

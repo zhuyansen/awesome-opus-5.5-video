@@ -1,6 +1,6 @@
 # Motion graphics & UI
 
-386 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+387 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -291,6 +291,7 @@
 | [Motion design experiment from app source code](https://x.com/alex_barashkov/status/2103854352372793514) | Opus 5.5 | [@alex_barashkov](https://x.com/alex_barashkov) | 0:30 | — |
 | [Design creativity tests from short prompts](https://x.com/LexnLin/status/2115485798216687944) | Opus 5.5 / Sonnet 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:09 | — |
 | [15-second intro to NISHIO Hirokazu's work](https://x.com/nishio/status/2103467539485671862) | Opus 5.5 | [@nishio](https://x.com/nishio) | 0:15 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103467539485671862) |
+| [Motion design animation](https://x.com/ZAKEditing/status/2128256082925556106) | Opus 5.5 | [@ZAKEditing](https://x.com/ZAKEditing) | 0:17 | — |
 | [Animated website design](https://x.com/viktoroddy/status/2113819964536951243) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:07 | — |
 | [Code-generated pixel art life story film](https://x.com/twoclipping/status/2107822293653041659) | Opus 5.5 | [@twoclipping](https://x.com/twoclipping) | 0:20 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2107822293653041659) |
 | [Model-generated video showcase](https://x.com/yungsiege_/status/2127020835286528041) | Opus 5.5 | [@yungsiege_](https://x.com/yungsiege_) | 1:49 | — |

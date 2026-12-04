@@ -1,6 +1,6 @@
 # 产品广告
 
-共 293 个作品，其中 51 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 294 个作品，其中 52 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -53,6 +53,7 @@
 | [iPhone Duo双屏钢琴应用概念演示](https://x.com/rameshsrivats/status/2103094473882509700) | Opus 5.5 | [@rameshsrivats](https://x.com/rameshsrivats) | 0:26 | — |
 | [扁平风格自我介绍宣传视频](https://x.com/mmmiyama_D/status/2103384986661671058) | Opus 5.5 | [@mmmiyama_D](https://x.com/mmmiyama_D) | 0:15 | — |
 | [用Claude编码制作的30秒扁平风宣传视频](https://x.com/mmmiyama_D/status/2103319199817064764) | Opus 5.5 | [@mmmiyama_D](https://x.com/mmmiyama_D) | 0:30 | — |
+| [spawn7产品15分钟发布会视频](https://x.com/jsnnsa/status/2128262127496659153) | Opus 5.5 | [@jsnnsa](https://x.com/jsnnsa) | 14:43 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2128262127496659153) |
 | [访客分享功能演示](https://x.com/theo/status/2114238361967988747) | Opus 5.5 | [@theo](https://x.com/theo) | 0:19 | — |
 | [机器视觉风格产品检测短片](https://x.com/AmirMushich/status/2121982602122760352) | Opus 5.5 | [@AmirMushich](https://x.com/AmirMushich) | 0:10 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2121982602122760352) |
 | [互动卡车装载追踪视图](https://x.com/konstantinsaifo/status/2112801199099637785) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:26 | — |

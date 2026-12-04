@@ -1,6 +1,6 @@
 # 动效设计
 
-共 386 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 387 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -291,6 +291,7 @@
 | [基于应用源码的动效设计实验](https://x.com/alex_barashkov/status/2103854352372793514) | Opus 5.5 | [@alex_barashkov](https://x.com/alex_barashkov) | 0:30 | — |
 | [短提示词设计创意测试合集](https://x.com/LexnLin/status/2115485798216687944) | Opus 5.5 / Sonnet 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:09 | — |
 | [西尾泰和个人成就 15 秒介绍片](https://x.com/nishio/status/2103467539485671862) | Opus 5.5 | [@nishio](https://x.com/nishio) | 0:15 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103467539485671862) |
+| [动效设计作品](https://x.com/ZAKEditing/status/2128256082925556106) | Opus 5.5 | [@ZAKEditing](https://x.com/ZAKEditing) | 0:17 | — |
 | [动效网站设计](https://x.com/viktoroddy/status/2113819964536951243) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:07 | — |
 | [代码生成的像素艺术人生故事短片](https://x.com/twoclipping/status/2107822293653041659) | Opus 5.5 | [@twoclipping](https://x.com/twoclipping) | 0:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2107822293653041659) |
 | [模型生成视频展示](https://x.com/yungsiege_/status/2127020835286528041) | Opus 5.5 | [@yungsiege_](https://x.com/yungsiege_) | 1:49 | — |

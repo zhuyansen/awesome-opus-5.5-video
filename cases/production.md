@@ -1,6 +1,6 @@
 # Music, editing & production
 
-210 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+211 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -65,6 +65,7 @@
 | [Procedural collage music video editing tool](https://x.com/tapehead_Lab/status/2120122000727220618) | Opus 5.5 | [@tapehead_Lab](https://x.com/tapehead_Lab) | 0:49 | — |
 | [After Effects automation test on AI video](https://x.com/aicreataro/status/2102656273112326609) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:15 | — |
 | [Locally produced animated music video](https://x.com/anshuc/status/2106131543752122774) | Opus 5.5 | [@anshuc](https://x.com/anshuc) | 3:20 | — |
+| [Single-prompt automated video edit](https://x.com/davydavincii/status/2128121009949556948) | Opus 5.5 | [@davydavincii](https://x.com/davydavincii) | 1:09 | — |
 | [Brainrot Video Edit](https://x.com/blueemi99/status/2107459553369760024) | Fable 5.5 (preview) | [@blueemi99](https://x.com/blueemi99) | 0:30 | — |
 | [Video-to-Video Transformation with Seedance](https://x.com/techguyver/status/2119663783316758596) | Opus 5.5 | [@techguyver](https://x.com/techguyver) | 0:16 | — |
 | [Pivot-style YouTube video made without editing software](https://x.com/shupeiman/status/2105191698523729997) | Opus 5.5 | [@shupeiman](https://x.com/shupeiman) | 1:01 | — |

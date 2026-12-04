@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 546 个作品，其中 116 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 550 个作品，其中 116 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@
 | [根据户型图生成的3D公寓漫游](https://x.com/Nyxera0x/status/2125236477667758136) | Opus 5.5 | [@Nyxera0x](https://x.com/Nyxera0x) | 0:25 | — |
 | [一次性3D建模流程测试](https://x.com/santisiri/status/2111466480357244992) | Opus 5.5 | [@santisiri](https://x.com/santisiri) | 0:28 | — |
 | [程序化 Blender 场景及制作过程](https://x.com/arafune/status/2118582485412131107) | Opus 5.5 | [@arafune](https://x.com/arafune) | 0:36 | — |
+| [曼哈顿真实比例超级工厂3D场景](https://x.com/konstantinsaifo/status/2128031229119443229) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:36 | — |
 | [修正AI视频中的物理错误](https://x.com/gokayfem/status/2114819508032684289) | Opus 5.5 | [@gokayfem](https://x.com/gokayfem) | 0:51 | — |
 | [新床摆放的3D房间预览](https://x.com/scheemunai/status/2103059885361598633) | Opus 5.5 | [@scheemunai](https://x.com/scheemunai) | 1:27 | — |
 | [一战索姆河战役炮击模拟](https://x.com/john__allard/status/2126866422928126402) | Opus 5.5 | [@john__allard](https://x.com/john__allard) | 12:53 | — |
@@ -444,6 +445,7 @@
 | [Blender 木雕羊 3D 雕塑](https://x.com/KanaWorks_AI/status/2126260319714705431) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:32 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2126260319714705431) |
 | [灯网女王 3D 角色](https://x.com/theparuchh/status/2116920743392907274) | Opus 5.5 | [@theparuchh](https://x.com/theparuchh) | 0:49 | — |
 | [互动果冻大坝模拟器](https://x.com/vib3coded/status/2114512807500615723) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2114512807500615723) |
+| [GTA 6 露西亚·玛丽亚 3D 绑定角色](https://x.com/rewind02/status/2128186995012698488) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:04 | — |
 | [物流码垛机器人仿真演示](https://x.com/neka_nat/status/2103728863666896933) | Opus 5.5 | [@neka_nat](https://x.com/neka_nat) | 0:26 | — |
 | [浏览器天空云层渲染项目](https://x.com/maxt3chno/status/2110832228775371226) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 1:39 | — |
 | [程序化法术特效与音效](https://x.com/majidmanzarpour/status/2102586912993116411) | Opus 5.5 | [@majidmanzarpour](https://x.com/majidmanzarpour) | 1:39 | — |
@@ -523,6 +525,7 @@
 | [Three.js 制作的 H200 GPU 三维模型](https://x.com/dummerspast39/status/2113749909065101494) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 0:30 | — |
 | [果冻章鱼软体互动玩具](https://x.com/vib3coded/status/2121757715881963715) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2121757715881963715) |
 | [Blender与Three.js三维场景](https://x.com/aakkshhayy/status/2122180195000164838) | Opus 5.5 | [@aakkshhayy](https://x.com/aakkshhayy) | 0:23 | — |
+| [圣米歇尔山场景](https://x.com/LexnLin/status/2128153123193495954) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 1:00 | — |
 | [Three.js 3D动画视频作品](https://x.com/euviz/status/2124718701035553237) | Opus 5.5 / Sonnet 5.5 / Haiku 5.5 | [@euviz](https://x.com/euviz) | 1:20 | — |
 | [UE5实时渲染VJ视觉片段](https://x.com/MasanoriYoshii/status/2108198854017606086) | Opus 5.5 | [@MasanoriYoshii](https://x.com/MasanoriYoshii) | 1:00 | — |
 | [赛博朋克像素艺术动画](https://x.com/L_ARCH_01/status/2103137546662515107) | Opus 5.5 | [@L_ARCH_01](https://x.com/L_ARCH_01) | 1:04 | — |
@@ -535,6 +538,7 @@
 | [SpaceX星舰抵达火星3D动画](https://x.com/ThreeDeDaniel/status/2127812644233003128) | Opus 5.5 | [@ThreeDeDaniel](https://x.com/ThreeDeDaniel) | 2:21 | — |
 | [训练Opus绘制像素画技能](https://x.com/BeamManP/status/2103555482095149320) | Opus 5.5 | [@BeamManP](https://x.com/BeamManP) | 0:45 | — |
 | [雨中日式庭院鹿威模拟](https://x.com/mizugame_22/status/2103822799580307674) | Opus 5.5 | [@mizugame_22](https://x.com/mizugame_22) | 0:15 | — |
+| [温馨Blender 3D动画](https://x.com/notjazii/status/2128121535818776936) | Opus 5.5 | [@notjazii](https://x.com/notjazii) | 0:37 | — |
 | [纯代码生成的3D汽车模型合集](https://x.com/_satyam_ai/status/2127414033221554241) | Opus 5.5 | [@_satyam_ai](https://x.com/_satyam_ai) | 0:16 | — |
 | [Blender制作的JRPG风格体素场景](https://x.com/gunsturn_tw/status/2103089094666686850) | Opus 5.5 | [@gunsturn_tw](https://x.com/gunsturn_tw) | 1:00 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103089094666686850) |
 | [单文件Three.js场景](https://x.com/beyondwudan/status/2109432722250957122) | Opus 5.5 / Fable 5.5 (preview) | [@beyondwudan](https://x.com/beyondwudan) | 0:48 | — |

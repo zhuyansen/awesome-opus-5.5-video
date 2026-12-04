@@ -1,6 +1,6 @@
 # 游戏
 
-共 502 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 504 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -329,6 +329,7 @@
 | [披萨制作模拟游戏](https://x.com/MrTacticalX/status/2113987724260872333) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:56 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2113987724260872333) |
 | [Roblox 游戏及预告片](https://x.com/Hamzaa_i/status/2121165425052402063) | Opus 5.5 | [@Hamzaa_i](https://x.com/Hamzaa_i) | 1:46 | — |
 | [商业大亨经营游戏](https://x.com/alexcooldev/status/2110742093404729651) | Opus 5.5 / Sonnet 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 2:42 | — |
+| [浏览器开放世界地下城战斗游戏](https://x.com/OmedVibeCodes/status/2128266334236495878) | Sonnet 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:52 | — |
 | [手绘风格带招法分析的国际象棋游戏](https://x.com/higgsfield_ai/status/2102534514228822197) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:20 | — |
 | [在Roblox中复刻的塔防游戏](https://x.com/friedPotato2722/status/2115785281445982233) | Opus 5.5 | [@friedPotato2722](https://x.com/friedPotato2722) | 0:30 | — |
 | [禅意花园解谜游戏](https://x.com/jipvandervelde/status/2113335762850615298) | Opus 5.5 | [@jipvandervelde](https://x.com/jipvandervelde) | 0:25 | — |
@@ -414,6 +415,7 @@
 | [宝可梦风格网页游戏](https://x.com/Rubzem/status/2103547220922663048) | Opus 5.5 | [@Rubzem](https://x.com/Rubzem) | 1:17 | — |
 | [多人在线爬塔游戏克隆版](https://x.com/_MaxBlade/status/2104763837777854923) | Sonnet 5.5 | [@_MaxBlade](https://x.com/_MaxBlade) | 0:57 | — |
 | [宝石采掘与首饰制作浏览器游戏](https://x.com/maiwai1168/status/2119374866604544488) | Sonnet 5.5 | [@maiwai1168](https://x.com/maiwai1168) | 0:18 | — |
+| [游戏开发原型演示](https://x.com/OmedVibeCodes/status/2128264611313148213) | Sonnet 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:41 | — |
 | [开放世界奇幻科幻游戏](https://x.com/aniketjart/status/2103642635726680460) | Opus 5.5 | [@aniketjart](https://x.com/aniketjart) | 0:20 | — |
 | [《Siegebloom》城堡防御游戏](https://x.com/cluckworksgames/status/2121740651033403745) | Opus 5.5 / Sonnet 5.5 | [@cluckworksgames](https://x.com/cluckworksgames) | 0:58 | — |
 | [Pokeidle游戏快速介绍](https://x.com/pedrofasi/status/2110500370241765787) | Opus 5.5 | [@pedrofasi](https://x.com/pedrofasi) | 5:03 | — |

@@ -1,6 +1,6 @@
 # Characters & stories
 
-279 works, 62 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+280 works, 62 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -277,6 +277,7 @@
 | [Harry Potter style animation clip](https://x.com/CCICC1024/status/2112027568203534798) | Opus 5.5 | [@CCICC1024](https://x.com/CCICC1024) | 1:00 | — |
 | [Little explorers 3D character animation](https://x.com/dingchilling/status/2124166516476461488) | Opus 5.5 | [@dingchilling](https://x.com/dingchilling) | 0:27 | — |
 | [Short film for kids coded in JavaScript](https://x.com/thebuggeddev/status/2103677413913976912) | Opus 5.5 | [@thebuggeddev](https://x.com/thebuggeddev) | 1:44 | — |
+| [Scripted and narrated animated video](https://x.com/NVTDanh/status/2127960953769848955) | Opus 5.5 | [@NVTDanh](https://x.com/NVTDanh) | 3:15 | — |
 | [Animated short featuring an original character](https://x.com/naxweb3/status/2123385665425641846) | Opus 5.5 | [@naxweb3](https://x.com/naxweb3) | 1:16 | — |
 | [Code-rendered anime short](https://x.com/zodchiii/status/2118363287738073343) | Fable 5.5 (preview) | [@zodchiii](https://x.com/zodchiii) | 1:23 | — |
 | [Anime-style video made entirely in code](https://x.com/makwanatejas170/status/2103703815514173697) | Opus 5.5 | [@makwanatejas170](https://x.com/makwanatejas170) | 1:20 | — |
