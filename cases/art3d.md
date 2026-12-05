@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-550 works, 116 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+553 works, 116 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -246,6 +246,7 @@
 | [Underwater palace built in Blender](https://x.com/Ayu_AI_0912/status/2103669801554264378) | Opus 5.5 | [@Ayu_AI_0912](https://x.com/Ayu_AI_0912) | 0:24 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103669801554264378) |
 | [Interactive apartment scene](https://x.com/MengTo/status/2120316203738829180) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 0:52 | — |
 | [Roblox-style 3D models from tiny prompts](https://x.com/BlackJackieRBLX/status/2111552455846556003) | Opus 5.5 | [@BlackJackieRBLX](https://x.com/BlackJackieRBLX) | 0:38 | — |
+| [3D ski house MEP plan simulation](https://x.com/Solvaix/status/2128581214688715224) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:25 | — |
 | [Pixel art celebration video about a bird species](https://x.com/simonw/status/2104002636513206422) | Opus 5.5 | [@simonw](https://x.com/simonw) | 0:15 | — |
 | [The Time Keeper animated 3D game character](https://x.com/M__Houser/status/2124585579430224024) | Opus 5.5 | [@M__Houser](https://x.com/M__Houser) | 0:29 | — |
 | [Code-generated beach scene with sound](https://x.com/LexnLin/status/2108694114476650840) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:18 | — |
@@ -390,6 +391,7 @@
 | [Live warehouse fulfilment center simulation](https://x.com/konstantinsaifo/status/2117886718062027230) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:28 | — |
 | [Character 3D model fine-tuning in progress](https://x.com/kakowara24/status/2126968854505300365) | Opus 5.5 | [@kakowara24](https://x.com/kakowara24) | 0:20 | — |
 | [Multi-agent architectural design simulation](https://x.com/Solvaix/status/2125317095969747249) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:41 | — |
+| [Procedural Blender code-to-video scene](https://x.com/chetaslua/status/2128361732221599880) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 1:06 | — |
 | [Interactive isometric Rome](https://x.com/dom_gag_96/status/2121560021339451523) | Opus 5.5 | [@dom_gag_96](https://x.com/dom_gag_96) | 0:55 | — |
 | [Iterative 3D modeling in Blender](https://x.com/evilrabbit_/status/2126976460724564358) | Opus 5.5 | [@evilrabbit_](https://x.com/evilrabbit_) | 0:44 | — |
 | [Shrine video generated from an illustration](https://x.com/kenchiku__girl/status/2103479968890273982) | Opus 5.5 | [@kenchiku__girl](https://x.com/kenchiku__girl) | 0:15 | — |
@@ -548,6 +550,7 @@
 | [Particle water simulation with raymarching](https://x.com/hartspecs/status/2105715231884468384) | Opus 5.5 | [@hartspecs](https://x.com/hartspecs) | 0:21 | — |
 | [House interior light baking result](https://x.com/scottstts/status/2112569441854669069) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 3:40 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112569441854669069) |
 | [Procedurally generated concept car in code](https://x.com/techartist_/status/2104715277120180702) | Sonnet 5.5 | [@techartist_](https://x.com/techartist_) | 0:18 | — |
+| [Code-generated animation with 300k elements](https://x.com/pradeepXkapoor/status/2128514997688975625) | Opus 5.5 | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 0:40 | — |
 | [Mechanical heart pumping oil with cutaway view](https://x.com/camperaigg/status/2118002649929056373) | Fable 5.5 (preview) | [@camperaigg](https://x.com/camperaigg) | 0:30 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2118002649929056373) |
 | [Animated frozen plains creature](https://x.com/theparuchh/status/2118718007362920489) | Opus 5.5 | [@theparuchh](https://x.com/theparuchh) | 0:38 | — |
 | [Pelican riding bicycle SVG animation](https://x.com/Ananth7e/status/2111749047598117102) | Opus 5.5 | [@Ananth7e](https://x.com/Ananth7e) | 0:19 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111749047598117102) |

@@ -1,6 +1,6 @@
 # 产品广告
 
-共 294 个作品，其中 52 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 296 个作品，其中 52 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -137,6 +137,7 @@
 | [互动案例研究动画演示](https://x.com/arjmahesh/status/2103201004850172258) | Opus 5.5 | [@arjmahesh](https://x.com/arjmahesh) | 0:29 | — |
 | [网页产品发布短片](https://x.com/nikhilbhima/status/2109019765134213540) | Opus 5.5 | [@nikhilbhima](https://x.com/nikhilbhima) | 0:44 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2109019765134213540) |
 | [重新设计的书籍网站](https://x.com/emollick/status/2114404221021778347) | Opus 5.5 | [@emollick](https://x.com/emollick) | 0:33 | — |
+| [实时视频重打光工具](https://x.com/egebese/status/2128501624524157120) | Opus 5.5 | [@egebese](https://x.com/egebese) | 0:22 | — |
 | [电影感产品发布影片](https://x.com/AbhinavXJ/status/2104805179401068964) | Sonnet 5.5 | [@AbhinavXJ](https://x.com/AbhinavXJ) | 1:40 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2104805179401068964) |
 | [带内置视觉效果的合成器](https://x.com/parhelion318/status/2118917596980666793) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 0:28 | — |
 | [产品改版展示视频](https://x.com/Groovy_HQ/status/2103597420873646509) | Opus 5.5 | [@Groovy_HQ](https://x.com/Groovy_HQ) | 0:15 | — |
@@ -253,6 +254,7 @@
 | [电影感三维滚动品牌网站](https://x.com/janm_uiux/status/2116972762514207070) | Opus 5.5 | [@janm_uiux](https://x.com/janm_uiux) | 0:09 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2116972762514207070) |
 | [非官方Theranos广告](https://x.com/kevin_t_ngo/status/2112877982239096988) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 1:04 | — |
 | [30分钟搭建的资讯回顾工具](https://x.com/itsrishabh/status/2103885966205124975) | Opus 5.5 | [@itsrishabh](https://x.com/itsrishabh) | 0:45 | — |
+| [极简风格网站首屏界面设计](https://x.com/dokaNjs/status/2128452012979126311) | Opus 5.5 | [@dokaNjs](https://x.com/dokaNjs) | 0:19 | — |
 | [审计AI代理商业主张的工具](https://x.com/Argona0x/status/2103589768353526049) | Opus 5.5 | [@Argona0x](https://x.com/Argona0x) | 0:30 | — |
 | [卡车卸货机器人模拟](https://x.com/konstantinsaifo/status/2119996244525543498) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:34 | — |
 | [完全由Opus制作的应用介绍视频](https://x.com/__oQuery/status/2103745537455673700) | Opus 5.5 | [@__oQuery](https://x.com/__oQuery) | 1:16 | — |

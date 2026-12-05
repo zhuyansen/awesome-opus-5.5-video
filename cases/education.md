@@ -1,6 +1,6 @@
 # Explainers & education
 
-256 works, 63 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+257 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -242,6 +242,7 @@
 | [Econometrics explainer with simulations](https://x.com/mehmetsongur_/status/2108896132395061356) | Opus 5.5 | [@mehmetsongur_](https://x.com/mehmetsongur_) | 12:00 | — |
 | [Interactive home emergency lesson](https://x.com/techartist_/status/2118138729064022046) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:27 | — |
 | [Battle of Midway 3D explainer film](https://x.com/wshuyi/status/2103644455916175505) | Opus 5.5 | [@wshuyi](https://x.com/wshuyi) | 8:29 | — |
+| [Knee joint kinematics cutaway animation](https://x.com/AbirOnAI/status/2128462106370748661) | Opus 5.5 | [@AbirOnAI](https://x.com/AbirOnAI) | 0:30 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128462106370748661) |
 | [Warehouse parcel sorting decision simulation](https://x.com/konstantinsaifo/status/2108914585340428549) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:40 | — |
 | [Dance-based math function visualisation](https://x.com/chetaslua/status/2114277081349853217) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 1:35 | — |
 | [Kyoto autumn foliage travel program](https://x.com/CHIBIKURO_QnQ/status/2114324847966998934) | Opus 5.5 | [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ) | 0:48 | — |

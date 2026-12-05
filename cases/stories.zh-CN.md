@@ -1,6 +1,6 @@
 # 角色故事
 
-共 280 个作品，其中 62 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 282 个作品，其中 62 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -284,3 +284,5 @@
 | [我的世界风格3D故事动画](https://x.com/Aneeqxv/status/2120139373492764752) | Opus 5.5 | [@Aneeqxv](https://x.com/Aneeqxv) | 0:10 | — |
 | [自嘲搞笑动画](https://x.com/xat_t0b/status/2102581759733121421) | Opus 5.5 | [@xat_t0b](https://x.com/xat_t0b) | 0:30 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102581759733121421) |
 | [自建绘画引擎制作的音乐视频](https://x.com/SanjanaBandara/status/2103574159255318549) | Opus 5.5 | [@SanjanaBandara](https://x.com/SanjanaBandara) | 1:00 | — |
+| [怀旧手绘风回忆动画短片](https://x.com/nakazakifam/status/2128635532985135196) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:28 | — |
+| [迪延火山口悲剧3D叙事短片](https://x.com/naxweb3/status/2128532071731880303) | Opus 5.5 | [@naxweb3](https://x.com/naxweb3) | 0:50 | — |

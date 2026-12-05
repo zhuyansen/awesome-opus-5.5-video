@@ -1,6 +1,6 @@
 # Characters & stories
 
-280 works, 62 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+282 works, 62 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -284,3 +284,5 @@
 | [Minecraft-style 3D story animation](https://x.com/Aneeqxv/status/2120139373492764752) | Opus 5.5 | [@Aneeqxv](https://x.com/Aneeqxv) | 0:10 | — |
 | [Funny self-deprecating animation](https://x.com/xat_t0b/status/2102581759733121421) | Opus 5.5 | [@xat_t0b](https://x.com/xat_t0b) | 0:30 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102581759733121421) |
 | [AI-built painting engine music video](https://x.com/SanjanaBandara/status/2103574159255318549) | Opus 5.5 | [@SanjanaBandara](https://x.com/SanjanaBandara) | 1:00 | — |
+| [Nostalgic cel-animated flashback story](https://x.com/nakazakifam/status/2128635532985135196) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:28 | — |
+| [Dieng Crater 3D narrative short](https://x.com/naxweb3/status/2128532071731880303) | Opus 5.5 | [@naxweb3](https://x.com/naxweb3) | 0:50 | — |

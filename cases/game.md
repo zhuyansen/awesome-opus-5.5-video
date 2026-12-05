@@ -1,6 +1,6 @@
 # Games
 
-504 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+507 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -101,6 +101,7 @@
 | [Epic adventure project](https://x.com/ai_am_furufuru/status/2119797549729259982) | Opus 5.5 | [@ai_am_furufuru](https://x.com/ai_am_furufuru) | 7:41 | — |
 | [Detailed 3D browser game with generated assets](https://x.com/gkxspace/status/2114923036516471083) | Opus 5.5 | [@gkxspace](https://x.com/gkxspace) | 1:05 | — |
 | [Waymo drive down Lombard Street](https://x.com/mindblown_ai/status/2106112279079199037) | Fable 5.5 (preview) | [@mindblown_ai](https://x.com/mindblown_ai) | 1:13 | — |
+| [Procedural browser sci-fi FPS game](https://x.com/iamchuck504/status/2128353925380080013) | Opus 5.5 | [@iamchuck504](https://x.com/iamchuck504) | 1:18 | — |
 | [3rd person MOBA with crossover heroes](https://x.com/Izkimar/status/2104675408222536122) | Opus 5.5 | [@Izkimar](https://x.com/Izkimar) | 1:40 | — |
 | [Language-learning farming game](https://x.com/alexcooldev/status/2118446768006541800) | Opus 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 2:53 | — |
 | [One-shot game demo](https://x.com/inlovewithgo/status/2102502712621531543) | Opus 5.5 | [@inlovewithgo](https://x.com/inlovewithgo) | 0:17 | — |
@@ -439,6 +440,7 @@
 | [MD-style Power Drift remake tuning](https://x.com/hagihide/status/2110702464198660316) | Opus 5.5 | [@hagihide](https://x.com/hagihide) | 3:34 | — |
 | [F-Zero-style racing game in Unreal](https://x.com/ForwardEditor/status/2104633533981491575) | Sonnet 5.5 | [@ForwardEditor](https://x.com/ForwardEditor) | 1:57 | — |
 | [Follow-up game recreation clip](https://x.com/LexnLin/status/2103539721649692713) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:36 | — |
+| [Roblox game prototype built in parallel](https://x.com/JohnKlerAI/status/2128612491114774810) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:05 | — |
 | [3D platformer rebuilt from original game movement data](https://x.com/Stefan_3D_AI/status/2113252782287241232) | Opus 5.5 | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | 0:45 | — |
 | [CoD Zombies clone built in Three.js](https://x.com/intheworldofai/status/2104689634080882967) | Sonnet 5.5 | [@intheworldofai](https://x.com/intheworldofai) | 2:11 | — |
 | [Dragon Ball turtle rescue game level](https://x.com/aniketjart/status/2115710904021225589) | Opus 5.5 | [@aniketjart](https://x.com/aniketjart) | 0:43 | — |
@@ -450,6 +452,7 @@
 | [Small iOS game for kids built by Opus 5.5](https://x.com/Snorlxz/status/2108930097306837030) | Opus 5.5 | [@Snorlxz](https://x.com/Snorlxz) | 0:19 | — |
 | [Roblox model rigging and animation test](https://x.com/BlackJackieRBLX/status/2111556784418599403) | Opus 5.5 | [@BlackJackieRBLX](https://x.com/BlackJackieRBLX) | 0:28 | — |
 | [In-game trailer for coded Minecraft clone](https://x.com/ai_for_success/status/2105930067717357724) | Opus 5.5 | [@ai_for_success](https://x.com/ai_for_success) | 1:39 | — |
+| [2D pixel art game demo](https://x.com/gamemangaanime/status/2128504450230927645) | Sonnet 5.5 | [@gamemangaanime](https://x.com/gamemangaanime) | 1:41 | — |
 | [Image-to-3D game menu test](https://x.com/majidmanzarpour/status/2102544196808667471) | Opus 5.5 | [@majidmanzarpour](https://x.com/majidmanzarpour) | 0:16 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102544196808667471) |
 | [Persona 1 fan remake](https://x.com/FranHee7/status/2116615225499902372) | Opus 5.5 | [@FranHee7](https://x.com/FranHee7) | 1:56 | — |
 | [Free-to-play casual game in development](https://x.com/alexcooldev/status/2113280504296268178) | Opus 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 1:19 | — |

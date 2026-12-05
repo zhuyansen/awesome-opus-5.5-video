@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-04T01:17:19.894Z",
- "updated_at": "2026-12-04T01:17:19.894Z",
+ "stats_checked_at": "2026-12-05T01:17:13.084Z",
+ "updated_at": "2026-12-05T01:17:13.084Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -16138,6 +16138,38 @@
    "resources": []
   },
   {
+   "id": "2128319961458167876",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "3D光照与细节模型对比测试",
+    "en": "3D lighting and detail benchmark comparison"
+   },
+   "creator": {
+    "handle": "SPAC89",
+    "name": "Iam_"
+   },
+   "original_post_url": "https://x.com/SPAC89/status/2128319961458167876",
+   "posted_at": "2026-12-03T02:46:35.000Z",
+   "language": "en",
+   "duration_seconds": 15,
+   "views": 118985,
+   "likes": 490,
+   "bookmarks": 108,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128316304406851584/img/Exc3DYRsbj461p1f.jpg",
+   "tools_reported": [
+    "MiniMax M4",
+    "Fable 5.2",
+    "Gemini 4 Neon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2117313324576821613",
    "models": [
     "opus-5.5"
@@ -17074,6 +17106,39 @@
     "length": 122,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103135536634630632"
    },
+   "resources": []
+  },
+  {
+   "id": "2128353925380080013",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "浏览器端程序化科幻射击游戏",
+    "en": "Procedural browser sci-fi FPS game"
+   },
+   "creator": {
+    "handle": "iamchuck504",
+    "name": "Chuck"
+   },
+   "original_post_url": "https://x.com/iamchuck504/status/2128353925380080013",
+   "posted_at": "2026-12-03T05:01:33.000Z",
+   "language": "en",
+   "duration_seconds": 78,
+   "views": 113047,
+   "likes": 424,
+   "bookmarks": 113,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128352672092741632/img/97GuvQJCZmEzHH82.jpg",
+   "tools_reported": [
+    "Claude Fable 5.2",
+    "Astra 6.2",
+    "TypeScript",
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -19680,6 +19745,38 @@
    "tools_reported": [
     "Gemini 4 Argon",
     "GPT 6.1 Sol"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128570585823543714",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "湖畔车内场景模型对比",
+    "en": "Car interior lakeside scene comparison"
+   },
+   "creator": {
+    "handle": "mojunel",
+    "name": "Mojunel.eth"
+   },
+   "original_post_url": "https://x.com/mojunel/status/2128570585823543714",
+   "posted_at": "2026-12-03T19:22:29.000Z",
+   "language": "en",
+   "duration_seconds": 30,
+   "views": 97079,
+   "likes": 115,
+   "bookmarks": 116,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128570397813583873/img/olKf_qVpehJ3uHP6.jpg",
+   "tools_reported": [
+    "Blender",
+    "Seedance 2.5",
+    "Fable 5.1"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -33659,6 +33756,37 @@
    "resources": []
   },
   {
+   "id": "2128480680418144363",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "纯代码生成视频多模型对比",
+    "en": "Code-generated video model comparison"
+   },
+   "creator": {
+    "handle": "SUOHA_AI",
+    "name": "梭哈.AI"
+   },
+   "original_post_url": "https://x.com/SUOHA_AI/status/2128480680418144363",
+   "posted_at": "2026-12-03T13:25:14.000Z",
+   "language": "zh",
+   "duration_seconds": 61,
+   "views": 53078,
+   "likes": 305,
+   "bookmarks": 149,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128442320332673024/img/T0yU1orEoaClTk1t.jpg",
+   "tools_reported": [
+    "MiniMax M4",
+    "Gemini 4"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2113312553560687101",
    "models": [
     "opus-5.5"
@@ -39723,6 +39851,36 @@
    "resources": []
   },
   {
+   "id": "2128579369773961417",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "动画短视频生成模型对比",
+    "en": "Animated short generation model comparison"
+   },
+   "creator": {
+    "handle": "CelticMatheus",
+    "name": "Matheus Celtic"
+   },
+   "original_post_url": "https://x.com/CelticMatheus/status/2128579369773961417",
+   "posted_at": "2026-12-03T19:57:23.000Z",
+   "language": "pt",
+   "duration_seconds": 10,
+   "views": 43145,
+   "likes": 559,
+   "bookmarks": 532,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128578711855202304/img/HtzrtBYpND5ymXYR.jpg",
+   "tools_reported": [
+    "Muse"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103622389573505119",
    "models": [
     "opus-5.5"
@@ -45498,6 +45656,37 @@
    "resources": []
   },
   {
+   "id": "2128501624524157120",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "实时视频重打光工具",
+    "en": "Real-time video relighting tool"
+   },
+   "creator": {
+    "handle": "egebese",
+    "name": "Ege Beşe"
+   },
+   "original_post_url": "https://x.com/egebese/status/2128501624524157120",
+   "posted_at": "2026-12-03T14:48:27.000Z",
+   "language": "en",
+   "duration_seconds": 22,
+   "views": 34512,
+   "likes": 426,
+   "bookmarks": 386,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128500941712240640/img/kgIiqjCa1SDEGkU3.jpg",
+   "tools_reported": [
+    "Fable 5.2",
+    "Gemini 4 Neon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2108223333431193770",
    "models": [
     "opus-5.5"
@@ -48124,6 +48313,34 @@
    "resources": []
   },
   {
+   "id": "2128581214688715224",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "滑雪屋三维机电管线仿真",
+    "en": "3D ski house MEP plan simulation"
+   },
+   "creator": {
+    "handle": "Solvaix",
+    "name": "Solvaix"
+   },
+   "original_post_url": "https://x.com/Solvaix/status/2128581214688715224",
+   "posted_at": "2026-12-03T20:04:43.000Z",
+   "language": "en",
+   "duration_seconds": 25,
+   "views": 31165,
+   "likes": 215,
+   "bookmarks": 302,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128581088247193600/img/ZvApE5YkihFfn__g.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2120875907476783361",
    "models": [
     "opus-5.5"
@@ -50345,6 +50562,36 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2102775837405933568/img/5e49mKsfQwYYg4ri.jpg",
    "tools_reported": [
     "Higgsfield"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128409157476753453",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "模型输出质量与成本对比",
+    "en": "Model output quality and cost comparison"
+   },
+   "creator": {
+    "handle": "pr0mptcat",
+    "name": "PromptCat"
+   },
+   "original_post_url": "https://x.com/pr0mptcat/status/2128409157476753453",
+   "posted_at": "2026-12-03T08:41:01.000Z",
+   "language": "en",
+   "duration_seconds": 18,
+   "views": 28892,
+   "likes": 264,
+   "bookmarks": 42,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128408472555323392/img/1LznRtca3tGlV4W9.jpg",
+   "tools_reported": [
+    "MiniMax M4"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -59277,6 +59524,36 @@
    "resources": []
   },
   {
+   "id": "2128422037442212064",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "模型生成效果对比视频",
+    "en": "Model output comparison video"
+   },
+   "creator": {
+    "handle": "vib3coded",
+    "name": "Vib3Coded"
+   },
+   "original_post_url": "https://x.com/vib3coded/status/2128422037442212064",
+   "posted_at": "2026-12-03T09:32:12.000Z",
+   "language": "en",
+   "duration_seconds": 19,
+   "views": 22203,
+   "likes": 162,
+   "bookmarks": 34,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128421076287787008/img/boESIh9A8249sMSY.jpg",
+   "tools_reported": [
+    "MiniMax M4"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2107155466987987309",
    "models": [
     "opus-5.5"
@@ -62711,6 +62988,38 @@
     "length": 503,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103569043836027339"
    },
+   "resources": []
+  },
+  {
+   "id": "2128592603335798876",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "鲸鱼跃出海面场景多模型对比",
+    "en": "Whale-breaching scene model comparison"
+   },
+   "creator": {
+    "handle": "Bhavani_00007",
+    "name": "Bhavy☄️"
+   },
+   "original_post_url": "https://x.com/Bhavani_00007/status/2128592603335798876",
+   "posted_at": "2026-12-03T20:49:58.000Z",
+   "language": "en",
+   "duration_seconds": 16,
+   "views": 20247,
+   "likes": 212,
+   "bookmarks": 30,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128591599705927680/img/82j7TkqqSOZ6jdIg.jpg",
+   "tools_reported": [
+    "MiniMax M4",
+    "Gemini 4 Neon",
+    "Kimi K3.1"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -69048,6 +69357,38 @@
    "resources": []
   },
   {
+   "id": "2128594031512822015",
+   "models": [
+    "opus-5.5",
+    "sonnet-5.5",
+    "haiku-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "体素城市多模型生成对比",
+    "en": "Voxel city multi-model comparison"
+   },
+   "creator": {
+    "handle": "ridark_eth",
+    "name": "Ridark"
+   },
+   "original_post_url": "https://x.com/ridark_eth/status/2128594031512822015",
+   "posted_at": "2026-12-03T20:55:39.000Z",
+   "language": "en",
+   "duration_seconds": 12,
+   "views": 16917,
+   "likes": 104,
+   "bookmarks": 57,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128593878391341057/img/V1FL6RpRemeBtAiK.jpg",
+   "tools_reported": [
+    "Fable 5.2"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2112250287369204095",
    "models": [
     "opus-5.5"
@@ -70173,6 +70514,36 @@
    "resources": []
   },
   {
+   "id": "2128541614973043103",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "3D与前端设计模型对比",
+    "en": "3D and frontend design model comparison"
+   },
+   "creator": {
+    "handle": "marcthecreatorr",
+    "name": "Marcel"
+   },
+   "original_post_url": "https://x.com/marcthecreatorr/status/2128541614973043103",
+   "posted_at": "2026-12-03T17:27:22.000Z",
+   "language": "en",
+   "duration_seconds": 45,
+   "views": 16368,
+   "likes": 230,
+   "bookmarks": 47,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128541490372603904/img/m60THgI6Jn_LHCHe.jpg",
+   "tools_reported": [
+    "MiniMax M4"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2119991792053387264",
    "models": [
     "opus-5.5"
@@ -71124,6 +71495,37 @@
    "views_checked_at": "2026-11-30T13:01:42.614Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2125315605532123137/img/7qVsWIMHkOTcbAj0.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128361732221599880",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "纯代码 Blender 3D 渲染场景",
+    "en": "Procedural Blender code-to-video scene"
+   },
+   "creator": {
+    "handle": "chetaslua",
+    "name": "Chetaslua"
+   },
+   "original_post_url": "https://x.com/chetaslua/status/2128361732221599880",
+   "posted_at": "2026-12-03T05:32:34.000Z",
+   "language": "en",
+   "duration_seconds": 66,
+   "views": 15988,
+   "likes": 275,
+   "bookmarks": 65,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128360541391630336/img/RFNhsBY4SRkAyPip.jpg",
+   "tools_reported": [
+    "Blender",
+    "Higgsfield"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -79467,6 +79869,40 @@
    "resources": []
   },
   {
+   "id": "2128520591854428449",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "光影主题公园多模型生成对比",
+    "en": "Light theme park multi-model comparison"
+   },
+   "creator": {
+    "handle": "RezAIT00",
+    "name": "Rez"
+   },
+   "original_post_url": "https://x.com/RezAIT00/status/2128520591854428449",
+   "posted_at": "2026-12-03T16:03:49.000Z",
+   "language": "en",
+   "duration_seconds": 14,
+   "views": 12521,
+   "likes": 111,
+   "bookmarks": 24,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128520321477033984/img/KQ9HnbXWuBj7nB1S.jpg",
+   "tools_reported": [
+    "MiniMax M4",
+    "Gemini Neon",
+    "GPT 6.2 Astra"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": [
+    "https://github.com/RezAIT00/agent-demos/tree/main/prompts/light-park"
+   ]
+  },
+  {
    "id": "2120542368827097253",
    "models": [
     "opus-5.5"
@@ -83879,6 +84315,34 @@
    "resources": []
   },
   {
+   "id": "2128452012979126311",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "极简风格网站首屏界面设计",
+    "en": "Minimalist website hero section design"
+   },
+   "creator": {
+    "handle": "dokaNjs",
+    "name": "dokaN"
+   },
+   "original_post_url": "https://x.com/dokaNjs/status/2128452012979126311",
+   "posted_at": "2026-12-03T11:31:19.000Z",
+   "language": "en",
+   "duration_seconds": 19,
+   "views": 11168,
+   "likes": 146,
+   "bookmarks": 80,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128451711706566657/img/G0vpvMPHWoWUCzVT.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103566030916239768",
    "models": [
     "opus-5.5"
@@ -87470,6 +87934,34 @@
    "resources": []
   },
   {
+   "id": "2128612491114774810",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "并行开发的Roblox游戏原型",
+    "en": "Roblox game prototype built in parallel"
+   },
+   "creator": {
+    "handle": "JohnKlerAI",
+    "name": "John Kler"
+   },
+   "original_post_url": "https://x.com/JohnKlerAI/status/2128612491114774810",
+   "posted_at": "2026-12-03T22:09:00.000Z",
+   "language": "en",
+   "duration_seconds": 5,
+   "views": 9848,
+   "likes": 202,
+   "bookmarks": 183,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128589811912941568/img/WkXld0mTA49nkvc7.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2113557631025455294",
    "models": [
     "opus-5.5"
@@ -89094,6 +89586,38 @@
    "views_checked_at": "2026-11-30T13:01:42.614Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2105928008557375488/img/Sw-fCUePEEbbrplh.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128504450230927645",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "2D像素风游戏演示",
+    "en": "2D pixel art game demo"
+   },
+   "creator": {
+    "handle": "gamemangaanime",
+    "name": "ち～ぽん✨🤔"
+   },
+   "original_post_url": "https://x.com/gamemangaanime/status/2128504450230927645",
+   "posted_at": "2026-12-03T14:59:41.000Z",
+   "language": "ja",
+   "duration_seconds": 101,
+   "views": 9195,
+   "likes": 177,
+   "bookmarks": 145,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128502811109605376/img/N3L4LNALKMBwZL2z.jpg",
+   "tools_reported": [
+    "Sonnet 5.6",
+    "Claude Code",
+    "gpt-image-2.6"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -92658,6 +93182,40 @@
    "resources": []
   },
   {
+   "id": "2128462106370748661",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "膝关节运动学剖面动画",
+    "en": "Knee joint kinematics cutaway animation"
+   },
+   "creator": {
+    "handle": "AbirOnAI",
+    "name": "Abir Rahman"
+   },
+   "original_post_url": "https://x.com/AbirOnAI/status/2128462106370748661",
+   "posted_at": "2026-12-03T12:11:25.000Z",
+   "language": "en",
+   "duration_seconds": 30,
+   "views": 7895,
+   "likes": 123,
+   "bookmarks": 78,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128461985658576896/img/5F_uiOgPDfebvAYB.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/AbirOnAI/status/2128462106370748661",
+    "length": 324,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128462106370748661"
+   },
+   "resources": []
+  },
+  {
    "id": "2112599376438907310",
    "models": [
     "opus-5.5"
@@ -95303,6 +95861,36 @@
    "resources": []
   },
   {
+   "id": "2128504056285212907",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "编程任务模型对比测试",
+    "en": "Side-by-side coding task comparison"
+   },
+   "creator": {
+    "handle": "pr0mptcat",
+    "name": "PromptCat"
+   },
+   "original_post_url": "https://x.com/pr0mptcat/status/2128504056285212907",
+   "posted_at": "2026-12-03T14:58:07.000Z",
+   "language": "en",
+   "duration_seconds": 18,
+   "views": 7016,
+   "likes": 121,
+   "bookmarks": 21,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128501378783817728/img/ZdGHJRjnG_ML5f0P.jpg",
+   "tools_reported": [
+    "MiniMax M4"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2107769950068998375",
    "models": [
     "opus-5.5"
@@ -97321,6 +97909,34 @@
    "resources": []
   },
   {
+   "id": "2128514997688975625",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "纯代码生成30万动态元素动画",
+    "en": "Code-generated animation with 300k elements"
+   },
+   "creator": {
+    "handle": "pradeepXkapoor",
+    "name": "Pradeep Kapoor"
+   },
+   "original_post_url": "https://x.com/pradeepXkapoor/status/2128514997688975625",
+   "posted_at": "2026-12-03T15:41:36.000Z",
+   "language": "en",
+   "duration_seconds": 40,
+   "views": 6048,
+   "likes": 111,
+   "bookmarks": 68,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128514917896462336/img/Njv_hqg_SO9SMPT9.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2113682278261944511",
    "models": [
     "opus-5.5"
@@ -97928,6 +98544,38 @@
    "resources": []
   },
   {
+   "id": "2128465701849424260",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "3D圣诞剖面娃娃屋生成对比",
+    "en": "3D Christmas dollhouse generation comparison"
+   },
+   "creator": {
+    "handle": "marcthecreatorr",
+    "name": "Marcel"
+   },
+   "original_post_url": "https://x.com/marcthecreatorr/status/2128465701849424260",
+   "posted_at": "2026-12-03T12:25:42.000Z",
+   "language": "en",
+   "duration_seconds": 54,
+   "views": 5670,
+   "likes": 116,
+   "bookmarks": 21,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128463630404341761/img/Ko8NchEq6PbAFzti.jpg",
+   "tools_reported": [
+    "Three.js",
+    "Gemini 4 Helium",
+    "Arena"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103449301838078098",
    "models": [
     "opus-5.5"
@@ -98325,6 +98973,43 @@
    "resources": []
   },
   {
+   "id": "2128635532985135196",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "怀旧手绘风回忆动画短片",
+    "en": "Nostalgic cel-animated flashback story"
+   },
+   "creator": {
+    "handle": "nakazakifam",
+    "name": "中崎工房 | AIで1時間の仕事を5分で終わらせる人"
+   },
+   "original_post_url": "https://x.com/nakazakifam/status/2128635532985135196",
+   "posted_at": "2026-12-03T23:40:33.000Z",
+   "language": "ja",
+   "duration_seconds": 28,
+   "views": 5345,
+   "likes": 103,
+   "bookmarks": 78,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128635299391774720/img/DsqiBRpdVqqGe9lM.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Fable 5.2",
+    "Codex",
+    "GPT-Image",
+    "Gemini TTS",
+    "Soniox",
+    "BiRefNet",
+    "FFmpeg"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2105765253799903602",
    "models": [
     "fable-5.5"
@@ -98349,6 +99034,38 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2105756947442257920/img/oLyYXG6pv6p-S7eC.jpg",
    "tools_reported": [],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128532071731880303",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "迪延火山口悲剧3D叙事短片",
+    "en": "Dieng Crater 3D narrative short"
+   },
+   "creator": {
+    "handle": "naxweb3",
+    "name": "NAX"
+   },
+   "original_post_url": "https://x.com/naxweb3/status/2128532071731880303",
+   "posted_at": "2026-12-03T16:49:26.000Z",
+   "language": "in",
+   "duration_seconds": 50,
+   "views": 5065,
+   "likes": 120,
+   "bookmarks": 82,
+   "views_checked_at": "2026-12-05T01:17:13.084Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128526604091666435/img/S25lNjVnkHFzYQer.jpg",
+   "tools_reported": [
+    "Poly Haven",
+    "ElevenLabs",
+    "Blender"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   }
