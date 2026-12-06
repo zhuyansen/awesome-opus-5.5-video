@@ -1,6 +1,6 @@
 # Music, editing & production
 
-211 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+212 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@
 | [Autonomous 3D printer bed-clearing solution](https://x.com/mattshumer_/status/2104777202684301750) | Opus 5.5 | [@mattshumer_](https://x.com/mattshumer_) | 0:25 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104777202684301750) |
 | [Video edited by Opus 5.5](https://x.com/eguri89/status/2110316407485608282) | Opus 5.5 | [@eguri89](https://x.com/eguri89) | 0:57 | — |
 | [Video edit by an agent with a sound-effects library](https://x.com/lucakvlr/status/2110111408364888065) | Opus 5.5 | [@lucakvlr](https://x.com/lucakvlr) | 0:23 | — |
+| [Dumbbell overhead press form analysis](https://x.com/bynia_m/status/2128853260698017919) | Opus 5.5 | [@bynia_m](https://x.com/bynia_m) | 0:13 | — |
 | [Rocket music video workflow](https://x.com/tapehead_Lab/status/2118659661394035007) | Opus 5.5 | [@tapehead_Lab](https://x.com/tapehead_Lab) | 2:46 | — |
 | [Code-generated video demo](https://x.com/VincentWei93/status/2103381720410333314) | Opus 5.5 | [@VincentWei93](https://x.com/VincentWei93) | 3:44 | — |
 | [Fully code-based video and audio production](https://x.com/__gsk__/status/2104832372164444162) | Opus 5.5 | [@__gsk__](https://x.com/__gsk__) | 0:30 | — |

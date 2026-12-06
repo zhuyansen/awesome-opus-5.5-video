@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-05T01:17:13.084Z",
- "updated_at": "2026-12-05T01:17:13.084Z",
+ "stats_checked_at": "2026-12-06T01:17:15.897Z",
+ "updated_at": "2026-12-06T01:17:15.897Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -10596,6 +10596,41 @@
    "resources": []
   },
   {
+   "id": "2128853260698017919",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "站姿哑铃推举动作分析视频",
+    "en": "Dumbbell overhead press form analysis"
+   },
+   "creator": {
+    "handle": "bynia_m",
+    "name": "Marta Byczek"
+   },
+   "original_post_url": "https://x.com/bynia_m/status/2128853260698017919",
+   "posted_at": "2026-12-04T14:05:44.000Z",
+   "language": "pl",
+   "duration_seconds": 13,
+   "views": 176520,
+   "likes": 2023,
+   "bookmarks": 2174,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128852669942910976/img/LAW9cToii8xj3bOL.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Python",
+    "MediaPipe",
+    "OpenCV",
+    "NumPy",
+    "FFmpeg"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103423427939897781",
    "models": [
     "opus-5.5"
@@ -13530,6 +13565,34 @@
    "bookmarks": 1430,
    "views_checked_at": "2026-11-30T13:01:42.614Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2103581854771093504/img/BftDXWI5jTxGrhKD.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128818501569921314",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "动态文字PV风格宣传视频",
+    "en": "Kinetic typography promotional video"
+   },
+   "creator": {
+    "handle": "manju_summoner",
+    "name": "饅頭遣い"
+   },
+   "original_post_url": "https://x.com/manju_summoner/status/2128818501569921314",
+   "posted_at": "2026-12-04T11:47:36.000Z",
+   "language": "ja",
+   "duration_seconds": 16,
+   "views": 142945,
+   "likes": 365,
+   "bookmarks": 135,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128818241237823488/img/pC1HOJiHeOpPND_f.jpg",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -21073,6 +21136,45 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128829087271797029",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "中国主题宣传片",
+    "en": "China promotional video"
+   },
+   "creator": {
+    "handle": "AndyL5cc",
+    "name": "Andy L"
+   },
+   "original_post_url": "https://x.com/AndyL5cc/status/2128829087271797029",
+   "posted_at": "2026-12-04T12:29:40.000Z",
+   "language": "zh",
+   "duration_seconds": 26,
+   "views": 89616,
+   "likes": 913,
+   "bookmarks": 404,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128828795033628672/img/Z5bNG9MlXK6EOZr6.jpg",
+   "tools_reported": [
+    "GPT",
+    "Google Flow",
+    "Gemini",
+    "Lyria"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/AndyL5cc/status/2128894656121618534",
+    "length": 11398,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128829087271797029"
+   },
    "resources": []
   },
   {
@@ -30745,6 +30847,39 @@
    "resources": []
   },
   {
+   "id": "2128982460939616686",
+   "models": [
+    "opus-5.5",
+    "sonnet-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "乐高钢铁侠三维模型对比",
+    "en": "LEGO Iron Man 3D model comparison"
+   },
+   "creator": {
+    "handle": "Flikore",
+    "name": "Flikore"
+   },
+   "original_post_url": "https://x.com/Flikore/status/2128982460939616686",
+   "posted_at": "2026-12-04T22:39:07.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 59377,
+   "likes": 419,
+   "bookmarks": 345,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128982368170004480/img/vQADcejhO6ZxZ4_7.jpg",
+   "tools_reported": [
+    "Blender",
+    "Cycles",
+    "WebGL"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2106638839666373114",
    "models": [
     "fable-5.5"
@@ -39533,6 +39668,44 @@
    "resources": []
   },
   {
+   "id": "2128998434380091488",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "北极熊睡前故事模型效果对比",
+    "en": "Polar bear bedtime story model comparison"
+   },
+   "creator": {
+    "handle": "aifindr",
+    "name": "Findr"
+   },
+   "original_post_url": "https://x.com/aifindr/status/2128998434380091488",
+   "posted_at": "2026-12-04T23:42:36.000Z",
+   "language": "en",
+   "duration_seconds": 10,
+   "views": 43502,
+   "likes": 154,
+   "bookmarks": 49,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128998322840944640/img/M3tkudaW4TrpUVBs.jpg",
+   "tools_reported": [
+    "MiniMax 4",
+    "Kimi K3.1 Pro",
+    "DeepSeek V4.1 Flash"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "brief",
+    "source": "author_reply",
+    "source_url": "https://x.com/aifindr/status/2129286610046816342",
+    "length": 66,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128998434380091488"
+   },
+   "resources": []
+  },
+  {
    "id": "2103862188624785635",
    "models": [
     "opus-5.5"
@@ -40441,6 +40614,36 @@
     "Fable 5.2"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128900930049589309",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "Godot钢铁巨人飞行玩法演示",
+    "en": "Iron giant flight gameplay in Godot"
+   },
+   "creator": {
+    "handle": "Vexo200",
+    "name": "Vexo"
+   },
+   "original_post_url": "https://x.com/Vexo200/status/2128900930049589309",
+   "posted_at": "2026-12-04T17:15:09.000Z",
+   "language": "en",
+   "duration_seconds": 22,
+   "views": 42100,
+   "likes": 653,
+   "bookmarks": 527,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128900819000963072/img/jy82qrwiqiAXMc-n.jpg",
+   "tools_reported": [
+    "Godot"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -45010,6 +45213,34 @@
    "resources": []
   },
   {
+   "id": "2128989350129959041",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "浏览器射击游戏演示",
+    "en": "Browser-based shooter game"
+   },
+   "creator": {
+    "handle": "OmedVibeCodes",
+    "name": "OmedTheVibeCoder"
+   },
+   "original_post_url": "https://x.com/OmedVibeCodes/status/2128989350129959041",
+   "posted_at": "2026-12-04T23:06:30.000Z",
+   "language": "en",
+   "duration_seconds": 45,
+   "views": 35360,
+   "likes": 397,
+   "bookmarks": 173,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128989102435381248/img/07fQOwqG5_bzp793.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2119941490969624679",
    "models": [
     "opus-5.5"
@@ -45806,6 +46037,36 @@
    "views_checked_at": "2026-11-30T13:01:42.614Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2118917135535878144/img/SVDMdmjGaREXlkGn.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128710425822871570",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "鹈鹕雨天骑车送外卖效果对比",
+    "en": "Pelican food delivery in rain comparison"
+   },
+   "creator": {
+    "handle": "Stargridcompass",
+    "name": "高运通"
+   },
+   "original_post_url": "https://x.com/Stargridcompass/status/2128710425822871570",
+   "posted_at": "2026-12-04T04:38:09.000Z",
+   "language": "zh",
+   "duration_seconds": 15,
+   "views": 34183,
+   "likes": 186,
+   "bookmarks": 24,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128709710865944576/img/QRyy3-uc6tSjflSj.jpg",
+   "tools_reported": [
+    "MiniMax M4"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -47102,6 +47363,42 @@
     "source_url": "https://x.com/prasenx/status/2116914502390480919",
     "length": 39,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2116914502390480919"
+   },
+   "resources": []
+  },
+  {
+   "id": "2128814137581125744",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "AI视频生成短片展示",
+    "en": "Generative AI short video showcase"
+   },
+   "creator": {
+    "handle": "itsshara_ai",
+    "name": "Shara"
+   },
+   "original_post_url": "https://x.com/itsshara_ai/status/2128814137581125744",
+   "posted_at": "2026-12-04T11:30:16.000Z",
+   "language": "en",
+   "duration_seconds": 30,
+   "views": 32506,
+   "likes": 586,
+   "bookmarks": 319,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128814117159129088/img/U3do3O6lOky3fTEa.jpg",
+   "tools_reported": [
+    "Seedance 2.5"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/itsshara_ai/status/2128814150096957625",
+    "length": 4799,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128814137581125744"
    },
    "resources": []
   },
@@ -60816,6 +61113,41 @@
    "resources": []
   },
   {
+   "id": "2128859940739822078",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "手机中被困堕天使动画故事",
+    "en": "Animated story about a trapped dark angel"
+   },
+   "creator": {
+    "handle": "RatteSub",
+    "name": "Ratte*【らて☕】🎬AI動画クリエイター"
+   },
+   "original_post_url": "https://x.com/RatteSub/status/2128859940739822078",
+   "posted_at": "2026-12-04T14:32:16.000Z",
+   "language": "ja",
+   "duration_seconds": 456,
+   "views": 21498,
+   "likes": 816,
+   "bookmarks": 26,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128858190549004288/img/Lu9o6G0sKGfmbM3R.jpg",
+   "tools_reported": [
+    "Seedance 2.5",
+    "GPT Sunburst 2.6",
+    "Nano Banana Pro",
+    "Suno",
+    "ElevenLabs",
+    "Fable 5.2"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2118041539180130607",
    "models": [
     "opus-5.5"
@@ -64910,6 +65242,34 @@
    "resources": []
   },
   {
+   "id": "2128697574857339029",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "一键生成的像素风动画",
+    "en": "One-shot pixel art animation"
+   },
+   "creator": {
+    "handle": "gavinpurcell",
+    "name": "Gavin Purcell"
+   },
+   "original_post_url": "https://x.com/gavinpurcell/status/2128697574857339029",
+   "posted_at": "2026-12-04T03:47:05.000Z",
+   "language": "en",
+   "duration_seconds": 36,
+   "views": 19184,
+   "likes": 338,
+   "bookmarks": 328,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128697372444332032/img/Kl1-qBASw_ZfYmfy.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103964599737536831",
    "models": [
     "opus-5.5"
@@ -68723,6 +69083,36 @@
    "resources": []
   },
   {
+   "id": "2128794743891210510",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "2.5D平台跳跃游戏原型",
+    "en": "2.5D platformer game prototype"
+   },
+   "creator": {
+    "handle": "wholyv",
+    "name": "Lxyv"
+   },
+   "original_post_url": "https://x.com/wholyv/status/2128794743891210510",
+   "posted_at": "2026-12-04T10:13:12.000Z",
+   "language": "en",
+   "duration_seconds": 59,
+   "views": 17343,
+   "likes": 287,
+   "bookmarks": 294,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128786886626078720/img/zk2Df5D8lXUesz6d.jpg",
+   "tools_reported": [
+    "Dots"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103681377862582573",
    "models": [
     "opus-5.5"
@@ -71282,6 +71672,36 @@
    "resources": []
   },
   {
+   "id": "2128801312058020129",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "动态SVG演示视频",
+    "en": "Animated SVG presentation video"
+   },
+   "creator": {
+    "handle": "manju_summoner",
+    "name": "饅頭遣い"
+   },
+   "original_post_url": "https://x.com/manju_summoner/status/2128801312058020129",
+   "posted_at": "2026-12-04T10:39:18.000Z",
+   "language": "ja",
+   "duration_seconds": 583,
+   "views": 16073,
+   "likes": 227,
+   "bookmarks": 70,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128799439846600704/img/8CflPQD2FdRYgItS.jpg",
+   "tools_reported": [
+    "YMM4"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2126968854505300365",
    "models": [
     "opus-5.5"
@@ -71716,6 +72136,36 @@
     "Three.js"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128783618621513833",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "AI 模型接口成本与速度对比",
+    "en": "AI model API cost and speed comparison"
+   },
+   "creator": {
+    "handle": "pr0mptcat",
+    "name": "PromptCat"
+   },
+   "original_post_url": "https://x.com/pr0mptcat/status/2128783618621513833",
+   "posted_at": "2026-12-04T09:29:00.000Z",
+   "language": "en",
+   "duration_seconds": 23,
+   "views": 15808,
+   "likes": 109,
+   "bookmarks": 22,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128736633545457664/img/cvAnmUlViD3mzZqz.jpg",
+   "tools_reported": [
+    "MiniMax M4"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -83598,6 +84048,45 @@
    "resources": []
   },
   {
+   "id": "2128960467322253804",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "三维角色建模双方案对比",
+    "en": "3D character modeling workflow comparison"
+   },
+   "creator": {
+    "handle": "0xKense1",
+    "name": "Kensei"
+   },
+   "original_post_url": "https://x.com/0xKense1/status/2128960467322253804",
+   "posted_at": "2026-12-04T21:11:44.000Z",
+   "language": "en",
+   "duration_seconds": 25,
+   "views": 11371,
+   "likes": 139,
+   "bookmarks": 186,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128960147460378624/img/Czscr4e-CaGuk3Lu.jpg",
+   "tools_reported": [
+    "Tripo",
+    "Claude Code",
+    "Blender",
+    "Python"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/0xKense1/status/2128960566454808851",
+    "length": 3570,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128960467322253804"
+   },
+   "resources": []
+  },
+  {
    "id": "2120135112876580869",
    "models": [
     "opus-5.5"
@@ -84672,6 +85161,36 @@
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111633479599272435"
    },
    "resources": []
+  },
+  {
+   "id": "2128711325144478161",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "滚动交互式建筑平面图与木屋生成",
+    "en": "Scroll-animated architectural cabin floor plan"
+   },
+   "creator": {
+    "handle": "SammmAing",
+    "name": "Samnang Aing"
+   },
+   "original_post_url": "https://x.com/SammmAing/status/2128711325144478161",
+   "posted_at": "2026-12-04T04:41:44.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 11001,
+   "likes": 242,
+   "bookmarks": 264,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128709630154936320/img/lXSDvbO07BAa6DWc.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": [
+    "https://sam1983aing.github.io/ferrow-3d-landing/"
+   ]
   },
   {
    "id": "2103591810253914585",
@@ -91290,6 +91809,42 @@
    "resources": []
   },
   {
+   "id": "2128873658202419338",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "AI 机器人输出效果对比",
+    "en": "AI bot output comparison"
+   },
+   "creator": {
+    "handle": "iiamjeph",
+    "name": "Jeph"
+   },
+   "original_post_url": "https://x.com/iiamjeph/status/2128873658202419338",
+   "posted_at": "2026-12-04T15:26:47.000Z",
+   "language": "en",
+   "duration_seconds": 32,
+   "views": 8604,
+   "likes": 149,
+   "bookmarks": 8,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128873520541171712/img/22rrnDUy_D-8GLFS.jpg",
+   "tools_reported": [
+    "Grok"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/iiamjeph/status/2128874553669530092",
+    "length": 798,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128873658202419338"
+   },
+   "resources": []
+  },
+  {
    "id": "2114404473644908614",
    "models": [
     "opus-5.5"
@@ -94461,6 +95016,36 @@
    "resources": []
   },
   {
+   "id": "2128672793286123701",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "矢量圣诞老人动画成本与效果对比",
+    "en": "Vector Santa animation cost and quality comparison"
+   },
+   "creator": {
+    "handle": "LottieFiles",
+    "name": "LottieFiles"
+   },
+   "original_post_url": "https://x.com/LottieFiles/status/2128672793286123701",
+   "posted_at": "2026-12-04T02:08:37.000Z",
+   "language": "en",
+   "duration_seconds": 9,
+   "views": 7542,
+   "likes": 116,
+   "bookmarks": 71,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128670334186655744/img/8mEIpnvhpmWUWbnP.jpg",
+   "tools_reported": [
+    "Lottie AI"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2118674355735667135",
    "models": [
     "opus-5.5"
@@ -96211,6 +96796,36 @@
     "length": 150,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103656229717328129"
    },
+   "resources": []
+  },
+  {
+   "id": "2128857658073416085",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "SVG 动画生成效果对比",
+    "en": "Animated SVG output comparison"
+   },
+   "creator": {
+    "handle": "Octoberry",
+    "name": "O🌷"
+   },
+   "original_post_url": "https://x.com/Octoberry/status/2128857658073416085",
+   "posted_at": "2026-12-04T14:23:12.000Z",
+   "language": "en",
+   "duration_seconds": 58,
+   "views": 6888,
+   "likes": 150,
+   "bookmarks": 23,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128855146138329088/img/1vQpi8Eh4hDF7npS.jpg",
+   "tools_reported": [
+    "MiniMax M4"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -98762,6 +99377,42 @@
    "resources": []
   },
   {
+   "id": "2128889598332043716",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "水墨神话：天王大战微型军队",
+    "en": "Ink Myth: Heavenly King vs Tiny Army"
+   },
+   "creator": {
+    "handle": "itsshara_ai",
+    "name": "Shara"
+   },
+   "original_post_url": "https://x.com/itsshara_ai/status/2128889598332043716",
+   "posted_at": "2026-12-04T16:30:07.000Z",
+   "language": "en",
+   "duration_seconds": 18,
+   "views": 5543,
+   "likes": 159,
+   "bookmarks": 60,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128889577473765376/img/FMaxn9fgdTxoJJB0.jpg",
+   "tools_reported": [
+    "Seedance 2.5"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/itsshara_ai/status/2128889611137253800",
+    "length": 4716,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128889598332043716"
+   },
+   "resources": []
+  },
+  {
    "id": "2111004303075000494",
    "models": [
     "opus-5.5"
@@ -99066,6 +99717,34 @@
     "Blender"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128894909562372540",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "纯代码生成配乐动态视频",
+    "en": "Code-generated motion video with music"
+   },
+   "creator": {
+    "handle": "Aygramm_",
+    "name": "Ayomide Adeji"
+   },
+   "original_post_url": "https://x.com/Aygramm_/status/2128894909562372540",
+   "posted_at": "2026-12-04T16:51:14.000Z",
+   "language": "en",
+   "duration_seconds": 15,
+   "views": 5003,
+   "likes": 107,
+   "bookmarks": 56,
+   "views_checked_at": "2026-12-06T01:17:15.897Z",
+   "thumbnail_url": "https://pbs.twimg.com/media/HYtanGdWYAAd1IW.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   }

@@ -1,6 +1,6 @@
 # 动效设计
 
-共 387 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 390 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -52,6 +52,7 @@
 | [15 秒动效设计师自荐片 · @leonabboud 版](https://x.com/leonabboud/status/2103576084499358051) | Opus 5.5 | [@leonabboud](https://x.com/leonabboud) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103576084499358051) |
 | [基于PDF手册制作的动态设计](https://x.com/flxrnc/status/2110726928315654630) | Opus 5.5 | [@flxrnc](https://x.com/flxrnc) | 0:16 | — |
 | [15 秒动效设计师自荐片 · @robj3d3 版](https://x.com/robj3d3/status/2103875898349088830) | Opus 5.5 | [@robj3d3](https://x.com/robj3d3) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103875898349088830) |
+| [动态文字PV风格宣传视频](https://x.com/manju_summoner/status/2128818501569921314) | Opus 5.5 | [@manju_summoner](https://x.com/manju_summoner) | 0:16 | — |
 | [JS动画配钢琴曲创作](https://x.com/kevin_t_ngo/status/2103482164193165711) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 0:45 | — |
 | [纯代码生成的视频演示](https://x.com/bridgemindai/status/2103530750767206626) | Opus 5.5 | [@bridgemindai](https://x.com/bridgemindai) | 1:00 | — |
 | [用静态图制作角色动画](https://x.com/adriankuleszo/status/2103452143055483132) | Opus 5.5 | [@adriankuleszo](https://x.com/adriankuleszo) | 0:14 | — |
@@ -269,6 +270,7 @@
 | [宝可梦主题界面动效](https://x.com/chetaslua/status/2114027737149288714) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:40 | — |
 | [复刻爆款视频风格](https://x.com/servasyy_ai/status/2103830430189486358) | Opus 5.5 | [@servasyy_ai](https://x.com/servasyy_ai) | 1:00 | — |
 | [股市主题宣传视频](https://x.com/Capybara_Stock/status/2103627768521281672) | Opus 5.5 | [@Capybara_Stock](https://x.com/Capybara_Stock) | 0:15 | — |
+| [动态SVG演示视频](https://x.com/manju_summoner/status/2128801312058020129) | Opus 5.5 | [@manju_summoner](https://x.com/manju_summoner) | 9:43 | — |
 | [教师节动态海报视频](https://x.com/ai4everyday/status/2106992353219056006) | Opus 5.5 | [@ai4everyday](https://x.com/ai4everyday) | 1:06 | — |
 | [纯JS生成的视频](https://x.com/chetaslua/status/2103599163804098708) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:12 | — |
 | [AI制作的动效设计作品](https://x.com/lokidotdev/status/2103760837496418583) | Opus 5.5 | [@lokidotdev](https://x.com/lokidotdev) | 0:15 | — |
@@ -391,3 +393,4 @@
 | [未说明内容的视频作品展示](https://x.com/GPTabby/status/2103581801490809069) | Opus 5.5 | [@GPTabby](https://x.com/GPTabby) | 3:51 | — |
 | [同一汽车镜头的四档预算版本](https://x.com/m4lkxx/status/2118342622884384895) | Opus 5.5 | [@m4lkxx](https://x.com/m4lkxx) | 0:28 | — |
 | [Google Apps Script主题视频](https://x.com/kimura_0314/status/2102682159668720109) | Opus 5.5 | [@kimura_0314](https://x.com/kimura_0314) | 0:34 | — |
+| [纯代码生成配乐动态视频](https://x.com/Aygramm_/status/2128894909562372540) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:15 | — |

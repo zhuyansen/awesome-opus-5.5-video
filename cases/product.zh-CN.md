@@ -1,6 +1,6 @@
 # 产品广告
 
-共 296 个作品，其中 52 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 297 个作品，其中 53 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -71,6 +71,7 @@
 | [DocJev产品预告片](https://x.com/jerryjliu0/status/2102479924032577686) | Opus 5.5 | [@jerryjliu0](https://x.com/jerryjliu0) | 0:31 | — |
 | [史诗级3D游戏预告片](https://x.com/Saccc_c/status/2109630088782463077) | Opus 5.5 | [@Saccc_c](https://x.com/Saccc_c) | 0:33 | — |
 | [Mac应用引导流程演示](https://x.com/dhruvalgolakiya/status/2102719130726285784) | Opus 5.5 | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | 0:13 | — |
+| [中国主题宣传片](https://x.com/AndyL5cc/status/2128829087271797029) | Opus 5.5 | [@AndyL5cc](https://x.com/AndyL5cc) | 0:26 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2128829087271797029) |
 | [代码制作的宣传片](https://x.com/GaoYipeng/status/2117045423378665704) | Opus 5.5 | [@GaoYipeng](https://x.com/GaoYipeng) | 0:30 | — |
 | [密室逃脱游戏介绍视频](https://x.com/moya_vc/status/2103681038862147977) | Opus 5.5 | [@moya_vc](https://x.com/moya_vc) | 1:41 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103681038862147977) |
 | [订阅管理应用界面设计](https://x.com/amine_prcs/status/2114678483213234526) | Opus 5.5 | [@amine_prcs](https://x.com/amine_prcs) | 0:46 | — |

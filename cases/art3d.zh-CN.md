@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 553 个作品，其中 116 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 555 个作品，其中 116 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -350,6 +350,7 @@
 | [液态形状路径追踪渲染网页工具](https://x.com/aecyydesign/status/2114825374961897939) | Opus 5.5 | [@aecyydesign](https://x.com/aecyydesign) | 0:10 | — |
 | [多智能体协同建筑机电模拟](https://x.com/Solvaix/status/2126045813369676137) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:34 | — |
 | [穿越雷暴巨浪的划船场景](https://x.com/camperaigg/status/2118317021935071339) | Fable 5.5 (preview) | [@camperaigg](https://x.com/camperaigg) | 0:35 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2118317021935071339) |
+| [一键生成的像素风动画](https://x.com/gavinpurcell/status/2128697574857339029) | Opus 5.5 | [@gavinpurcell](https://x.com/gavinpurcell) | 0:36 | — |
 | [Live2D二维模型绑定演示](https://x.com/sayaka_aiart/status/2109500565768270102) | Opus 5.5 | [@sayaka_aiart](https://x.com/sayaka_aiart) | 0:16 | — |
 | [图片驱动的虚幻引擎3D场景](https://x.com/onofumi_AI/status/2102746676268351570) | Opus 5.5 | [@onofumi_AI](https://x.com/onofumi_AI) | 0:12 | — |
 | [两层别墅机电管线设计三维演示](https://x.com/Solvaix/status/2112614086932611107) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 1:11 | — |
@@ -470,6 +471,7 @@
 | [可变形龙卷风机甲设计](https://x.com/ShadeLurk/status/2102465694894100862) | Opus 5.5 | [@ShadeLurk](https://x.com/ShadeLurk) | 0:15 | — |
 | [Blender 三维达摩角色模型](https://x.com/fe_yukichi/status/2123613656009392338) | Opus 5.5 | [@fe_yukichi](https://x.com/fe_yukichi) | 0:21 | — |
 | [像素风3D足球场模拟：孩子与偷球的狗](https://x.com/N1njaCodex/status/2113037013326627200) | Opus 5.5 | [@N1njaCodex](https://x.com/N1njaCodex) | 0:19 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2113037013326627200) |
+| [滚动交互式建筑平面图与木屋生成](https://x.com/SammmAing/status/2128711325144478161) | Opus 5.5 | [@SammmAing](https://x.com/SammmAing) | 0:20 | — |
 | [可交互的果冻章鱼软体模拟](https://x.com/vib3coded/status/2115173334031737112) | Opus 5.5 / Fable 5.5 (preview) | [@vib3coded](https://x.com/vib3coded) | 0:17 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2115173334031737112) |
 | [用Three.js制作的3D场景](https://x.com/i2cjak/status/2110474945704903065) | Opus 5.5 | [@i2cjak](https://x.com/i2cjak) | 1:31 | — |
 | [由单张图片生成的三维空间](https://x.com/onofumi_AI/status/2112519702987854162) | Opus 5.5 | [@onofumi_AI](https://x.com/onofumi_AI) | 0:17 | — |

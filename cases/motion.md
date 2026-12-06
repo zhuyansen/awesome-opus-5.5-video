@@ -1,6 +1,6 @@
 # Motion graphics & UI
 
-387 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+390 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -52,6 +52,7 @@
 | [15-second motion designer showreel by @leonabboud](https://x.com/leonabboud/status/2103576084499358051) | Opus 5.5 | [@leonabboud](https://x.com/leonabboud) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103576084499358051) |
 | [Motion design made from PDF playbook](https://x.com/flxrnc/status/2110726928315654630) | Opus 5.5 | [@flxrnc](https://x.com/flxrnc) | 0:16 | — |
 | [15-second motion designer showreel by @robj3d3](https://x.com/robj3d3/status/2103875898349088830) | Opus 5.5 | [@robj3d3](https://x.com/robj3d3) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103875898349088830) |
+| [Kinetic typography promotional video](https://x.com/manju_summoner/status/2128818501569921314) | Opus 5.5 | [@manju_summoner](https://x.com/manju_summoner) | 0:16 | — |
 | [Piano composition with JS-drawn animation](https://x.com/kevin_t_ngo/status/2103482164193165711) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 0:45 | — |
 | [Code-generated video demo](https://x.com/bridgemindai/status/2103530750767206626) | Opus 5.5 | [@bridgemindai](https://x.com/bridgemindai) | 1:00 | — |
 | [Animating a hero design from static images](https://x.com/adriankuleszo/status/2103452143055483132) | Opus 5.5 | [@adriankuleszo](https://x.com/adriankuleszo) | 0:14 | — |
@@ -269,6 +270,7 @@
 | [Pokemon-themed UI animations](https://x.com/chetaslua/status/2114027737149288714) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:40 | — |
 | [Recreated viral video style](https://x.com/servasyy_ai/status/2103830430189486358) | Opus 5.5 | [@servasyy_ai](https://x.com/servasyy_ai) | 1:00 | — |
 | [Stock market themed promo video](https://x.com/Capybara_Stock/status/2103627768521281672) | Opus 5.5 | [@Capybara_Stock](https://x.com/Capybara_Stock) | 0:15 | — |
+| [Animated SVG presentation video](https://x.com/manju_summoner/status/2128801312058020129) | Opus 5.5 | [@manju_summoner](https://x.com/manju_summoner) | 9:43 | — |
 | [Teacher's Day motion graphic](https://x.com/ai4everyday/status/2106992353219056006) | Opus 5.5 | [@ai4everyday](https://x.com/ai4everyday) | 1:06 | — |
 | [Pure-JS generated video](https://x.com/chetaslua/status/2103599163804098708) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:12 | — |
 | [AI-made motion design piece](https://x.com/lokidotdev/status/2103760837496418583) | Opus 5.5 | [@lokidotdev](https://x.com/lokidotdev) | 0:15 | — |
@@ -391,3 +393,4 @@
 | [Unspecified video creation showcase](https://x.com/GPTabby/status/2103581801490809069) | Opus 5.5 | [@GPTabby](https://x.com/GPTabby) | 3:51 | — |
 | [Same car shot at four budget levels](https://x.com/m4lkxx/status/2118342622884384895) | Opus 5.5 | [@m4lkxx](https://x.com/m4lkxx) | 0:28 | — |
 | [Google Apps Script themed video](https://x.com/kimura_0314/status/2102682159668720109) | Opus 5.5 | [@kimura_0314](https://x.com/kimura_0314) | 0:34 | — |
+| [Code-generated motion video with music](https://x.com/Aygramm_/status/2128894909562372540) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:15 | — |

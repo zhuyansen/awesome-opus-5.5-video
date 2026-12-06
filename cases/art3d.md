@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-553 works, 116 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+555 works, 116 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -350,6 +350,7 @@
 | [Browser tool for path-traced liquid shape loops](https://x.com/aecyydesign/status/2114825374961897939) | Opus 5.5 | [@aecyydesign](https://x.com/aecyydesign) | 0:10 | — |
 | [Multi-agent townhouse MEP simulation](https://x.com/Solvaix/status/2126045813369676137) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:34 | — |
 | [Rowing through a lightning storm](https://x.com/camperaigg/status/2118317021935071339) | Fable 5.5 (preview) | [@camperaigg](https://x.com/camperaigg) | 0:35 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2118317021935071339) |
+| [One-shot pixel art animation](https://x.com/gavinpurcell/status/2128697574857339029) | Opus 5.5 | [@gavinpurcell](https://x.com/gavinpurcell) | 0:36 | — |
 | [2D Live2D model rigging demo](https://x.com/sayaka_aiart/status/2109500565768270102) | Opus 5.5 | [@sayaka_aiart](https://x.com/sayaka_aiart) | 0:16 | — |
 | [Image-to-Unreal Engine 3D scene](https://x.com/onofumi_AI/status/2102746676268351570) | Opus 5.5 | [@onofumi_AI](https://x.com/onofumi_AI) | 0:12 | — |
 | [MEP systems layout for a two-story villa](https://x.com/Solvaix/status/2112614086932611107) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 1:11 | — |
@@ -470,6 +471,7 @@
 | [Transforming tornado mecha design](https://x.com/ShadeLurk/status/2102465694894100862) | Opus 5.5 | [@ShadeLurk](https://x.com/ShadeLurk) | 0:15 | — |
 | [3D Daruma character model in Blender](https://x.com/fe_yukichi/status/2123613656009392338) | Opus 5.5 | [@fe_yukichi](https://x.com/fe_yukichi) | 0:21 | — |
 | [Pixel-art 3D football yard simulation with kids and dog](https://x.com/N1njaCodex/status/2113037013326627200) | Opus 5.5 | [@N1njaCodex](https://x.com/N1njaCodex) | 0:19 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2113037013326627200) |
+| [Scroll-animated architectural cabin floor plan](https://x.com/SammmAing/status/2128711325144478161) | Opus 5.5 | [@SammmAing](https://x.com/SammmAing) | 0:20 | — |
 | [Interactive jelly octopus soft-body study](https://x.com/vib3coded/status/2115173334031737112) | Opus 5.5 / Fable 5.5 (preview) | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115173334031737112) |
 | [3D scene built with Three.js](https://x.com/i2cjak/status/2110474945704903065) | Opus 5.5 | [@i2cjak](https://x.com/i2cjak) | 1:31 | — |
 | [3D space generated from a single image](https://x.com/onofumi_AI/status/2112519702987854162) | Opus 5.5 | [@onofumi_AI](https://x.com/onofumi_AI) | 0:17 | — |

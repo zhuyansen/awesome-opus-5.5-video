@@ -1,6 +1,6 @@
 # Games
 
-507 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+510 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -215,6 +215,7 @@
 | [Cyberpunk roguelike shooter built via MCP tools](https://x.com/VORTEX_Promos/status/2103622389573505119) | Opus 5.5 | [@VORTEX_Promos](https://x.com/VORTEX_Promos) | 11:57 | — |
 | [Playable tram driving game](https://x.com/tomsmialowski/status/2118003893896462747) | Opus 5.5 | [@tomsmialowski](https://x.com/tomsmialowski) | 0:58 | — |
 | [Minecraft clone built with Fable 5.5](https://x.com/blueemi99/status/2108221060655055242) | Fable 5.5 (preview) | [@blueemi99](https://x.com/blueemi99) | 1:29 | — |
+| [Iron giant flight gameplay in Godot](https://x.com/Vexo200/status/2128900930049589309) | Opus 5.5 | [@Vexo200](https://x.com/Vexo200) | 0:22 | — |
 | [3D sandbox game with generated models](https://x.com/KanaWorks_AI/status/2110638868202762335) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:45 | — |
 | [AI-built tabletop adventure game](https://x.com/MengTo/status/2116404959277433240) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:00 | — |
 | [Soulslike game demo](https://x.com/yoneapp/status/2103283912223142287) | Opus 5.5 | [@yoneapp](https://x.com/yoneapp) | 1:08 | — |
@@ -244,6 +245,7 @@
 | [Tennis timing practice game for kids](https://x.com/davelee/status/2115261071883968983) | Opus 5.5 | [@davelee](https://x.com/davelee) | 0:30 | — |
 | [Browser 3D action game with sketch-world theme](https://x.com/Nenlyonis/status/2117253593371922601) | Opus 5.5 | [@Nenlyonis](https://x.com/Nenlyonis) | 3:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117253593371922601) |
 | [Multiplayer capital ship game](https://x.com/McGrumby/status/2103590506106380330) | Opus 5.5 | [@McGrumby](https://x.com/McGrumby) | 0:28 | — |
+| [Browser-based shooter game](https://x.com/OmedVibeCodes/status/2128989350129959041) | Opus 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:45 | — |
 | [Cozy fishing game prototype](https://x.com/neviannn/status/2119538130470457833) | Opus 5.5 | [@neviannn](https://x.com/neviannn) | 0:27 | — |
 | [Minecraft-Style Browser Game](https://x.com/oviniciuslana/status/2103086714772463953) | Opus 5.5 | [@oviniciuslana](https://x.com/oviniciuslana) | 1:05 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103086714772463953) |
 | [Roblox map built with Opus and Blender](https://x.com/jakebball11/status/2107762259170918872) | Opus 5.5 | [@jakebball11](https://x.com/jakebball11) | 0:45 | — |
@@ -356,6 +358,7 @@
 | [Transformer combat browser game](https://x.com/scottstts/status/2103848386910683142) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 4:51 | — |
 | [3D arcade shooter built with Higgsfield](https://x.com/higgsfield_ai/status/2102856698595807273) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:25 | — |
 | [Tyre Runner rolling tire game](https://x.com/oguzthedev/status/2113274109354520936) | Opus 5.5 | [@oguzthedev](https://x.com/oguzthedev) | 0:20 | — |
+| [2.5D platformer game prototype](https://x.com/wholyv/status/2128794743891210510) | Sonnet 5.5 | [@wholyv](https://x.com/wholyv) | 0:59 | — |
 | [Mini open-world driving game](https://x.com/Emremorkoc/status/2113375394929824221) | Opus 5.5 | [@Emremorkoc](https://x.com/Emremorkoc) | 3:18 | — |
 | [Pixel-art boxing game](https://x.com/vib3coded/status/2116453377785598191) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2116453377785598191) |
 | [Sprite-based eye and mouth animation](https://x.com/ShadeLurk/status/2102479519018066344) | Opus 5.5 | [@ShadeLurk](https://x.com/ShadeLurk) | 0:24 | — |

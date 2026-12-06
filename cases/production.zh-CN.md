@@ -1,6 +1,6 @@
 # 制作流程
 
-共 211 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 212 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@
 | [自动清理3D打印机打印床的方案](https://x.com/mattshumer_/status/2104777202684301750) | Opus 5.5 | [@mattshumer_](https://x.com/mattshumer_) | 0:25 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2104777202684301750) |
 | [由Opus 5.5剪辑的视频](https://x.com/eguri89/status/2110316407485608282) | Opus 5.5 | [@eguri89](https://x.com/eguri89) | 0:57 | — |
 | [由代理调用音效库完成的视频剪辑](https://x.com/lucakvlr/status/2110111408364888065) | Opus 5.5 | [@lucakvlr](https://x.com/lucakvlr) | 0:23 | — |
+| [站姿哑铃推举动作分析视频](https://x.com/bynia_m/status/2128853260698017919) | Opus 5.5 | [@bynia_m](https://x.com/bynia_m) | 0:13 | — |
 | [《火箭》音乐视频制作流程](https://x.com/tapehead_Lab/status/2118659661394035007) | Opus 5.5 | [@tapehead_Lab](https://x.com/tapehead_Lab) | 2:46 | — |
 | [代码生成的视频演示](https://x.com/VincentWei93/status/2103381720410333314) | Opus 5.5 | [@VincentWei93](https://x.com/VincentWei93) | 3:44 | — |
 | [完全代码化的影音制作](https://x.com/__gsk__/status/2104832372164444162) | Opus 5.5 | [@__gsk__](https://x.com/__gsk__) | 0:30 | — |

@@ -1,6 +1,6 @@
 # 角色故事
 
-共 282 个作品，其中 62 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 285 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -147,6 +147,7 @@
 | [Canvas代码实现的角色换装动画](https://x.com/eternityspring/status/2105814099833823497) | Opus 5.5 | [@eternityspring](https://x.com/eternityspring) | 0:09 | — |
 | [郊狼与走鹃的黑洞陷阱](https://x.com/itsshara_ai/status/2125414140957384814) | Opus 5.5 | [@itsshara_ai](https://x.com/itsshara_ai) | 0:30 | — |
 | [Claude绘制的"自己的余生"动画](https://x.com/shfred0/status/2102653868911817153) | Opus 5.5 | [@shfred0](https://x.com/shfred0) | 1:00 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102653868911817153) |
+| [AI视频生成短片展示](https://x.com/itsshara_ai/status/2128814137581125744) | Opus 5.5 | [@itsshara_ai](https://x.com/itsshara_ai) | 0:30 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2128814137581125744) |
 | [初音未来《Hold Swarm》音乐视频](https://x.com/chaotictransfem/status/2105011559756181620) | Opus 5.5 | [@chaotictransfem](https://x.com/chaotictransfem) | 3:58 | — |
 | [撕纸风格音乐短片](https://x.com/taku_studio/status/2120487739800068571) | Opus 5.5 | [@taku_studio](https://x.com/taku_studio) | 3:05 | — |
 | [夕阳湖畔的钢琴演奏者](https://x.com/LexnLin/status/2114422260346110358) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 3:51 | — |
@@ -186,6 +187,7 @@
 | [魔性爆款音乐视频](https://x.com/servasyy_ai/status/2114311579277893791) | Opus 5.5 | [@servasyy_ai](https://x.com/servasyy_ai) | 1:50 | — |
 | [奔跑的炸鸡腿角色动画](https://x.com/whydeso/status/2107754210746134748) | Opus 5.5 | [@whydeso](https://x.com/whydeso) | 0:17 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2107754210746134748) |
 | [AI生成视频作品展示](https://x.com/AmbroseAbaasa/status/2124619089029353974) | Opus 5.5 | [@AmbroseAbaasa](https://x.com/AmbroseAbaasa) | 0:46 | — |
+| [手机中被困堕天使动画故事](https://x.com/RatteSub/status/2128859940739822078) | Opus 5.5 | [@RatteSub](https://x.com/RatteSub) | 7:36 | — |
 | [《Better Half》螃蟹动画短片](https://x.com/JacobMolBio/status/2120648796334178374) | Opus 5.5 | [@JacobMolBio](https://x.com/JacobMolBio) | 1:25 | — |
 | [多工具协作的真人风格MV](https://x.com/ai6vyy/status/2103415770973958400) | Opus 5.5 | [@ai6vyy](https://x.com/ai6vyy) | 1:30 | — |
 | [音乐人非官方粉丝视频](https://x.com/ystknsh/status/2102766871007436993) | Opus 5.5 | [@ystknsh](https://x.com/ystknsh) | 0:30 | — |
@@ -284,5 +286,6 @@
 | [我的世界风格3D故事动画](https://x.com/Aneeqxv/status/2120139373492764752) | Opus 5.5 | [@Aneeqxv](https://x.com/Aneeqxv) | 0:10 | — |
 | [自嘲搞笑动画](https://x.com/xat_t0b/status/2102581759733121421) | Opus 5.5 | [@xat_t0b](https://x.com/xat_t0b) | 0:30 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102581759733121421) |
 | [自建绘画引擎制作的音乐视频](https://x.com/SanjanaBandara/status/2103574159255318549) | Opus 5.5 | [@SanjanaBandara](https://x.com/SanjanaBandara) | 1:00 | — |
+| [水墨神话：天王大战微型军队](https://x.com/itsshara_ai/status/2128889598332043716) | Opus 5.5 | [@itsshara_ai](https://x.com/itsshara_ai) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2128889598332043716) |
 | [怀旧手绘风回忆动画短片](https://x.com/nakazakifam/status/2128635532985135196) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:28 | — |
 | [迪延火山口悲剧3D叙事短片](https://x.com/naxweb3/status/2128532071731880303) | Opus 5.5 | [@naxweb3](https://x.com/naxweb3) | 0:50 | — |

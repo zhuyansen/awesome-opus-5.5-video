@@ -1,6 +1,6 @@
 # 游戏
 
-共 507 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 510 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -215,6 +215,7 @@
 | [通过MCP工具制作的赛博朋克类肉鸽射击游戏](https://x.com/VORTEX_Promos/status/2103622389573505119) | Opus 5.5 | [@VORTEX_Promos](https://x.com/VORTEX_Promos) | 11:57 | — |
 | [可玩的电车驾驶小游戏](https://x.com/tomsmialowski/status/2118003893896462747) | Opus 5.5 | [@tomsmialowski](https://x.com/tomsmialowski) | 0:58 | — |
 | [用Fable 5.5制作的我的世界克隆版](https://x.com/blueemi99/status/2108221060655055242) | Fable 5.5 (preview) | [@blueemi99](https://x.com/blueemi99) | 1:29 | — |
+| [Godot钢铁巨人飞行玩法演示](https://x.com/Vexo200/status/2128900930049589309) | Opus 5.5 | [@Vexo200](https://x.com/Vexo200) | 0:22 | — |
 | [用生成式3D模型制作的箱庭游戏](https://x.com/KanaWorks_AI/status/2110638868202762335) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:45 | — |
 | [AI 构建的桌面冒险游戏](https://x.com/MengTo/status/2116404959277433240) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:00 | — |
 | [魂系游戏演示](https://x.com/yoneapp/status/2103283912223142287) | Opus 5.5 | [@yoneapp](https://x.com/yoneapp) | 1:08 | — |
@@ -244,6 +245,7 @@
 | [儿童网球击球时机练习游戏](https://x.com/davelee/status/2115261071883968983) | Opus 5.5 | [@davelee](https://x.com/davelee) | 0:30 | — |
 | [铅笔草稿世界主题的浏览器3D动作游戏](https://x.com/Nenlyonis/status/2117253593371922601) | Opus 5.5 | [@Nenlyonis](https://x.com/Nenlyonis) | 3:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2117253593371922601) |
 | [多人对战战舰游戏](https://x.com/McGrumby/status/2103590506106380330) | Opus 5.5 | [@McGrumby](https://x.com/McGrumby) | 0:28 | — |
+| [浏览器射击游戏演示](https://x.com/OmedVibeCodes/status/2128989350129959041) | Opus 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:45 | — |
 | [治愈系钓鱼游戏原型](https://x.com/neviannn/status/2119538130470457833) | Opus 5.5 | [@neviannn](https://x.com/neviannn) | 0:27 | — |
 | [我的世界风格浏览器游戏](https://x.com/oviniciuslana/status/2103086714772463953) | Opus 5.5 | [@oviniciuslana](https://x.com/oviniciuslana) | 1:05 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103086714772463953) |
 | [用Opus和Blender制作的Roblox地图](https://x.com/jakebball11/status/2107762259170918872) | Opus 5.5 | [@jakebball11](https://x.com/jakebball11) | 0:45 | — |
@@ -356,6 +358,7 @@
 | [变形金刚题材格斗网页游戏](https://x.com/scottstts/status/2103848386910683142) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 4:51 | — |
 | [Higgsfield制作的3D街机射击游戏](https://x.com/higgsfield_ai/status/2102856698595807273) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:25 | — |
 | [轮胎滚动跑酷小游戏](https://x.com/oguzthedev/status/2113274109354520936) | Opus 5.5 | [@oguzthedev](https://x.com/oguzthedev) | 0:20 | — |
+| [2.5D平台跳跃游戏原型](https://x.com/wholyv/status/2128794743891210510) | Sonnet 5.5 | [@wholyv](https://x.com/wholyv) | 0:59 | — |
 | [迷你开放世界驾驶游戏](https://x.com/Emremorkoc/status/2113375394929824221) | Opus 5.5 | [@Emremorkoc](https://x.com/Emremorkoc) | 3:18 | — |
 | [像素风拳击游戏](https://x.com/vib3coded/status/2116453377785598191) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2116453377785598191) |
 | [精灵图眼部嘴部动画](https://x.com/ShadeLurk/status/2102479519018066344) | Opus 5.5 | [@ShadeLurk](https://x.com/ShadeLurk) | 0:24 | — |

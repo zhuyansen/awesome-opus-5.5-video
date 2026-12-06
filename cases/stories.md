@@ -1,6 +1,6 @@
 # Characters & stories
 
-282 works, 62 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+285 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -147,6 +147,7 @@
 | [Canvas-coded character outfit animation](https://x.com/eternityspring/status/2105814099833823497) | Opus 5.5 | [@eternityspring](https://x.com/eternityspring) | 0:09 | — |
 | [Coyote and roadrunner black hole trap](https://x.com/itsshara_ai/status/2125414140957384814) | Opus 5.5 | [@itsshara_ai](https://x.com/itsshara_ai) | 0:30 | — |
 | [Animated self-narrative of Claude's future](https://x.com/shfred0/status/2102653868911817153) | Opus 5.5 | [@shfred0](https://x.com/shfred0) | 1:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102653868911817153) |
+| [Generative AI short video showcase](https://x.com/itsshara_ai/status/2128814137581125744) | Opus 5.5 | [@itsshara_ai](https://x.com/itsshara_ai) | 0:30 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128814137581125744) |
 | [Hold Swarm music video with Hatsune Miku](https://x.com/chaotictransfem/status/2105011559756181620) | Opus 5.5 | [@chaotictransfem](https://x.com/chaotictransfem) | 3:58 | — |
 | [Torn-paper music video](https://x.com/taku_studio/status/2120487739800068571) | Opus 5.5 | [@taku_studio](https://x.com/taku_studio) | 3:05 | — |
 | [Pianist by a sunset lake](https://x.com/LexnLin/status/2114422260346110358) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 3:51 | — |
@@ -186,6 +187,7 @@
 | [Viral-style music video](https://x.com/servasyy_ai/status/2114311579277893791) | Opus 5.5 | [@servasyy_ai](https://x.com/servasyy_ai) | 1:50 | — |
 | [Running fried-chicken character animation](https://x.com/whydeso/status/2107754210746134748) | Opus 5.5 | [@whydeso](https://x.com/whydeso) | 0:17 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2107754210746134748) |
 | [AI generated video showcase](https://x.com/AmbroseAbaasa/status/2124619089029353974) | Opus 5.5 | [@AmbroseAbaasa](https://x.com/AmbroseAbaasa) | 0:46 | — |
+| [Animated story about a trapped dark angel](https://x.com/RatteSub/status/2128859940739822078) | Opus 5.5 | [@RatteSub](https://x.com/RatteSub) | 7:36 | — |
 | [Better Half: animated crab short film](https://x.com/JacobMolBio/status/2120648796334178374) | Opus 5.5 | [@JacobMolBio](https://x.com/JacobMolBio) | 1:25 | — |
 | [Live-action-style music video via multi-tool workflow](https://x.com/ai6vyy/status/2103415770973958400) | Opus 5.5 | [@ai6vyy](https://x.com/ai6vyy) | 1:30 | — |
 | [Unofficial fan video for a music artist](https://x.com/ystknsh/status/2102766871007436993) | Opus 5.5 | [@ystknsh](https://x.com/ystknsh) | 0:30 | — |
@@ -284,5 +286,6 @@
 | [Minecraft-style 3D story animation](https://x.com/Aneeqxv/status/2120139373492764752) | Opus 5.5 | [@Aneeqxv](https://x.com/Aneeqxv) | 0:10 | — |
 | [Funny self-deprecating animation](https://x.com/xat_t0b/status/2102581759733121421) | Opus 5.5 | [@xat_t0b](https://x.com/xat_t0b) | 0:30 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102581759733121421) |
 | [AI-built painting engine music video](https://x.com/SanjanaBandara/status/2103574159255318549) | Opus 5.5 | [@SanjanaBandara](https://x.com/SanjanaBandara) | 1:00 | — |
+| [Ink Myth: Heavenly King vs Tiny Army](https://x.com/itsshara_ai/status/2128889598332043716) | Opus 5.5 | [@itsshara_ai](https://x.com/itsshara_ai) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128889598332043716) |
 | [Nostalgic cel-animated flashback story](https://x.com/nakazakifam/status/2128635532985135196) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:28 | — |
 | [Dieng Crater 3D narrative short](https://x.com/naxweb3/status/2128532071731880303) | Opus 5.5 | [@naxweb3](https://x.com/naxweb3) | 0:50 | — |
