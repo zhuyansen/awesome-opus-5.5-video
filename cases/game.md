@@ -1,6 +1,6 @@
 # Games
 
-510 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+512 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -15,8 +15,8 @@
 | [Old-school MMO RPG built by AI](https://x.com/Stefan_3D_AI/status/2103778468660162615) | Opus 5.5 | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | 1:17 | — |
 | [Zelda-style paintbrush adventure game](https://x.com/DannyLimanseta/status/2104215873120764032) | Opus 5.5 | [@DannyLimanseta](https://x.com/DannyLimanseta) | 1:44 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104215873120764032) |
 | [Reverse-engineered Terraria clone with new features](https://x.com/rehan_shei/status/2104662849624981571) | Opus 5.5 | [@rehan_shei](https://x.com/rehan_shei) | 0:31 | — |
-| [Airplane simulator game](https://x.com/karankendre/status/2103821040174698674) | Opus 5.5 | [@karankendre](https://x.com/karankendre) | 0:32 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103821040174698674) |
 | [Mario 64 mixed reality game](https://x.com/lucas_martinic/status/2115027510492561477) | Opus 5.5 | [@lucas_martinic](https://x.com/lucas_martinic) | 1:21 | — |
+| [Airplane simulator game](https://x.com/karankendre/status/2103821040174698674) | Opus 5.5 | [@karankendre](https://x.com/karankendre) | 0:32 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103821040174698674) |
 | [Splatoon-style browser game](https://x.com/JaydenDavisNC/status/2103357848961036304) | Opus 5.5 | [@JaydenDavisNC](https://x.com/JaydenDavisNC) | 2:28 | — |
 | [Trolley problem game](https://x.com/soyukke_game/status/2102641525071155565) | Opus 5.5 | [@soyukke_game](https://x.com/soyukke_game) | 0:28 | — |
 | [Browser-based Dark Souls style game](https://x.com/BlendiByl/status/2103664212715454476) | Opus 5.5 | [@BlendiByl](https://x.com/BlendiByl) | 0:41 | — |
@@ -54,29 +54,29 @@
 | [Endless shooter mobile game](https://x.com/Andrew_Blumson/status/2103861788987068922) | Opus 5.5 | [@Andrew_Blumson](https://x.com/Andrew_Blumson) | 2:06 | — |
 | [Wuthering Waves Roblox port](https://x.com/phantomloxx/status/2116250433177939990) | Opus 5.5 | [@phantomloxx](https://x.com/phantomloxx) | 3:38 | — |
 | [Flappy Bird style game built with Opus 5.5](https://x.com/errenozgur/status/2112454816316158084) | Opus 5.5 | [@errenozgur](https://x.com/errenozgur) | 0:36 | — |
-| [Rainy night convenience store game](https://x.com/NFT_Chen/status/2109034305968336929) | Opus 5.5 | [@NFT_Chen](https://x.com/NFT_Chen) | 0:47 | — |
 | [Infinite self-evolving Backrooms game](https://x.com/apekshik/status/2118847014071120179) | Opus 5.5 | [@apekshik](https://x.com/apekshik) | 1:40 | — |
+| [Rainy night convenience store game](https://x.com/NFT_Chen/status/2109034305968336929) | Opus 5.5 | [@NFT_Chen](https://x.com/NFT_Chen) | 0:47 | — |
 | [Unreal Engine game world build](https://x.com/xikhar/status/2111290504491258080) | Opus 5.5 | [@xikhar](https://x.com/xikhar) | 1:36 | — |
 | [Family D&D game with an AI game master](https://x.com/MengTo/status/2115756268925448353) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:00 | — |
 | [Japanese-style boating game](https://x.com/buildwithsid/status/2103198490746900830) | Opus 5.5 | [@buildwithsid](https://x.com/buildwithsid) | 1:11 | — |
 | [Multiplayer heist game built overnight](https://x.com/jsnnsa/status/2102862008467194151) | Opus 5.5 | [@jsnnsa](https://x.com/jsnnsa) | 0:38 | — |
 | [Among Us clone built with AI agents](https://x.com/MrTacticalX/status/2111447971468579029) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 1:56 | — |
 | [Unreal Engine 5 racing game](https://x.com/GPTabby/status/2119909996645298519) | Fable 5.5 (preview) | [@GPTabby](https://x.com/GPTabby) | 0:20 | — |
+| [3D pixel games](https://x.com/AmirMushich/status/2116509069477621819) | Opus 5.5 | [@AmirMushich](https://x.com/AmirMushich) | 0:29 | — |
 | [Open-world NYC multiplayer game](https://x.com/mattshumer_/status/2102874271316078841) | Opus 5.5 | [@mattshumer_](https://x.com/mattshumer_) | 1:18 | — |
 | [Battlefield 1942 Browser Port with Multiplayer](https://x.com/levelsio/status/2117374984192512391) | Opus 5.5 | [@levelsio](https://x.com/levelsio) | 2:01 | — |
 | [Reverse-engineered game crossovers across engines](https://x.com/Roxx_0x/status/2111904848530555303) | Opus 5.5 | [@Roxx_0x](https://x.com/Roxx_0x) | 1:51 | — |
 | [Multiplayer lawn mowing simulator](https://x.com/_MaxBlade/status/2102513817855094922) | Opus 5.5 | [@_MaxBlade](https://x.com/_MaxBlade) | 0:37 | — |
-| [3D pixel games](https://x.com/AmirMushich/status/2116509069477621819) | Opus 5.5 | [@AmirMushich](https://x.com/AmirMushich) | 0:29 | — |
 | [3D game built with CesiumJS, Tripo and Blender](https://x.com/aehyok/status/2119670252414128387) | Opus 5.5 | [@aehyok](https://x.com/aehyok) | 0:47 | — |
-| [Tornado-eating game](https://x.com/0xKense1/status/2116999596299657492) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:36 | — |
 | [AI-built MMORPG world in Unreal Engine](https://x.com/Stefan_3D_AI/status/2126307553269469189) | Opus 5.5 | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | 0:34 | — |
+| [Tornado-eating game](https://x.com/0xKense1/status/2116999596299657492) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:36 | — |
 | [Frog King Simulator built with Claude](https://x.com/Belbizaz/status/2111120760660254842) | Opus 5.5 | [@Belbizaz](https://x.com/Belbizaz) | 0:30 | — |
 | [WoW-style game built in 36 hours](https://x.com/Stefan_3D_AI/status/2104109918894580091) | Opus 5.5 | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | 1:17 | — |
 | [Game character VFX devlog](https://x.com/Stefan_3D_AI/status/2103467172995690835) | Opus 5.5 | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | 0:49 | — |
-| [Resident Evil 4 Roblox port](https://x.com/namifl0w/status/2116149330356687315) | Opus 5.5 | [@namifl0w](https://x.com/namifl0w) | 1:00 | — |
 | [Far Cry 3-style playable game prototype in Three.js](https://x.com/maxt3chno/status/2103423427939897781) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 2:02 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103423427939897781) |
-| [Self-laying rail minecart mod](https://x.com/0xJarvi/status/2109776982200508771) | Opus 5.5 | [@0xJarvi](https://x.com/0xJarvi) | 0:54 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109776982200508771) |
+| [Resident Evil 4 Roblox port](https://x.com/namifl0w/status/2116149330356687315) | Opus 5.5 | [@namifl0w](https://x.com/namifl0w) | 1:00 | — |
 | [Voxel Dynasty Warriors style hack-and-slash](https://x.com/BubuStd/status/2102991290568954264) | Opus 5.5 | [@BubuStd](https://x.com/BubuStd) | 0:19 | — |
+| [Self-laying rail minecart mod](https://x.com/0xJarvi/status/2109776982200508771) | Opus 5.5 | [@0xJarvi](https://x.com/0xJarvi) | 0:54 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109776982200508771) |
 | [Game Boy Pokemon-themed TV home screen](https://x.com/robbietilton/status/2111936458923851923) | Opus 5.5 | [@robbietilton](https://x.com/robbietilton) | 0:51 | — |
 | [Genshin-style game attempt](https://x.com/IHayato/status/2103043212869026013) | Opus 5.5 | [@IHayato](https://x.com/IHayato) | 1:09 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103043212869026013) |
 | [Halloween-themed mini game collection](https://x.com/YukaHara1019/status/2103881981985698252) | Opus 5.5 | [@YukaHara1019](https://x.com/YukaHara1019) | 3:03 | — |
@@ -91,9 +91,9 @@
 | [Football tennis game prototype](https://x.com/almendros__/status/2105791574768804096) | Opus 5.5 | [@almendros__](https://x.com/almendros__) | 0:56 | — |
 | [Browser-based Minecraft clone](https://x.com/buildwithsid/status/2102461886247948571) | Opus 5.5 | [@buildwithsid](https://x.com/buildwithsid) | 1:10 | — |
 | [Simple browser game](https://x.com/sonia_code/status/2104768377356988782) | Opus 5.5 | [@sonia_code](https://x.com/sonia_code) | 0:15 | — |
+| [Clash Royale-inspired strategy game prototype](https://x.com/luccacerf/status/2114024932833194391) | Opus 5.5 | [@luccacerf](https://x.com/luccacerf) | 1:00 | — |
 | [Small fishing game prototype](https://x.com/ForkedPush/status/2103911086541951003) | Opus 5.5 | [@ForkedPush](https://x.com/ForkedPush) | 1:41 | — |
 | [Browser-based open-world game](https://x.com/AravSrinivas/status/2104941391272956125) | Opus 5.5 | [@AravSrinivas](https://x.com/AravSrinivas) | 1:28 | — |
-| [Clash Royale-inspired strategy game prototype](https://x.com/luccacerf/status/2114024932833194391) | Opus 5.5 | [@luccacerf](https://x.com/luccacerf) | 1:00 | — |
 | [Minecraft air defense mod](https://x.com/0xJarvi/status/2112301687759344101) | Opus 5.5 | [@0xJarvi](https://x.com/0xJarvi) | 0:34 | — |
 | [Dark Souls-inspired browser game](https://x.com/MengTo/status/2121896633848017145) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:39 | — |
 | [Pokemon survival game](https://x.com/Mnilax/status/2112245373829791759) | Opus 5.5 | [@Mnilax](https://x.com/Mnilax) | 0:26 | — |
@@ -102,13 +102,13 @@
 | [Detailed 3D browser game with generated assets](https://x.com/gkxspace/status/2114923036516471083) | Opus 5.5 | [@gkxspace](https://x.com/gkxspace) | 1:05 | — |
 | [Waymo drive down Lombard Street](https://x.com/mindblown_ai/status/2106112279079199037) | Fable 5.5 (preview) | [@mindblown_ai](https://x.com/mindblown_ai) | 1:13 | — |
 | [Procedural browser sci-fi FPS game](https://x.com/iamchuck504/status/2128353925380080013) | Opus 5.5 | [@iamchuck504](https://x.com/iamchuck504) | 1:18 | — |
+| [Pokeidle idle game promo clip](https://x.com/pedrofasi/status/2103631509773025717) | Opus 5.5 | [@pedrofasi](https://x.com/pedrofasi) | 0:15 | — |
 | [3rd person MOBA with crossover heroes](https://x.com/Izkimar/status/2104675408222536122) | Opus 5.5 | [@Izkimar](https://x.com/Izkimar) | 1:40 | — |
 | [Language-learning farming game](https://x.com/alexcooldev/status/2118446768006541800) | Opus 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 2:53 | — |
 | [One-shot game demo](https://x.com/inlovewithgo/status/2102502712621531543) | Opus 5.5 | [@inlovewithgo](https://x.com/inlovewithgo) | 0:17 | — |
 | [Destiny 2 recreated in Roblox](https://x.com/0npam/status/2116528433941639347) | Opus 5.5 | [@0npam](https://x.com/0npam) | 1:14 | — |
 | [Multiplayer battle royale prototype](https://x.com/bridgemindai/status/2106071883137392798) | Opus 5.5 | [@bridgemindai](https://x.com/bridgemindai) | 1:57 | — |
 | [Three.js game built with Opus](https://x.com/xikhar/status/2102588571442188577) | Opus 5.5 | [@xikhar](https://x.com/xikhar) | 3:07 | — |
-| [Pokeidle idle game promo clip](https://x.com/pedrofasi/status/2103631509773025717) | Opus 5.5 | [@pedrofasi](https://x.com/pedrofasi) | 0:15 | — |
 | [Opus 5.5 game generation run with full economy loop](https://x.com/theo/status/2102877145399975952) | Opus 5.5 | [@theo](https://x.com/theo) | 1:16 | — |
 | [Dyson Fragment browser game](https://x.com/dummerspast39/status/2112275947634446639) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 1:31 | — |
 | [Logistics strategy game](https://x.com/alexcooldev/status/2106835487365419479) | Opus 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 1:14 | — |
@@ -130,8 +130,8 @@
 | [Three.js action game built over a month](https://x.com/Belbizaz/status/2112979473788477905) | Opus 5.5 | [@Belbizaz](https://x.com/Belbizaz) | 0:47 | — |
 | [Roblox-style board game built from scratch](https://x.com/0xCarnival/status/2102752120978190579) | Opus 5.5 | [@0xCarnival](https://x.com/0xCarnival) | 0:29 | — |
 | [Kerala snake boat race game](https://x.com/jessinvibe/status/2103565292198838314) | Opus 5.5 | [@jessinvibe](https://x.com/jessinvibe) | 0:51 | — |
-| [Beach update for tycoon game built with Opus](https://x.com/alexcooldev/status/2109920822068654290) | Opus 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 0:27 | — |
 | [City built inside a game](https://x.com/xikhar/status/2112709928771277158) | Opus 5.5 | [@xikhar](https://x.com/xikhar) | 0:41 | — |
+| [Beach update for tycoon game built with Opus](https://x.com/alexcooldev/status/2109920822068654290) | Opus 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 0:27 | — |
 | [Ori-style platformer playable on web](https://x.com/rewind02/status/2111466550045622537) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:16 | — |
 | [Minecraft-style clone with water physics](https://x.com/notjazii/status/2102480420923420790) | Opus 5.5 | [@notjazii](https://x.com/notjazii) | 1:24 | — |
 | [Recreated classic head-ball flash game](https://x.com/melih_cat/status/2102731155879391418) | Opus 5.5 | [@melih_cat](https://x.com/melih_cat) | 0:18 | — |
@@ -142,19 +142,19 @@
 | [Browser RTS game prototype inspired by AoE II](https://x.com/Linus_K_AI/status/2124790912618545223) | Opus 5.5 | [@Linus_K_AI](https://x.com/Linus_K_AI) | 0:53 | — |
 | [Prototype game with reflections on AI limits](https://x.com/R_Nikaido/status/2103056107749212458) | Opus 5.5 | [@R_Nikaido](https://x.com/R_Nikaido) | 0:16 | — |
 | [Forsaken game recreated in Roblox](https://x.com/Nolgthorn/status/2115242108877672487) | Opus 5.5 | [@Nolgthorn](https://x.com/Nolgthorn) | 0:39 | — |
-| [Ghost-hunting Unity game prototype](https://x.com/rewind02/status/2110333960702091428) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:24 | — |
 | [Beach fishing game with day/night cycle](https://x.com/sorenxet/status/2111583999294398792) | Opus 5.5 | [@sorenxet](https://x.com/sorenxet) | 1:03 | — |
+| [Ghost-hunting Unity game prototype](https://x.com/rewind02/status/2110333960702091428) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:24 | — |
 | [Dandy’s World Roblox remake](https://x.com/solarzz_zz/status/2118179398650093577) | Opus 5.5 | [@solarzz_zz](https://x.com/solarzz_zz) | 0:28 | — |
 | [Pixel art boss-battle game](https://x.com/blueemi99/status/2107108802440900621) | Fable 5.5 (preview) | [@blueemi99](https://x.com/blueemi99) | 1:24 | — |
 | [StarCraft-style Terran defense game](https://x.com/petergyang/status/2104736498151256303) | Opus 5.5 / Sonnet 5.5 | [@petergyang](https://x.com/petergyang) | 0:30 | — |
 | [Roblox game made for young players](https://x.com/IHayato/status/2103997319284940856) | Opus 5.5 | [@IHayato](https://x.com/IHayato) | 0:33 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103997319284940856) |
 | [Stardew Valley-style farming game clone](https://x.com/ziwenxu_/status/2103312027359875458) | Opus 5.5 | [@ziwenxu_](https://x.com/ziwenxu_) | 2:52 | — |
-| [Reskinned Chrome Dino browser game](https://x.com/danmana/status/2102855299413516678) | Opus 5.5 | [@danmana](https://x.com/danmana) | 0:34 | — |
-| [Pressure Wash Panic mobile game](https://x.com/chongdashu/status/2102674509593796808) | Opus 5.5 | [@chongdashu](https://x.com/chongdashu) | 0:15 | — |
-| [3D game development with Godot](https://x.com/KanaWorks_AI/status/2102955708321062975) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:32 | — |
-| [3D wuxia ARPG game prototype](https://x.com/cnyzgkc/status/2108159853533466672) | Opus 5.5 | [@cnyzgkc](https://x.com/cnyzgkc) | 0:59 | — |
-| [One-shot Mario Kart game demo](https://x.com/matthewmillerai/status/2104668017258872907) | Sonnet 5.5 | [@matthewmillerai](https://x.com/matthewmillerai) | 1:30 | — |
 | [Orbital strike cannon mod for a Rust Minecraft rewrite](https://x.com/Stinkysunstep/status/2113048970838634772) | Sonnet 5.5 | [@Stinkysunstep](https://x.com/Stinkysunstep) | 0:25 | — |
+| [Reskinned Chrome Dino browser game](https://x.com/danmana/status/2102855299413516678) | Opus 5.5 | [@danmana](https://x.com/danmana) | 0:34 | — |
+| [3D wuxia ARPG game prototype](https://x.com/cnyzgkc/status/2108159853533466672) | Opus 5.5 | [@cnyzgkc](https://x.com/cnyzgkc) | 0:59 | — |
+| [3D game development with Godot](https://x.com/KanaWorks_AI/status/2102955708321062975) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:32 | — |
+| [Pressure Wash Panic mobile game](https://x.com/chongdashu/status/2102674509593796808) | Opus 5.5 | [@chongdashu](https://x.com/chongdashu) | 0:15 | — |
+| [One-shot Mario Kart game demo](https://x.com/matthewmillerai/status/2104668017258872907) | Sonnet 5.5 | [@matthewmillerai](https://x.com/matthewmillerai) | 1:30 | — |
 | [Cozy browser fishing game update](https://x.com/dangreenheck/status/2103004432786993341) | Opus 5.5 | [@dangreenheck](https://x.com/dangreenheck) | 4:52 | — |
 | [3D parking practice simulator](https://x.com/RyanSael/status/2113306254647120334) | Opus 5.5 | [@RyanSael](https://x.com/RyanSael) | 0:30 | — |
 | [Counter-Strike inside Minecraft](https://x.com/FrancoE114696/status/2106233092029440443) | Opus 5.5 | [@FrancoE114696](https://x.com/FrancoE114696) | 10:52 | — |
@@ -168,8 +168,9 @@
 | [Little Habitats mini-game](https://x.com/DannyLimanseta/status/2103493389778125083) | Opus 5.5 | [@DannyLimanseta](https://x.com/DannyLimanseta) | 1:14 | — |
 | [Video game built with a self-improvement loop](https://x.com/jorge_coder/status/2103966645588984183) | Opus 5.5 | [@jorge_coder](https://x.com/jorge_coder) | 2:36 | — |
 | [Playable browser game](https://x.com/AugustCastilIo/status/2105350465001029697) | Opus 5.5 | [@AugustCastilIo](https://x.com/AugustCastilIo) | 0:46 | — |
-| [One-shot zombies game build](https://x.com/bridgemindai/status/2104662073561264283) | Sonnet 5.5 | [@bridgemindai](https://x.com/bridgemindai) | 0:54 | — |
+| [Wedding videographer simulator prototype](https://x.com/fal/status/2127882554216706405) | Opus 5.5 | [@fal](https://x.com/fal) | 0:40 | — |
 | [Playable cyberpunk neon city scene](https://x.com/NFT_Chen/status/2103184127151448412) | Opus 5.5 | [@NFT_Chen](https://x.com/NFT_Chen) | 1:10 | — |
+| [One-shot zombies game build](https://x.com/bridgemindai/status/2104662073561264283) | Sonnet 5.5 | [@bridgemindai](https://x.com/bridgemindai) | 0:54 | — |
 | [Browser-based open world game trailer](https://x.com/LexnLin/status/2102834362530079093) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 3:02 | — |
 | [40v40 shooter game with airstrikes](https://x.com/higgsfield_ai/status/2104662114275344474) | Sonnet 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:57 | — |
 | [Arena boss fight built with Sonnet 5.5](https://x.com/quadcode_ai/status/2105011219824275831) | Sonnet 5.5 | [@quadcode_ai](https://x.com/quadcode_ai) | 0:29 | — |
@@ -185,8 +186,8 @@
 | [Peach Blossom Spring adventure game](https://x.com/Pluvio9yte/status/2112833515037610354) | Opus 5.5 | [@Pluvio9yte](https://x.com/Pluvio9yte) | 0:23 | — |
 | [Minecraft-style game with scalable server built by Opus 5.5](https://x.com/lambda_funtaro/status/2103115036369760496) | Opus 5.5 | [@lambda_funtaro](https://x.com/lambda_funtaro) | 0:23 | — |
 | [Morrowind starting zone rebuilt from scratch](https://x.com/genex_games/status/2113715036296499441) | Opus 5.5 | [@genex_games](https://x.com/genex_games) | 1:53 | — |
-| [Browser MMO game Aestra gameplay](https://x.com/M__Houser/status/2110750857528803516) | Opus 5.5 | [@M__Houser](https://x.com/M__Houser) | 0:32 | — |
 | [Bully game NPC dialogue system](https://x.com/ashen_one/status/2112279650265092295) | Opus 5.5 | [@ashen_one](https://x.com/ashen_one) | 3:47 | — |
+| [Browser MMO game Aestra gameplay](https://x.com/M__Houser/status/2110750857528803516) | Opus 5.5 | [@M__Houser](https://x.com/M__Houser) | 0:32 | — |
 | [Minecraft and Slime Rancher crossover](https://x.com/Angaisb_/status/2105952417980592248) | Opus 5.5 | [@Angaisb_](https://x.com/Angaisb_) | 1:47 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105952417980592248) |
 | [Vibe-coded game with process notes](https://x.com/sonia_code/status/2103441886488990016) | Opus 5.5 | [@sonia_code](https://x.com/sonia_code) | 0:08 | — |
 | [Dragonscrest third-person MOBA](https://x.com/Izkimar/status/2110524729589219802) | Opus 5.5 | [@Izkimar](https://x.com/Izkimar) | 1:40 | — |
@@ -196,6 +197,7 @@
 | [3D game teaser footage](https://x.com/Saccc_c/status/2109903473387201003) | Opus 5.5 | [@Saccc_c](https://x.com/Saccc_c) | 0:36 | — |
 | [Inkrunner painting platformer game](https://x.com/ZryMiller/status/2105730942753190165) | Opus 5.5 | [@ZryMiller](https://x.com/ZryMiller) | 0:27 | — |
 | [Indie game built in thirty days](https://x.com/ForkedPush/status/2114084671189569767) | Opus 5.5 | [@ForkedPush](https://x.com/ForkedPush) | 0:58 | — |
+| [Iron giant flight gameplay in Godot](https://x.com/Vexo200/status/2128900930049589309) | Opus 5.5 | [@Vexo200](https://x.com/Vexo200) | 0:22 | — |
 | [Playable apartment puzzle game](https://x.com/rewind02/status/2118310642440356283) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 1:39 | — |
 | [Rocket League-style clone with cinematic](https://x.com/LLMJunky/status/2102847543042343072) | Opus 5.5 | [@LLMJunky](https://x.com/LLMJunky) | 1:07 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102847543042343072) |
 | [Frog King browser game](https://x.com/Belbizaz/status/2113674457210556568) | Opus 5.5 | [@Belbizaz](https://x.com/Belbizaz) | 2:03 | — |
@@ -203,27 +205,26 @@
 | [Family-built Roblox squishy game](https://x.com/minchoi/status/2106114830780223567) | Opus 5.5 | [@minchoi](https://x.com/minchoi) | 1:25 | — |
 | [Turn-based fantasy game](https://x.com/MengTo/status/2118590363225210899) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:00 | — |
 | [Interactive jelly watermelon toy](https://x.com/vib3coded/status/2106056420131029473) | Opus 5.5 / Fable 5.5 (preview) | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106056420131029473) |
-| [Wedding videographer simulator prototype](https://x.com/fal/status/2127882554216706405) | Opus 5.5 | [@fal](https://x.com/fal) | 0:40 | — |
 | [Roblox game UI kit](https://x.com/netgraphicss/status/2120860182901305465) | Opus 5.5 | [@netgraphicss](https://x.com/netgraphicss) | 0:30 | — |
 | [Roblox agent-built game interface](https://x.com/killahdev/status/2114175291451187460) | Opus 5.5 | [@killahdev](https://x.com/killahdev) | 0:25 | — |
+| [SF-fantasy RPG town, code-only vs generated art](https://x.com/puglet_dev/status/2118315032832512362) | Opus 5.5 | [@puglet_dev](https://x.com/puglet_dev) | 0:18 | — |
 | [Procedural magic FPS game evolution](https://x.com/izumisatoshi05/status/2103438227885703299) | Opus 5.5 | [@izumisatoshi05](https://x.com/izumisatoshi05) | 1:12 | — |
 | [iOS game demo running on iPhone](https://x.com/alexcooldev/status/2111814584063713307) | Opus 5.5 / Sonnet 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 0:50 | — |
-| [SF-fantasy RPG town, code-only vs generated art](https://x.com/puglet_dev/status/2118315032832512362) | Opus 5.5 | [@puglet_dev](https://x.com/puglet_dev) | 0:18 | — |
+| [1:1 scale San Francisco city game flythrough](https://x.com/ziwenxu_/status/2126465601811911023) | Opus 5.5 | [@ziwenxu_](https://x.com/ziwenxu_) | 8:21 | — |
 | [Business empire tycoon game prototype](https://x.com/alexcooldev/status/2109511085481197657) | Opus 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 1:49 | — |
 | [Roblox one-shot VFX effect](https://x.com/VlprioN/status/2108210439813529910) | Opus 5.5 | [@VlprioN](https://x.com/VlprioN) | 0:28 | — |
 | [Solo-built cozy farm game pipeline](https://x.com/sorenxet/status/2111458380854296639) | Opus 5.5 | [@sorenxet](https://x.com/sorenxet) | 0:15 | — |
 | [Cyberpunk roguelike shooter built via MCP tools](https://x.com/VORTEX_Promos/status/2103622389573505119) | Opus 5.5 | [@VORTEX_Promos](https://x.com/VORTEX_Promos) | 11:57 | — |
 | [Playable tram driving game](https://x.com/tomsmialowski/status/2118003893896462747) | Opus 5.5 | [@tomsmialowski](https://x.com/tomsmialowski) | 0:58 | — |
 | [Minecraft clone built with Fable 5.5](https://x.com/blueemi99/status/2108221060655055242) | Fable 5.5 (preview) | [@blueemi99](https://x.com/blueemi99) | 1:29 | — |
-| [Iron giant flight gameplay in Godot](https://x.com/Vexo200/status/2128900930049589309) | Opus 5.5 | [@Vexo200](https://x.com/Vexo200) | 0:22 | — |
 | [3D sandbox game with generated models](https://x.com/KanaWorks_AI/status/2110638868202762335) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:45 | — |
 | [AI-built tabletop adventure game](https://x.com/MengTo/status/2116404959277433240) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:00 | — |
 | [Soulslike game demo](https://x.com/yoneapp/status/2103283912223142287) | Opus 5.5 | [@yoneapp](https://x.com/yoneapp) | 1:08 | — |
 | [Fox game motion showcase upgrade](https://x.com/AmirAnonn/status/2103410995272020375) | Opus 5.5 | [@AmirAnonn](https://x.com/AmirAnonn) | 0:20 | — |
 | [Dragonball FighterZ Three.js MMO port](https://x.com/GamefxAI/status/2106363469519872338) | Opus 5.5 | [@GamefxAI](https://x.com/GamefxAI) | 0:46 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106363469519872338) |
-| [DOOM Odamex ported to WASM multiplayer](https://x.com/levelsio/status/2108218387474100370) | Opus 5.5 | [@levelsio](https://x.com/levelsio) | 1:01 | — |
 | [3D tower defense game with bosses and volcano maps](https://x.com/MrTacticalX/status/2112708402367639740) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 1:00 | — |
 | [3D Dragon Ball story game remake](https://x.com/SUOHA_AI/status/2110713533193453572) | Opus 5.5 | [@SUOHA_AI](https://x.com/SUOHA_AI) | 0:29 | — |
+| [DOOM Odamex ported to WASM multiplayer](https://x.com/levelsio/status/2108218387474100370) | Opus 5.5 | [@levelsio](https://x.com/levelsio) | 1:01 | — |
 | [Worms Armageddon recreation](https://x.com/emmanuel_2m/status/2104009685271814193) | Opus 5.5 | [@emmanuel_2m](https://x.com/emmanuel_2m) | 0:46 | — |
 | [Bully port in Unreal with full map, vehicles, weapons](https://x.com/ashen_one/status/2112725241319301315) | Opus 5.5 | [@ashen_one](https://x.com/ashen_one) | 4:10 | — |
 | [Riga open-world crime game](https://x.com/johnsavage_ai/status/2109028480629592418) | Opus 5.5 | [@johnsavage_ai](https://x.com/johnsavage_ai) | 0:49 | — |
@@ -234,9 +235,10 @@
 | [Tesla Roadster flip game update](https://x.com/aniketjart/status/2111987727067652561) | Opus 5.5 | [@aniketjart](https://x.com/aniketjart) | 0:23 | — |
 | [GTA-style Wither spawn prank build](https://x.com/bonnyxen/status/2109308802310828315) | Opus 5.5 | [@bonnyxen](https://x.com/bonnyxen) | 1:43 | — |
 | [Cozy fishing game](https://x.com/sorenxet/status/2112213933272490380) | Opus 5.5 | [@sorenxet](https://x.com/sorenxet) | 0:27 | — |
+| [Browser-based shooter game](https://x.com/OmedVibeCodes/status/2128989350129959041) | Opus 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:45 | — |
 | [Recreated box-dash action game](https://x.com/neguse/status/2108271893023490383) | Opus 5.5 | [@neguse](https://x.com/neguse) | 0:36 | — |
-| [Construction battle game prototype](https://x.com/asobodesign/status/2102552980818182512) | Opus 5.5 | [@asobodesign](https://x.com/asobodesign) | 1:14 | — |
 | [Willowmere procedural game engine](https://x.com/jurlycat/status/2104002281641542008) | Opus 5.5 | [@jurlycat](https://x.com/jurlycat) | 1:01 | — |
+| [Construction battle game prototype](https://x.com/asobodesign/status/2102552980818182512) | Opus 5.5 | [@asobodesign](https://x.com/asobodesign) | 1:14 | — |
 | [Horse-racing character game built with Opus 5.5](https://x.com/AbaneChan/status/2104926657425678643) | Opus 5.5 | [@AbaneChan](https://x.com/AbaneChan) | 1:58 | — |
 | [Rocket Squadron rail shooter](https://x.com/guidorosso/status/2107146407790666085) | Opus 5.5 | [@guidorosso](https://x.com/guidorosso) | 3:02 | — |
 | [Heatsink drone racing game update](https://x.com/aniketjart/status/2108767659873681627) | Opus 5.5 | [@aniketjart](https://x.com/aniketjart) | 0:30 | — |
@@ -245,14 +247,13 @@
 | [Tennis timing practice game for kids](https://x.com/davelee/status/2115261071883968983) | Opus 5.5 | [@davelee](https://x.com/davelee) | 0:30 | — |
 | [Browser 3D action game with sketch-world theme](https://x.com/Nenlyonis/status/2117253593371922601) | Opus 5.5 | [@Nenlyonis](https://x.com/Nenlyonis) | 3:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117253593371922601) |
 | [Multiplayer capital ship game](https://x.com/McGrumby/status/2103590506106380330) | Opus 5.5 | [@McGrumby](https://x.com/McGrumby) | 0:28 | — |
-| [Browser-based shooter game](https://x.com/OmedVibeCodes/status/2128989350129959041) | Opus 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:45 | — |
 | [Cozy fishing game prototype](https://x.com/neviannn/status/2119538130470457833) | Opus 5.5 | [@neviannn](https://x.com/neviannn) | 0:27 | — |
 | [Minecraft-Style Browser Game](https://x.com/oviniciuslana/status/2103086714772463953) | Opus 5.5 | [@oviniciuslana](https://x.com/oviniciuslana) | 1:05 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103086714772463953) |
 | [Roblox map built with Opus and Blender](https://x.com/jakebball11/status/2107762259170918872) | Opus 5.5 | [@jakebball11](https://x.com/jakebball11) | 0:45 | — |
 | [Silly mini game built with Opus 5.5](https://x.com/yoneapp/status/2103741544365007124) | Opus 5.5 | [@yoneapp](https://x.com/yoneapp) | 0:46 | — |
 | [New area added to a game-recompilation mod](https://x.com/davis7/status/2103567411782078485) | Opus 5.5 | [@davis7](https://x.com/davis7) | 1:03 | — |
-| [Boss fight built in Unreal Engine from video motions](https://x.com/CanItCode/status/2115143705342382159) | Opus 5.5 | [@CanItCode](https://x.com/CanItCode) | 0:25 | — |
 | [Browser MMORPG asset and animation pipeline](https://x.com/kokushing/status/2112114532763963615) | Opus 5.5 | [@kokushing](https://x.com/kokushing) | 2:21 | — |
+| [Boss fight built in Unreal Engine from video motions](https://x.com/CanItCode/status/2115143705342382159) | Opus 5.5 | [@CanItCode](https://x.com/CanItCode) | 0:25 | — |
 | [Music-themed driving game demo](https://x.com/merttcanc/status/2103571973343252562) | Opus 5.5 | [@merttcanc](https://x.com/merttcanc) | 1:46 | — |
 | [Retro space pixel game with mascot](https://x.com/riku720720/status/2102547249834385584) | Opus 5.5 | [@riku720720](https://x.com/riku720720) | 1:00 | — |
 | [Code-generated glass breaking game](https://x.com/prasenx/status/2116914502390480919) | Opus 5.5 | [@prasenx](https://x.com/prasenx) | 0:27 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2116914502390480919) |
@@ -260,32 +261,32 @@
 | [2D pixel game with an AI-generated demo video](https://x.com/rehan_shei/status/2103755997533839416) | Opus 5.5 | [@rehan_shei](https://x.com/rehan_shei) | 0:30 | — |
 | [Cozy game prototype 'Lantern Hallow'](https://x.com/notjazii/status/2109957002822889591) | Opus 5.5 | [@notjazii](https://x.com/notjazii) | 0:42 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109957002822889591) |
 | [Pod racer game with graphics and sound](https://x.com/Aurelien_Gz/status/2103195122422755563) | Opus 5.5 | [@Aurelien_Gz](https://x.com/Aurelien_Gz) | 0:33 | — |
+| [Browser-based PvP MMORPG early prototype](https://x.com/mbkcry_burak/status/2127033628215390447) | Opus 5.5 | [@mbkcry_burak](https://x.com/mbkcry_burak) | 2:43 | — |
 | [Game-like warehouse management software](https://x.com/ai_ba_reza/status/2106623136548720897) | Opus 5.5 | [@ai_ba_reza](https://x.com/ai_ba_reza) | 1:12 | — |
 | [3D kart racing game with real-world tracks](https://x.com/KenLin1985/status/2103866807954399530) | Opus 5.5 | [@KenLin1985](https://x.com/KenLin1985) | 2:57 | — |
-| [Playable JS guitar made with Opus 5.5](https://x.com/notargs/status/2104952295335370855) | Opus 5.5 | [@notargs](https://x.com/notargs) | 0:57 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104952295335370855) |
 | [Trailer Park Warfare browser shooter game](https://x.com/KaladinOG/status/2112624828767154621) | Opus 5.5 | [@KaladinOG](https://x.com/KaladinOG) | 0:52 | — |
+| [Playable JS guitar made with Opus 5.5](https://x.com/notargs/status/2104952295335370855) | Opus 5.5 | [@notargs](https://x.com/notargs) | 0:57 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104952295335370855) |
 | [AI city news photography game](https://x.com/vamonke/status/2103176132585717823) | Opus 5.5 | [@vamonke](https://x.com/vamonke) | 0:34 | — |
+| [Playable 3D snowy mountain survival game](https://x.com/Pluvio9yte/status/2127681690504167908) | Opus 5.5 | [@Pluvio9yte](https://x.com/Pluvio9yte) | 0:45 | — |
 | [Code-built mobile game](https://x.com/oguzthedev/status/2119054710170669360) | Opus 5.5 | [@oguzthedev](https://x.com/oguzthedev) | 0:22 | — |
 | [Browser MMORPG prototype built in Three.js](https://x.com/PawelJLisowski/status/2109952769171800391) | Opus 5.5 | [@PawelJLisowski](https://x.com/PawelJLisowski) | 0:53 | — |
 | [3D game remake built with Opus 5.5](https://x.com/Graalitoo/status/2108735367331672201) | Opus 5.5 | [@Graalitoo](https://x.com/Graalitoo) | 3:34 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2108735367331672201) |
+| [Fishing minigame added to farm game](https://x.com/Mnilax/status/2111139309206040640) | Opus 5.5 | [@Mnilax](https://x.com/Mnilax) | 0:15 | — |
 | [Dragon Ball fan game level 2](https://x.com/aniketjart/status/2115286870150225954) | Opus 5.5 | [@aniketjart](https://x.com/aniketjart) | 0:33 | — |
 | [Playable chip fab strategy simulation](https://x.com/anxuanng/status/2110816730163605912) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
-| [Fishing minigame added to farm game](https://x.com/Mnilax/status/2111139309206040640) | Opus 5.5 | [@Mnilax](https://x.com/Mnilax) | 0:15 | — |
 | [3D browser game world iteration](https://x.com/LexnLin/status/2111181126144594043) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 1:00 | — |
 | [Minecraft clone built in single HTML file](https://x.com/dummerspast39/status/2111464346010152967) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 2:45 | — |
-| [Roblox game with shop, pets and cash systems](https://x.com/ai_growth_avii/status/2111118746786165033) | Opus 5.5 | [@ai_growth_avii](https://x.com/ai_growth_avii) | 0:52 | — |
 | [Tesla Roadster browser game](https://x.com/edwinarbus/status/2112198585731440753) | Opus 5.5 | [@edwinarbus](https://x.com/edwinarbus) | 0:49 | — |
+| [Roblox game with shop, pets and cash systems](https://x.com/ai_growth_avii/status/2111118746786165033) | Opus 5.5 | [@ai_growth_avii](https://x.com/ai_growth_avii) | 0:52 | — |
 | [Roblox game prototype](https://x.com/jakebball11/status/2106160432184803363) | Opus 5.5 | [@jakebball11](https://x.com/jakebball11) | 0:17 | — |
 | [Game built and deployed on a web platform](https://x.com/DEvansData/status/2103552268133949451) | Opus 5.5 | [@DEvansData](https://x.com/DEvansData) | 0:41 | — |
 | [Single-player story RPG with orc hero](https://x.com/theparuchh/status/2115133076904759611) | Opus 5.5 | [@theparuchh](https://x.com/theparuchh) | 3:52 | — |
 | [Minecraft-style clone built from scratch](https://x.com/ai_for_success/status/2103699277826740425) | Opus 5.5 | [@ai_for_success](https://x.com/ai_for_success) | 1:32 | — |
 | [Playable Game Boy scene from one prompt](https://x.com/numaausaumon/status/2112186912060654023) | Opus 5.5 | [@numaausaumon](https://x.com/numaausaumon) | 1:09 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112186912060654023) |
-| [Playable 3D snowy mountain survival game](https://x.com/Pluvio9yte/status/2127681690504167908) | Opus 5.5 | [@Pluvio9yte](https://x.com/Pluvio9yte) | 0:45 | — |
-| [Browser-based PvP MMORPG early prototype](https://x.com/mbkcry_burak/status/2127033628215390447) | Opus 5.5 | [@mbkcry_burak](https://x.com/mbkcry_burak) | 2:43 | — |
 | [Vibe-coded UI for an upcoming game](https://x.com/MyCodeCoach/status/2102755825911845128) | Opus 5.5 | [@MyCodeCoach](https://x.com/MyCodeCoach) | 0:24 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102755825911845128) |
-| [Aestra permadeath online RPG](https://x.com/M__Houser/status/2115438489995190285) | Opus 5.5 | [@M__Houser](https://x.com/M__Houser) | 0:20 | — |
 | [Windows 7 inside Roblox](https://x.com/foxgamin_/status/2116103363012223217) | Opus 5.5 | [@foxgamin_](https://x.com/foxgamin_) | 0:35 | — |
 | [Browser soulslike petrification game](https://x.com/geexEARBrjKIXfp/status/2105681004891709752) | Opus 5.5 | [@geexEARBrjKIXfp](https://x.com/geexEARBrjKIXfp) | 0:36 | — |
+| [Aestra permadeath online RPG](https://x.com/M__Houser/status/2115438489995190285) | Opus 5.5 | [@M__Houser](https://x.com/M__Houser) | 0:20 | — |
 | [Mountain fishing life simulation game](https://x.com/prasenx/status/2108905413467079026) | Opus 5.5 | [@prasenx](https://x.com/prasenx) | 3:51 | — |
 | [Game visual effects follow-up work](https://x.com/yugen_matuni/status/2102539955470045500) | Opus 5.5 | [@yugen_matuni](https://x.com/yugen_matuni) | 0:03 | — |
 | [LLM-controlled AI avatar test in UE5](https://x.com/L_ARCH_01/status/2106656783221899534) | Opus 5.5 | [@L_ARCH_01](https://x.com/L_ARCH_01) | 0:22 | — |
@@ -293,81 +294,80 @@
 | [Kaiju city-destroying game prototype](https://x.com/Stefan_3D_AI/status/2105722739185385745) | Opus 5.5 | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | 0:56 | — |
 | [Roblox game one-shot (5 minutes)](https://x.com/JohnKlerAI/status/2103593367284408448) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:06 | — |
 | [Interactive container port simulation](https://x.com/anxuanng/status/2111486639130439956) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
-| [AI-built mobile game](https://x.com/alexcooldev/status/2112362860630495639) | Opus 5.5 / Sonnet 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 4:42 | — |
 | [Roblox simulator game](https://x.com/killahdev/status/2114173223281783215) | Opus 5.5 | [@killahdev](https://x.com/killahdev) | 0:38 | — |
+| [AI-built mobile game](https://x.com/alexcooldev/status/2112362860630495639) | Opus 5.5 / Sonnet 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 4:42 | — |
 | [Business tycoon game expansion](https://x.com/alexcooldev/status/2113708852147638345) | Opus 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 1:34 | — |
 | [Photorealistic port FPS game](https://x.com/samamiku4/status/2114303409449021452) | Opus 5.5 | [@samamiku4](https://x.com/samamiku4) | 1:00 | — |
 | [AI-built 3D game concept](https://x.com/techartist_/status/2112265555780771886) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:28 | — |
-| [Horse-slapping arcade mini-game](https://x.com/zenbuaini/status/2105261845963817140) | Sonnet 5.5 | [@zenbuaini](https://x.com/zenbuaini) | 0:22 | — |
 | [3D pixel-art indoor volleyball game](https://x.com/vib3coded/status/2117367865632227543) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117367865632227543) |
+| [Horse-slapping arcade mini-game](https://x.com/zenbuaini/status/2105261845963817140) | Sonnet 5.5 | [@zenbuaini](https://x.com/zenbuaini) | 0:22 | — |
 | [Endless procedurally generated exploration world](https://x.com/argofowl/status/2102529695908806728) | Opus 5.5 | [@argofowl](https://x.com/argofowl) | 1:21 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102529695908806728) |
+| [Browser open-world dungeon combat game](https://x.com/OmedVibeCodes/status/2128266334236495878) | Sonnet 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:52 | — |
 | [Open-world fantasy game](https://x.com/M__Houser/status/2112907086204117270) | Opus 5.5 | [@M__Houser](https://x.com/M__Houser) | 0:52 | — |
+| [Counter-strike style Roblox game](https://x.com/0xKense1/status/2117737002598543768) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 1:29 | — |
 | [Before/after battleship weapon behavior fix](https://x.com/ShadeLurk/status/2102451828453675345) | Opus 5.5 | [@ShadeLurk](https://x.com/ShadeLurk) | 0:06 | — |
 | [Solo cozy farm game built with Unity and Opus 5.5](https://x.com/Mnilax/status/2111807938914361770) | Opus 5.5 | [@Mnilax](https://x.com/Mnilax) | 0:22 | — |
-| [Counter-strike style Roblox game](https://x.com/0xKense1/status/2117737002598543768) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 1:29 | — |
 | [Native Swift FPS game](https://x.com/solotechdev/status/2107155466987987309) | Opus 5.5 | [@solotechdev](https://x.com/solotechdev) | 0:49 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2107155466987987309) |
 | [Fantasy sci-fi game visual update](https://x.com/aniketjart/status/2105793038048182737) | Opus 5.5 | [@aniketjart](https://x.com/aniketjart) | 0:36 | — |
+| [3D game built with AI coding and meshes](https://x.com/Pumpnasterr/status/2126309843879305353) | Opus 5.5 | [@Pumpnasterr](https://x.com/Pumpnasterr) | 1:07 | — |
 | [In-progress three.js game after seven-hour build](https://x.com/cryptomanavan/status/2102772685541347618) | Opus 5.5 | [@cryptomanavan](https://x.com/cryptomanavan) | 1:56 | — |
 | [Minecraft military mod](https://x.com/0xJarvi/status/2113380380158107985) | Opus 5.5 | [@0xJarvi](https://x.com/0xJarvi) | 0:19 | — |
 | [Picasso-style Three.js Tetris game](https://x.com/SimonasLTU1/status/2110665151389003777) | Opus 5.5 | [@SimonasLTU1](https://x.com/SimonasLTU1) | 1:30 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110665151389003777) |
 | [Tennis domain expansion game](https://x.com/darel023/status/2110291409018212638) | Opus 5.5 | [@darel023](https://x.com/darel023) | 1:14 | — |
 | [Realistic fighter jet game](https://x.com/klattkev/status/2106102789160259910) | Opus 5.5 | [@klattkev](https://x.com/klattkev) | 0:43 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106102789160259910) |
-| [Guinea pig game in 5 minutes](https://x.com/sakiyamaK/status/2102540480009617839) | Opus 5.5 | [@sakiyamaK](https://x.com/sakiyamaK) | 1:03 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102540480009617839) |
 | [Wave Runner 3D game](https://x.com/scottstts/status/2118041539180130607) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 1:30 | — |
-| [3D game built with AI coding and meshes](https://x.com/Pumpnasterr/status/2126309843879305353) | Opus 5.5 | [@Pumpnasterr](https://x.com/Pumpnasterr) | 1:07 | — |
-| [Pizza Tower engine recreation](https://x.com/lavbubl/status/2108205508012437682) | Opus 5.5 | [@lavbubl](https://x.com/lavbubl) | 0:23 | — |
+| [Guinea pig game in 5 minutes](https://x.com/sakiyamaK/status/2102540480009617839) | Opus 5.5 | [@sakiyamaK](https://x.com/sakiyamaK) | 1:03 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102540480009617839) |
 | [Platformer with generated sprites and animations](https://x.com/asynkimo/status/2115422615439392937) | Opus 5.5 | [@asynkimo](https://x.com/asynkimo) | 0:12 | — |
+| [Pizza Tower engine recreation](https://x.com/lavbubl/status/2108205508012437682) | Opus 5.5 | [@lavbubl](https://x.com/lavbubl) | 0:23 | — |
 | [Zero-gravity movement shooter](https://x.com/0xPBIT/status/2106048668826546247) | Opus 5.5 | [@0xPBIT](https://x.com/0xPBIT) | 1:28 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106048668826546247) |
 | [Original Three.js Game Built in 24 Hours](https://x.com/midn1ghtexigent/status/2118836711480508631) | Opus 5.5 | [@midn1ghtexigent](https://x.com/midn1ghtexigent) | 0:30 | — |
-| [1:1 scale San Francisco city game flythrough](https://x.com/ziwenxu_/status/2126465601811911023) | Opus 5.5 | [@ziwenxu_](https://x.com/ziwenxu_) | 8:21 | — |
 | [Realistic snow scene game build](https://x.com/jumperz/status/2102486361068425247) | Opus 5.5 | [@jumperz](https://x.com/jumperz) | 2:01 | — |
+| [Mixed reality layer for GTA V](https://x.com/stspanho/status/2117381588694757863) | Opus 5.5 | [@stspanho](https://x.com/stspanho) | 1:29 | — |
 | [Card game direction redesign for a Steam festival](https://x.com/ShadeLurk/status/2102626930977870238) | Opus 5.5 | [@ShadeLurk](https://x.com/ShadeLurk) | 0:31 | — |
 | [Real-world business tycoon game](https://x.com/alexcooldev/status/2114379700802076753) | Opus 5.5 / Sonnet 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 4:11 | — |
-| [Mixed reality layer for GTA V](https://x.com/stspanho/status/2117381588694757863) | Opus 5.5 | [@stspanho](https://x.com/stspanho) | 1:29 | — |
 | [Anime School Dating Game](https://x.com/kis/status/2106237162505265499) | Opus 5.5 | [@kis](https://x.com/kis) | 1:33 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106237162505265499) |
 | [Police chase arcade game prototype](https://x.com/froessell/status/2103789415323562325) | Opus 5.5 | [@froessell](https://x.com/froessell) | 0:59 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103789415323562325) |
-| [Side-scrolling siege game with intro video](https://x.com/KanaWorks_AI/status/2102684116525437206) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 1:00 | — |
+| [Roblox game with trailer](https://x.com/Hamzaa_i/status/2121165425052402063) | Opus 5.5 | [@Hamzaa_i](https://x.com/Hamzaa_i) | 1:46 | — |
 | [Godot game built with Opus and Ultracode](https://x.com/RealFedeURU/status/2103408134677250131) | Opus 5.5 | [@RealFedeURU](https://x.com/RealFedeURU) | 0:52 | — |
+| [Side-scrolling siege game with intro video](https://x.com/KanaWorks_AI/status/2102684116525437206) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 1:00 | — |
 | [Post-apocalyptic open-world game](https://x.com/badboyfoxy/status/2112818987084161227) | Opus 5.5 / Fable 5.5 (preview) | [@badboyfoxy](https://x.com/badboyfoxy) | 2:07 | — |
 | [Pizza making simulator game](https://x.com/MrTacticalX/status/2113987724260872333) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:56 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2113987724260872333) |
-| [Roblox game with trailer](https://x.com/Hamzaa_i/status/2121165425052402063) | Opus 5.5 | [@Hamzaa_i](https://x.com/Hamzaa_i) | 1:46 | — |
 | [Business tycoon management game](https://x.com/alexcooldev/status/2110742093404729651) | Opus 5.5 / Sonnet 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 2:42 | — |
-| [Browser open-world dungeon combat game](https://x.com/OmedVibeCodes/status/2128266334236495878) | Sonnet 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:52 | — |
 | [Hand-drawn style chess game with move analysis](https://x.com/higgsfield_ai/status/2102534514228822197) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:20 | — |
 | [Tower defense game recreated in Roblox](https://x.com/friedPotato2722/status/2115785281445982233) | Opus 5.5 | [@friedPotato2722](https://x.com/friedPotato2722) | 0:30 | — |
 | [Zen Garden puzzle game](https://x.com/jipvandervelde/status/2113335762850615298) | Opus 5.5 | [@jipvandervelde](https://x.com/jipvandervelde) | 0:25 | — |
 | [Pixel-art basketball game](https://x.com/vib3coded/status/2118465677455478784) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2118465677455478784) |
 | [Playable airport ramp strategy game](https://x.com/anxuanng/status/2117096574878921119) | Opus 5.5 / Fable 5.5 (preview) | [@anxuanng](https://x.com/anxuanng) | 0:47 | — |
-| [Exit 8-style vegan cafe loop game](https://x.com/parhelion318/status/2111128415319548058) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 0:56 | — |
 | [Driving simulator prototype](https://x.com/korinVR/status/2123432180827508995) | Opus 5.5 | [@korinVR](https://x.com/korinVR) | 0:30 | — |
+| [Exit 8-style vegan cafe loop game](https://x.com/parhelion318/status/2111128415319548058) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 0:56 | — |
+| [Roblox racing simulator](https://x.com/JavaCoded/status/2103330796085838252) | Opus 5.5 | [@JavaCoded](https://x.com/JavaCoded) | 0:21 | — |
 | [21-world boss battle game](https://x.com/EMostaque/status/2106065029850091943) | Fable 5.5 (preview) | [@EMostaque](https://x.com/EMostaque) | 0:59 | — |
 | [UMBRAL game made from pure code](https://x.com/kikollan/status/2103578336018505763) | Opus 5.5 | [@kikollan](https://x.com/kikollan) | 0:18 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103578336018505763) |
-| [Roblox racing simulator](https://x.com/JavaCoded/status/2103330796085838252) | Opus 5.5 | [@JavaCoded](https://x.com/JavaCoded) | 0:21 | — |
 | [Flying fantasy world built with three.js](https://x.com/0xRhinoX/status/2108931642542698801) | Opus 5.5 | [@0xRhinoX](https://x.com/0xRhinoX) | 0:28 | — |
+| [3D arena combat game](https://x.com/jumperz/status/2110696310340718884) | Opus 5.5 | [@jumperz](https://x.com/jumperz) | 2:37 | — |
 | [Rent-a-car management game built with Opus 5.5](https://x.com/oguzthedev/status/2105711220594745637) | Opus 5.5 | [@oguzthedev](https://x.com/oguzthedev) | 0:29 | — |
 | [Cozy fireflies and waterfall game scene](https://x.com/keydol123/status/2109314447508709796) | Opus 5.5 | [@keydol123](https://x.com/keydol123) | 1:09 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109314447508709796) |
 | [MV-inspired game built in Unity](https://x.com/ruku_practice/status/2102660297928638783) | Opus 5.5 | [@ruku_practice](https://x.com/ruku_practice) | 0:54 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102660297928638783) |
-| [Interactive banana cursor tracker](https://x.com/himanshubuildss/status/2104852202682728856) | Sonnet 5.5 | [@himanshubuildss](https://x.com/himanshubuildss) | 0:11 | — |
 | [Ghost-hunting game built in Unreal Engine 5](https://x.com/rewind02/status/2111034892750409811) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:24 | — |
+| [Interactive banana cursor tracker](https://x.com/himanshubuildss/status/2104852202682728856) | Sonnet 5.5 | [@himanshubuildss](https://x.com/himanshubuildss) | 0:11 | — |
+| [Procedural Byzantine city builder game](https://x.com/rewind02/status/2126660672012394782) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 1:49 | — |
 | [Match Girl 3D story game](https://x.com/gengdaJ/status/2114350632215924921) | Opus 5.5 | [@gengdaJ](https://x.com/gengdaJ) | 1:37 | — |
 | [HarbourLine port simulation game](https://x.com/BenjaminDEKR/status/2117042700872802448) | Opus 5.5 | [@BenjaminDEKR](https://x.com/BenjaminDEKR) | 0:30 | — |
 | [Classic game recreation by multiple AI models](https://x.com/ChrisGPT/status/2103561098930880952) | Opus 5.5 | [@ChrisGPT](https://x.com/ChrisGPT) | 0:36 | — |
 | [Original game built in 24 hours](https://x.com/violettaseki/status/2119240856981107074) | Opus 5.5 | [@violettaseki](https://x.com/violettaseki) | 0:55 | — |
+| [2.5D platformer game prototype](https://x.com/wholyv/status/2128794743891210510) | Sonnet 5.5 | [@wholyv](https://x.com/wholyv) | 0:59 | — |
 | [Kong Royale multiplayer battle royale](https://x.com/_MaxBlade/status/2111164202891059422) | Opus 5.5 | [@_MaxBlade](https://x.com/_MaxBlade) | 1:12 | — |
 | [Battle royale game prototype](https://x.com/ruku_practice/status/2103099638517813292) | Opus 5.5 | [@ruku_practice](https://x.com/ruku_practice) | 0:49 | — |
 | [Transformer combat browser game](https://x.com/scottstts/status/2103848386910683142) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 4:51 | — |
 | [3D arcade shooter built with Higgsfield](https://x.com/higgsfield_ai/status/2102856698595807273) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:25 | — |
 | [Tyre Runner rolling tire game](https://x.com/oguzthedev/status/2113274109354520936) | Opus 5.5 | [@oguzthedev](https://x.com/oguzthedev) | 0:20 | — |
-| [2.5D platformer game prototype](https://x.com/wholyv/status/2128794743891210510) | Sonnet 5.5 | [@wholyv](https://x.com/wholyv) | 0:59 | — |
 | [Mini open-world driving game](https://x.com/Emremorkoc/status/2113375394929824221) | Opus 5.5 | [@Emremorkoc](https://x.com/Emremorkoc) | 3:18 | — |
 | [Pixel-art boxing game](https://x.com/vib3coded/status/2116453377785598191) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2116453377785598191) |
 | [Sprite-based eye and mouth animation](https://x.com/ShadeLurk/status/2102479519018066344) | Opus 5.5 | [@ShadeLurk](https://x.com/ShadeLurk) | 0:24 | — |
 | [Character animation controller with 117 clips](https://x.com/MrCollison/status/2107932939816435792) | Opus 5.5 | [@MrCollison](https://x.com/MrCollison) | 2:44 | — |
-| [3D arena combat game](https://x.com/jumperz/status/2110696310340718884) | Opus 5.5 | [@jumperz](https://x.com/jumperz) | 2:37 | — |
 | [Pixel Charizard versus Blastoise game](https://x.com/anxuanng/status/2113692879680115199) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:27 | — |
 | [Voxel Three Kingdoms hack-and-slash game](https://x.com/sciencedegens/status/2103768914551603465) | Opus 5.5 | [@sciencedegens](https://x.com/sciencedegens) | 1:47 | — |
 | [Splatoon-inspired browser game v3](https://x.com/JaydenDavisNC/status/2103666159916638384) | Opus 5.5 | [@JaydenDavisNC](https://x.com/JaydenDavisNC) | 2:42 | — |
-| [Procedural Byzantine city builder game](https://x.com/rewind02/status/2126660672012394782) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 1:49 | — |
 | [B2B SaaS flight simulator game](https://x.com/donaldjewkes/status/2108267057485898032) | Opus 5.5 | [@donaldjewkes](https://x.com/donaldjewkes) | 0:25 | — |
 | [Pixel-art Formula 1 game on a floating island](https://x.com/vib3coded/status/2117913818252644522) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117913818252644522) |
 | [Chip fab simulation replaying Claude Code sessions](https://x.com/anxuanng/status/2116466573846438062) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:25 | — |
@@ -383,56 +383,59 @@
 | [Sword-fighting game in development](https://x.com/R_Nikaido/status/2103462848303378834) | Opus 5.5 | [@R_Nikaido](https://x.com/R_Nikaido) | 0:35 | — |
 | [Team shooter game prototype](https://x.com/froessell/status/2117651179564126409) | Opus 5.5 | [@froessell](https://x.com/froessell) | 2:25 | — |
 | [Unreal Engine game prototype](https://x.com/KieranWarwick/status/2122527161961889959) | Opus 5.5 | [@KieranWarwick](https://x.com/KieranWarwick) | 0:38 | — |
-| [Mobile clicker game promo](https://x.com/IHayato/status/2103602246118428733) | Opus 5.5 | [@IHayato](https://x.com/IHayato) | 1:04 | — |
 | [Deer forest interactive scene](https://x.com/tripoai/status/2111109914055803222) | Opus 5.5 | [@tripoai](https://x.com/tripoai) | 0:29 | — |
+| [Mobile clicker game promo](https://x.com/IHayato/status/2103602246118428733) | Opus 5.5 | [@IHayato](https://x.com/IHayato) | 1:04 | — |
 | [Character-based game demo](https://x.com/AiFreak_tool/status/2102582031213613452) | Opus 5.5 | [@AiFreak_tool](https://x.com/AiFreak_tool) | 1:22 | — |
 | [Rocket League clone in Three.js](https://x.com/thoughtcrime___/status/2103946340598501771) | Opus 5.5 | [@thoughtcrime___](https://x.com/thoughtcrime___) | 0:16 | — |
+| [Cozy fishing game](https://x.com/neviannn/status/2121569899457708189) | Opus 5.5 | [@neviannn](https://x.com/neviannn) | 0:14 | — |
 | [Procedural mountain flight simulator](https://x.com/cyrilXBT/status/2103801828744061307) | Opus 5.5 | [@cyrilXBT](https://x.com/cyrilXBT) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103801828744061307) |
 | [3D coastal town building game](https://x.com/techartist_/status/2108595566578192759) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:25 | — |
 | [Retro game remake in a modern engine](https://x.com/AIandDesign/status/2103327470485459444) | Opus 5.5 | [@AIandDesign](https://x.com/AIandDesign) | 4:00 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103327470485459444) |
-| [Cozy fishing game](https://x.com/neviannn/status/2121569899457708189) | Opus 5.5 | [@neviannn](https://x.com/neviannn) | 0:14 | — |
 | [Pixel-art football stadium game](https://x.com/N1njaCodex/status/2116141712842293599) | Opus 5.5 | [@N1njaCodex](https://x.com/N1njaCodex) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2116141712842293599) |
 | [Prompt-built mobile game](https://x.com/rossark0/status/2116582556523262193) | Opus 5.5 | [@rossark0](https://x.com/rossark0) | 0:35 | — |
-| [Bully story mode with cutscenes ported to Unreal](https://x.com/ashen_one/status/2114775035575496991) | Opus 5.5 | [@ashen_one](https://x.com/ashen_one) | 5:54 | — |
 | [Roblox tornado game](https://x.com/0xKense1/status/2117629203889659934) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:30 | — |
-| [Beekeeping mobile game](https://x.com/oguzthedev/status/2121285909018763358) | Opus 5.5 | [@oguzthedev](https://x.com/oguzthedev) | 0:16 | — |
 | [Space-themed multiplayer racing game](https://x.com/Rubzem/status/2105346334069063963) | Opus 5.5 | [@Rubzem](https://x.com/Rubzem) | 0:26 | — |
+| [Bully story mode with cutscenes ported to Unreal](https://x.com/ashen_one/status/2114775035575496991) | Opus 5.5 | [@ashen_one](https://x.com/ashen_one) | 5:54 | — |
+| [Beekeeping mobile game](https://x.com/oguzthedev/status/2121285909018763358) | Opus 5.5 | [@oguzthedev](https://x.com/oguzthedev) | 0:16 | — |
 | [Black hole effect for Roblox](https://x.com/JohnKlerAI/status/2112569096567210403) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:11 | — |
 | [Zombie game animation attempt](https://x.com/notjazii/status/2109974240791498858) | Opus 5.5 | [@notjazii](https://x.com/notjazii) | 0:18 | — |
 | [Roblox visual effect one-shot](https://x.com/JohnKlerAI/status/2103615638208217303) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:08 | — |
 | [SCP-096 horror game built in Godot with Claude Opus 5.5](https://x.com/imjustnewatai/status/2105596869720322429) | Opus 5.5 | [@imjustnewatai](https://x.com/imjustnewatai) | 1:53 | — |
 | [Horror game built with Sonnet 5.5](https://x.com/The_Alex/status/2104640571004567617) | Sonnet 5.5 | [@The_Alex](https://x.com/The_Alex) | 5:13 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104640571004567617) |
-| [Browser-playable Nuketown map clone](https://x.com/_MaxBlade/status/2112694762436186118) | Opus 5.5 | [@_MaxBlade](https://x.com/_MaxBlade) | 0:47 | — |
 | [Pixel-art floating island park](https://x.com/vib3coded/status/2118765227584246106) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2118765227584246106) |
+| [Browser-playable Nuketown map clone](https://x.com/_MaxBlade/status/2112694762436186118) | Opus 5.5 | [@_MaxBlade](https://x.com/_MaxBlade) | 0:47 | — |
 | [Horse riding game prototype](https://x.com/prasenx/status/2120565971270459430) | Opus 5.5 | [@prasenx](https://x.com/prasenx) | 2:11 | — |
 | [Zelda Pokemon crossover game](https://x.com/MozeTech/status/2111652513846026593) | Fable 5.5 (preview) | [@MozeTech](https://x.com/MozeTech) | 0:55 | — |
 | [Interactive ant colony simulator](https://x.com/kevin_t_ngo/status/2112215957276070188) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 0:50 | — |
+| [Vibe-coded game development demo](https://x.com/OmedVibeCodes/status/2128264611313148213) | Sonnet 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:41 | — |
 | [First-person open world game built in hours](https://x.com/badboyfoxy/status/2109902063916257466) | Opus 5.5 | [@badboyfoxy](https://x.com/badboyfoxy) | 2:32 | — |
 | [Robot action game in a retro style](https://x.com/shi3z/status/2102671033224622469) | Opus 5.5 | [@shi3z](https://x.com/shi3z) | 0:48 | — |
 | [Godot scene with Buddhist verse](https://x.com/KanaWorks_AI/status/2107826840035635328) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 1:04 | — |
 | [Tesla factory strategy simulation](https://x.com/konstantinsaifo/status/2112913135782756652) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:35 | — |
 | [Detailed Minecraft one-shot game](https://x.com/notjazii/status/2116919129974411584) | Fable 5.5 (preview) | [@notjazii](https://x.com/notjazii) | 1:32 | — |
 | [Terraria rebuilt in 3D](https://x.com/ai_growth_avii/status/2107673916550627508) | Opus 5.5 | [@ai_growth_avii](https://x.com/ai_growth_avii) | 1:05 | — |
-| [Fighting game physics mechanics demo](https://x.com/onofumi_AI/status/2102583417208717748) | Opus 5.5 | [@onofumi_AI](https://x.com/onofumi_AI) | 0:31 | — |
-| [Browser game from 'make the most fun game in the world'](https://x.com/coyane_ai/status/2103668069801624015) | Opus 5.5 | [@coyane_ai](https://x.com/coyane_ai) | 1:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103668069801624015) |
 | [Playable apartment puzzle game](https://x.com/sorenxet/status/2119064903885488187) | Opus 5.5 | [@sorenxet](https://x.com/sorenxet) | 1:39 | — |
+| [Fighting game physics mechanics demo](https://x.com/onofumi_AI/status/2102583417208717748) | Opus 5.5 | [@onofumi_AI](https://x.com/onofumi_AI) | 0:31 | — |
+| [Gem mining and jewelry crafting browser game](https://x.com/maiwai1168/status/2119374866604544488) | Sonnet 5.5 | [@maiwai1168](https://x.com/maiwai1168) | 0:18 | — |
+| [Roblox game prototype built in parallel](https://x.com/JohnKlerAI/status/2128612491114774810) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:05 | — |
+| [Browser game from 'make the most fun game in the world'](https://x.com/coyane_ai/status/2103668069801624015) | Opus 5.5 | [@coyane_ai](https://x.com/coyane_ai) | 1:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103668069801624015) |
 | [Pokemon-inspired browser game](https://x.com/Rubzem/status/2103547220922663048) | Opus 5.5 | [@Rubzem](https://x.com/Rubzem) | 1:17 | — |
 | [Multiplayer browser climbing game clone](https://x.com/_MaxBlade/status/2104763837777854923) | Sonnet 5.5 | [@_MaxBlade](https://x.com/_MaxBlade) | 0:57 | — |
-| [Gem mining and jewelry crafting browser game](https://x.com/maiwai1168/status/2119374866604544488) | Sonnet 5.5 | [@maiwai1168](https://x.com/maiwai1168) | 0:18 | — |
-| [Vibe-coded game development demo](https://x.com/OmedVibeCodes/status/2128264611313148213) | Sonnet 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:41 | — |
+| [Game combat gameplay with new class](https://x.com/OmedVibeCodes/status/2129024596087046527) | Sonnet 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 1:13 | — |
 | [Open-world fantasy sci-fi game](https://x.com/aniketjart/status/2103642635726680460) | Opus 5.5 | [@aniketjart](https://x.com/aniketjart) | 0:20 | — |
 | [Siegebloom castle defense game](https://x.com/cluckworksgames/status/2121740651033403745) | Opus 5.5 / Sonnet 5.5 | [@cluckworksgames](https://x.com/cluckworksgames) | 0:58 | — |
+| [Alien planet survival FPS in Unity](https://x.com/rewind02/status/2129229883679150299) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 2:01 | — |
 | [Pokeidle game quick intro](https://x.com/pedrofasi/status/2110500370241765787) | Opus 5.5 | [@pedrofasi](https://x.com/pedrofasi) | 5:03 | — |
-| [Playable air traffic control simulation](https://x.com/anxuanng/status/2110801686923264126) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
 | [AI-generated game spell effects](https://x.com/CanItCode/status/2120135112876580869) | Opus 5.5 | [@CanItCode](https://x.com/CanItCode) | 0:46 | — |
+| [Playable air traffic control simulation](https://x.com/anxuanng/status/2110801686923264126) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
+| [Cozy fishing game prototype](https://x.com/neviannn/status/2122655307780215056) | Opus 5.5 | [@neviannn](https://x.com/neviannn) | 1:17 | — |
 | [AI data center strategy game](https://x.com/anxuanng/status/2110475736213819575) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
 | [Crimson Oath 40-hour playable game build](https://x.com/benchmark_lb900/status/2103541534906052944) | Opus 5.5 | [@benchmark_lb900](https://x.com/benchmark_lb900) | 25:05 | — |
-| [Cozy fishing game prototype](https://x.com/neviannn/status/2122655307780215056) | Opus 5.5 | [@neviannn](https://x.com/neviannn) | 1:17 | — |
 | [Flying Roadster police chase browser game](https://x.com/viktoroddy/status/2111609842184130875) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:19 | — |
-| [Roblox false-ban screen recreation](https://x.com/Acrelic395694/status/2116253042718703812) | Opus 5.5 | [@Acrelic395694](https://x.com/Acrelic395694) | 0:14 | — |
 | [Rigged character in a Miami open-world game](https://x.com/0xKense1/status/2123416266132058376) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:43 | — |
-| [Minecraft-style sandbox with weather, mobs and weapons](https://x.com/notjazii/status/2108590346309706221) | Haiku 5.5 / Fable 5.5 (preview) | [@notjazii](https://x.com/notjazii) | 1:09 | — |
+| [Roblox false-ban screen recreation](https://x.com/Acrelic395694/status/2116253042718703812) | Opus 5.5 | [@Acrelic395694](https://x.com/Acrelic395694) | 0:14 | — |
 | [Early Roblox recreated inside Roblox](https://x.com/_kadokis/status/2115551949831684185) | Opus 5.5 | [@_kadokis](https://x.com/_kadokis) | 0:23 | — |
+| [Minecraft-style sandbox with weather, mobs and weapons](https://x.com/notjazii/status/2108590346309706221) | Haiku 5.5 / Fable 5.5 (preview) | [@notjazii](https://x.com/notjazii) | 1:09 | — |
 | [Roblox town game with boss fight](https://x.com/0xKense1/status/2118086746248548653) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:36 | — |
 | [Stickman game with character customization](https://x.com/notjazii/status/2102831012686573744) | Opus 5.5 | [@notjazii](https://x.com/notjazii) | 1:54 | — |
 | [Balloon island building game](https://x.com/0xbobaaa/status/2109628088430510337) | Opus 5.5 | [@0xbobaaa](https://x.com/0xbobaaa) | 0:30 | — |
@@ -443,47 +446,46 @@
 | [MD-style Power Drift remake tuning](https://x.com/hagihide/status/2110702464198660316) | Opus 5.5 | [@hagihide](https://x.com/hagihide) | 3:34 | — |
 | [F-Zero-style racing game in Unreal](https://x.com/ForwardEditor/status/2104633533981491575) | Sonnet 5.5 | [@ForwardEditor](https://x.com/ForwardEditor) | 1:57 | — |
 | [Follow-up game recreation clip](https://x.com/LexnLin/status/2103539721649692713) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:36 | — |
-| [Roblox game prototype built in parallel](https://x.com/JohnKlerAI/status/2128612491114774810) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:05 | — |
 | [3D platformer rebuilt from original game movement data](https://x.com/Stefan_3D_AI/status/2113252782287241232) | Opus 5.5 | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | 0:45 | — |
 | [CoD Zombies clone built in Three.js](https://x.com/intheworldofai/status/2104689634080882967) | Sonnet 5.5 | [@intheworldofai](https://x.com/intheworldofai) | 2:11 | — |
+| [2D pixel art game demo](https://x.com/gamemangaanime/status/2128504450230927645) | Sonnet 5.5 | [@gamemangaanime](https://x.com/gamemangaanime) | 1:41 | — |
 | [Dragon Ball turtle rescue game level](https://x.com/aniketjart/status/2115710904021225589) | Opus 5.5 | [@aniketjart](https://x.com/aniketjart) | 0:43 | — |
 | [Space civilization browser game](https://x.com/konstantinsaifo/status/2105261985235444072) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 1:01 | — |
 | [Roblox game prototype](https://x.com/JohnKlerAI/status/2118888042115277111) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:07 | — |
 | [Procedural mountain flight simulator](https://x.com/cyrilXBT/status/2103737605510836371) | Opus 5.5 | [@cyrilXBT](https://x.com/cyrilXBT) | 0:15 | — |
 | [Multiplayer seaside town game with NPCs](https://x.com/chongdashu/status/2108195439606681975) | Haiku 5.5 | [@chongdashu](https://x.com/chongdashu) | 0:42 | — |
 | [Game battle screen in development](https://x.com/FRIENDS73539897/status/2103675800277106751) | Opus 5.5 | [@FRIENDS73539897](https://x.com/FRIENDS73539897) | 0:42 | — |
-| [Small iOS game for kids built by Opus 5.5](https://x.com/Snorlxz/status/2108930097306837030) | Opus 5.5 | [@Snorlxz](https://x.com/Snorlxz) | 0:19 | — |
 | [Roblox model rigging and animation test](https://x.com/BlackJackieRBLX/status/2111556784418599403) | Opus 5.5 | [@BlackJackieRBLX](https://x.com/BlackJackieRBLX) | 0:28 | — |
+| [Small iOS game for kids built by Opus 5.5](https://x.com/Snorlxz/status/2108930097306837030) | Opus 5.5 | [@Snorlxz](https://x.com/Snorlxz) | 0:19 | — |
 | [In-game trailer for coded Minecraft clone](https://x.com/ai_for_success/status/2105930067717357724) | Opus 5.5 | [@ai_for_success](https://x.com/ai_for_success) | 1:39 | — |
-| [2D pixel art game demo](https://x.com/gamemangaanime/status/2128504450230927645) | Sonnet 5.5 | [@gamemangaanime](https://x.com/gamemangaanime) | 1:41 | — |
-| [Image-to-3D game menu test](https://x.com/majidmanzarpour/status/2102544196808667471) | Opus 5.5 | [@majidmanzarpour](https://x.com/majidmanzarpour) | 0:16 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102544196808667471) |
 | [Persona 1 fan remake](https://x.com/FranHee7/status/2116615225499902372) | Opus 5.5 | [@FranHee7](https://x.com/FranHee7) | 1:56 | — |
+| [Image-to-3D game menu test](https://x.com/majidmanzarpour/status/2102544196808667471) | Opus 5.5 | [@majidmanzarpour](https://x.com/majidmanzarpour) | 0:16 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102544196808667471) |
 | [Free-to-play casual game in development](https://x.com/alexcooldev/status/2113280504296268178) | Opus 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 1:19 | — |
+| [4X civilization strategy game in Rust](https://x.com/adocomplete/status/2126829660608819642) | Opus 5.5 | [@adocomplete](https://x.com/adocomplete) | 1:42 | — |
 | [Portal-physics Vision Pro game](https://x.com/RoszykAdam/status/2103574860958175339) | Opus 5.5 | [@RoszykAdam](https://x.com/RoszykAdam) | 0:24 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103574860958175339) |
-| [Arcade-style game recreation in progress](https://x.com/dave392750/status/2103252008321024478) | Opus 5.5 | [@dave392750](https://x.com/dave392750) | 0:15 | — |
+| [Mobile game prototype](https://x.com/Peache0e/status/2127795564800536732) | Opus 5.5 | [@Peache0e](https://x.com/Peache0e) | 0:28 | — |
 | [Playable island game preview](https://x.com/maxt3chno/status/2106838003561672708) | Opus 5.5 / Fable 5.5 (preview) | [@maxt3chno](https://x.com/maxt3chno) | 1:58 | — |
+| [Sci-fi FPS boss fight](https://x.com/Rubzem/status/2119449738592571559) | Opus 5.5 | [@Rubzem](https://x.com/Rubzem) | 0:51 | — |
+| [Arcade-style game recreation in progress](https://x.com/dave392750/status/2103252008321024478) | Opus 5.5 | [@dave392750](https://x.com/dave392750) | 0:15 | — |
 | [Spinning apples Roblox game](https://x.com/JohnKlerAI/status/2103582509699313804) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:54 | — |
 | [Custom-character Smash Bros-like game](https://x.com/shi3z/status/2102693511124713497) | Opus 5.5 | [@shi3z](https://x.com/shi3z) | 0:37 | — |
-| [Mobile game prototype](https://x.com/Peache0e/status/2127795564800536732) | Opus 5.5 | [@Peache0e](https://x.com/Peache0e) | 0:28 | — |
 | [Superhero flying game world](https://x.com/ashen_one/status/2114414708270739508) | Opus 5.5 | [@ashen_one](https://x.com/ashen_one) | 2:03 | — |
-| [Sci-fi FPS boss fight](https://x.com/Rubzem/status/2119449738592571559) | Opus 5.5 | [@Rubzem](https://x.com/Rubzem) | 0:51 | — |
 | [Another World ZX Spectrum Next port](https://x.com/em00k_/status/2103837016186339466) | Opus 5.5 | [@em00k_](https://x.com/em00k_) | 4:48 | — |
 | [Code-only pixel game built from wizard prompt](https://x.com/zacxbt/status/2103808699466944604) | Opus 5.5 | [@zacxbt](https://x.com/zacxbt) | 0:19 | — |
-| [Fishing game graphics update](https://x.com/nachat_dayo/status/2103045595372085406) | Opus 5.5 | [@nachat_dayo](https://x.com/nachat_dayo) | 0:27 | — |
 | [Counter-Strike style shooter in Roblox](https://x.com/0xKense1/status/2117990538271932914) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:49 | — |
+| [Fishing game graphics update](https://x.com/nachat_dayo/status/2103045595372085406) | Opus 5.5 | [@nachat_dayo](https://x.com/nachat_dayo) | 0:27 | — |
 | [Indie game combat animation update](https://x.com/ShadeLurk/status/2102620856740720761) | Opus 5.5 | [@ShadeLurk](https://x.com/ShadeLurk) | 0:21 | — |
 | [Open-world RPG prototype](https://x.com/hakimieiqbal/status/2110704086299341225) | Opus 5.5 | [@hakimieiqbal](https://x.com/hakimieiqbal) | 1:22 | — |
 | [Penguin skiing mini-game](https://x.com/oguzthedev/status/2103546117967512062) | Opus 5.5 | [@oguzthedev](https://x.com/oguzthedev) | 0:17 | — |
 | [Roblox game visual effects](https://x.com/JohnKlerAI/status/2112324937872490552) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:11 | — |
-| [4X civilization strategy game in Rust](https://x.com/adocomplete/status/2126829660608819642) | Opus 5.5 | [@adocomplete](https://x.com/adocomplete) | 1:42 | — |
-| ["The Marrowfield Files" game teaser](https://x.com/firatlux/status/2103807534973038936) | Opus 5.5 | [@firatlux](https://x.com/firatlux) | 2:35 | — |
+| [San Francisco browser city driving game](https://x.com/rewind02/status/2124152598148087954) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 1:11 | — |
 | [Sandbox MMO town prototype](https://x.com/PawelJLisowski/status/2122046713661702211) | Opus 5.5 | [@PawelJLisowski](https://x.com/PawelJLisowski) | 2:57 | — |
+| ["The Marrowfield Files" game teaser](https://x.com/firatlux/status/2103807534973038936) | Opus 5.5 | [@firatlux](https://x.com/firatlux) | 2:35 | — |
 | [Pixel art co-op arcade beat 'em up](https://x.com/zer0point_eth/status/2114675490057273405) | Opus 5.5 | [@zer0point_eth](https://x.com/zer0point_eth) | 1:31 | — |
 | [Pixel-art container port simulation](https://x.com/anxuanng/status/2113610341599117427) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
+| [Pack of 90 anime-style skill effects](https://x.com/KanaWorks_AI/status/2115984446604329400) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 1:21 | — |
 | [Age of Empires remake with multiplayer](https://x.com/ForwardEditor/status/2104665557144322555) | Sonnet 5.5 | [@ForwardEditor](https://x.com/ForwardEditor) | 0:28 | — |
 | [Playable hospital emergency department sim](https://x.com/anxuanng/status/2111543476123042185) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
-| [San Francisco browser city driving game](https://x.com/rewind02/status/2124152598148087954) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 1:11 | — |
-| [Pack of 90 anime-style skill effects](https://x.com/KanaWorks_AI/status/2115984446604329400) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 1:21 | — |
 | [3D Snakeboard game](https://x.com/thebuggeddev/status/2107106516918743153) | Opus 5.5 | [@thebuggeddev](https://x.com/thebuggeddev) | 0:58 | — |
 | [Pool party splash game prototype](https://x.com/bijanbowen/status/2104717700836753573) | Sonnet 5.5 | [@bijanbowen](https://x.com/bijanbowen) | 1:21 | — |
 | [Playable robotic fulfillment center simulation](https://x.com/anxuanng/status/2111471324816404683) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
@@ -497,18 +499,18 @@
 | [Octopath-style mahjong roguelike game](https://x.com/ezshine/status/2103574793262141636) | Opus 5.5 | [@ezshine](https://x.com/ezshine) | 0:40 | — |
 | [Cozy boat game for learning Japanese kanji](https://x.com/icreatelife/status/2113022598368067751) | Opus 5.5 | [@icreatelife](https://x.com/icreatelife) | 2:25 | — |
 | [Expanded terrain game map](https://x.com/Greysuki/status/2113527486869016974) | Opus 5.5 | [@Greysuki](https://x.com/Greysuki) | 0:30 | — |
-| [One-finger playable Sekiro clone](https://x.com/plum_very/status/2103481769999876528) | Opus 5.5 | [@plum_very](https://x.com/plum_very) | 1:08 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103481769999876528) |
 | [Website destruction browser toy](https://x.com/AbhinavXJ/status/2110632478985867426) | Opus 5.5 | [@AbhinavXJ](https://x.com/AbhinavXJ) | 0:26 | — |
-| [Vibe-coded platformer experience](https://x.com/chetanankola/status/2103730428901498972) | Opus 5.5 | [@chetanankola](https://x.com/chetanankola) | 1:04 | — |
+| [One-finger playable Sekiro clone](https://x.com/plum_very/status/2103481769999876528) | Opus 5.5 | [@plum_very](https://x.com/plum_very) | 1:08 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103481769999876528) |
 | [Jet ski browser mini-game](https://x.com/maxt3chno/status/2122305000479052022) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 1:22 | — |
+| [Vibe-coded platformer experience](https://x.com/chetanankola/status/2103730428901498972) | Opus 5.5 | [@chetanankola](https://x.com/chetanankola) | 1:04 | — |
 | [Email gamification prototype Inbox Kingdom](https://x.com/thebuggeddev/status/2108206814236184802) | Opus 5.5 | [@thebuggeddev](https://x.com/thebuggeddev) | 1:13 | — |
-| [Indie game development progress](https://x.com/iritec_jp/status/2102651240685744597) | Opus 5.5 | [@iritec_jp](https://x.com/iritec_jp) | 0:39 | — |
 | [Winter Banshee game character](https://x.com/Pumpnasterr/status/2118888671097114810) | Opus 5.5 | [@Pumpnasterr](https://x.com/Pumpnasterr) | 0:46 | — |
+| [Indie game development progress](https://x.com/iritec_jp/status/2102651240685744597) | Opus 5.5 | [@iritec_jp](https://x.com/iritec_jp) | 0:39 | — |
 | [Vault Street pixel-art bank heist diorama](https://x.com/vib3coded/status/2114054716959215724) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2114054716959215724) |
 | [Fishing and exploration game demo](https://x.com/hakimieiqbal/status/2117610999796941057) | Opus 5.5 | [@hakimieiqbal](https://x.com/hakimieiqbal) | 3:15 | — |
 | [Fighting game inspired by a mecha series](https://x.com/elefolo2/status/2103310890716266620) | Opus 5.5 | [@elefolo2](https://x.com/elefolo2) | 0:34 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103310890716266620) |
-| [Original Three.js game built in 24 hours](https://x.com/Heavy935/status/2118735703119159514) | Opus 5.5 | [@Heavy935](https://x.com/Heavy935) | 0:27 | — |
 | [90s FMV horror adventure game prototype](https://x.com/pleometric/status/2108205076904894664) | Opus 5.5 | [@pleometric](https://x.com/pleometric) | 1:20 | — |
+| [Original Three.js game built in 24 hours](https://x.com/Heavy935/status/2118735703119159514) | Opus 5.5 | [@Heavy935](https://x.com/Heavy935) | 0:27 | — |
 | [Improved game prototype](https://x.com/ForkedPush/status/2113682278261944511) | Opus 5.5 | [@ForkedPush](https://x.com/ForkedPush) | 2:06 | — |
 | [African cities racing game](https://x.com/webasamoah/status/2118335271133475027) | Opus 5.5 | [@webasamoah](https://x.com/webasamoah) | 1:55 | — |
 | [Playable theme park strategy game](https://x.com/anxuanng/status/2111528513690026292) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
