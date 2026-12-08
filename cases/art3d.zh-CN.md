@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 560 个作品，其中 116 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 566 个作品，其中 117 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@
 | [通勤高峰模拟器](https://x.com/ootamato/status/2113260416679952691) | Opus 5.5 | [@ootamato](https://x.com/ootamato) | 1:00 | — |
 | [超人多风格3D动画](https://x.com/chetaslua/status/2111458379386523724) | Fable 5.5 (preview) | [@chetaslua](https://x.com/chetaslua) | 1:18 | — |
 | [SVG递归自行车鹈鹕场景](https://x.com/dummerspast39/status/2111577334436319355) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2111577334436319355) |
+| [单次提示生成的复杂3D世界演示](https://x.com/RezAIT00/status/2129582921811918914) | Sonnet 5.5 | [@RezAIT00](https://x.com/RezAIT00) | 1:40 | — |
 | [互动纸艺世界](https://x.com/xikhar/status/2122682962647122403) | Opus 5.5 | [@xikhar](https://x.com/xikhar) | 0:54 | — |
 | [用Python创作钢琴曲并在Blender渲染的3D动画](https://x.com/kevin_t_ngo/status/2105304249060274631) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 1:12 | — |
 | [写实地球模拟器](https://x.com/RiadEtm/status/2116974743005913262) | Opus 5.5 | [@RiadEtm](https://x.com/RiadEtm) | 0:50 | — |
@@ -68,6 +69,7 @@
 | [根据户型图生成的3D公寓漫游](https://x.com/0x_elaro/status/2125327281132564701) | Opus 5.5 | [@0x_elaro](https://x.com/0x_elaro) | 0:23 | — |
 | [用语音指挥Claude制作的Houdini场景](https://x.com/hectorVFX/status/2111435045109903540) | Opus 5.5 | [@hectorVFX](https://x.com/hectorVFX) | 0:15 | — |
 | [可交互的反乌托邦3D箱庭都市](https://x.com/akakuma0219/status/2103820733159981151) | Opus 5.5 | [@akakuma0219](https://x.com/akakuma0219) | 0:52 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103820733159981151) |
+| [八音盒滚筒上的奏乐城市](https://x.com/RezAIT00/status/2129648692613234759) | Sonnet 5.5 | [@RezAIT00](https://x.com/RezAIT00) | 0:45 | — |
 | [旅行照片转丙烯画风动画](https://x.com/ann_nnng/status/2102573127192727704) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:22 | — |
 | [新干线高精度3D建模](https://x.com/higgsfield_ai/status/2102507018372436264) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:18 | — |
 | [3D角色舞台舞蹈视频](https://x.com/Dstudio_ai/status/2118943445842804929) | Opus 5.5 | [@Dstudio_ai](https://x.com/Dstudio_ai) | 1:14 | — |
@@ -96,6 +98,7 @@
 | [Three.js 还原的动画房间](https://x.com/MengTo/status/2119103146974957675) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 0:24 | — |
 | [全息3D交易卡设计](https://x.com/MengTo/status/2104565735288938804) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 0:30 | — |
 | [JavaScript生成艺术作品](https://x.com/mickeyxfriedman/status/2115932308138287552) | Opus 5.5 | [@mickeyxfriedman](https://x.com/mickeyxfriedman) | 0:29 | — |
+| [Blender与Unity协作生成的3D场景](https://x.com/rewind02/status/2129550074829001054) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:09 | — |
 | [可交互3D视觉场景与运镜](https://x.com/yoshi_visuals/status/2127029072429830199) | Opus 5.5 | [@yoshi_visuals](https://x.com/yoshi_visuals) | 1:00 | — |
 | [可交互日式庭院模拟场景](https://x.com/SouranyPhomhome/status/2103539410302038359) | Opus 5.5 | [@SouranyPhomhome](https://x.com/SouranyPhomhome) | 2:36 | — |
 | [摩托车公园竞速游戏](https://x.com/chrisjdimarco/status/2104598205417591120) | Opus 5.5 | [@chrisjdimarco](https://x.com/chrisjdimarco) | 1:40 | — |
@@ -194,6 +197,7 @@
 | [可拆解机器人猩猩模型](https://x.com/Bober_smart/status/2116895037862633476) | Opus 5.5 | [@Bober_smart](https://x.com/Bober_smart) | 0:25 | — |
 | [多子代理协作生成的 3D 村庄场景](https://x.com/scottstts/status/2115439498729603545) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 1:19 | — |
 | [河道非均匀流可视化](https://x.com/dobokuya77/status/2106604492728967620) | Opus 5.5 | [@dobokuya77](https://x.com/dobokuya77) | 0:46 | — |
+| [日本街景3D资产生成](https://x.com/yugiriworks/status/2129520646510248044) | Opus 5.5 | [@yugiriworks](https://x.com/yugiriworks) | 3:11 | — |
 | [鸡尾酒杯液体特效场景](https://x.com/ann_nnng/status/2107095740485144817) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:16 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2107095740485144817) |
 | [可交互的three.js场景](https://x.com/aokocax/status/2103011071820996673) | Opus 5.5 | [@aokocax](https://x.com/aokocax) | 0:21 | — |
 | [图纸转制Blender 3D视频](https://x.com/Ayu_AI_0912/status/2103021748551872907) | Opus 5.5 | [@Ayu_AI_0912](https://x.com/Ayu_AI_0912) | 0:15 | — |
@@ -224,6 +228,7 @@
 | [雨夜便利店微缩三维场景](https://x.com/NFT_Chen/status/2109420193399357665) | Opus 5.5 | [@NFT_Chen](https://x.com/NFT_Chen) | 1:53 | — |
 | [一个疯狂创意请求的成果](https://x.com/Sonecarox/status/2103126446403379220) | Opus 5.5 | [@Sonecarox](https://x.com/Sonecarox) | 3:21 | — |
 | [Three.js生成式3D体验](https://x.com/chetanankola/status/2103008022369099992) | Opus 5.5 | [@chetanankola](https://x.com/chetanankola) | 0:28 | — |
+| [骨骼绑定三维罗马军团战士](https://x.com/0xKense1/status/2129585502839812117) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:22 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2129585502839812117) |
 | [三维骨架绘制为像素侧视图](https://x.com/rehan_shei/status/2116450527290736731) | Opus 5.5 | [@rehan_shei](https://x.com/rehan_shei) | 0:49 | — |
 | [写实交互式三维场景](https://x.com/jasteinerman/status/2115852348018798874) | Opus 5.5 | [@jasteinerman](https://x.com/jasteinerman) | 1:04 | — |
 | [90年代风格C/OpenGL演示动画](https://x.com/gandamu_ml/status/2102919394775220530) | Opus 5.5 | [@gandamu_ml](https://x.com/gandamu_ml) | 6:23 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102919394775220530) |
@@ -543,6 +548,7 @@
 | [UE5实时渲染VJ视觉片段](https://x.com/MasanoriYoshii/status/2108198854017606086) | Opus 5.5 | [@MasanoriYoshii](https://x.com/MasanoriYoshii) | 1:00 | — |
 | [赛博朋克像素艺术动画](https://x.com/L_ARCH_01/status/2103137546662515107) | Opus 5.5 | [@L_ARCH_01](https://x.com/L_ARCH_01) | 1:04 | — |
 | [带骨骼绑定的3D鲨鱼游动与撕咬动画](https://x.com/maxt3chno/status/2113934291818221665) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:27 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2113934291818221665) |
+| [像素风三维魔法书动画与编辑器](https://x.com/dmitri_builds/status/2129526974443843638) | Opus 5.5 | [@dmitri_builds](https://x.com/dmitri_builds) | 0:13 | — |
 | [彩色人偶风格咖啡机3D模型](https://x.com/numaausaumon/status/2112220170727080328) | Opus 5.5 | [@numaausaumon](https://x.com/numaausaumon) | 0:53 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112220170727080328) |
 | [交互式果冻软体旗鱼](https://x.com/vib3coded/status/2115752978946687084) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2115752978946687084) |
 | [汇集果冻鱼群的泳池场景](https://x.com/vib3coded/status/2115912302272618696) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:16 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2115912302272618696) |

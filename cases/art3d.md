@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-560 works, 116 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+566 works, 117 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@
 | [Commuter rush hour simulator](https://x.com/ootamato/status/2113260416679952691) | Opus 5.5 | [@ootamato](https://x.com/ootamato) | 1:00 | — |
 | [Superman 3D animation across art styles](https://x.com/chetaslua/status/2111458379386523724) | Fable 5.5 (preview) | [@chetaslua](https://x.com/chetaslua) | 1:18 | — |
 | [SVG recursive bike-pelican scene](https://x.com/dummerspast39/status/2111577334436319355) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111577334436319355) |
+| [One-shot interactive 3D world demo](https://x.com/RezAIT00/status/2129582921811918914) | Sonnet 5.5 | [@RezAIT00](https://x.com/RezAIT00) | 1:40 | — |
 | [Interactive papercraft world](https://x.com/xikhar/status/2122682962647122403) | Opus 5.5 | [@xikhar](https://x.com/xikhar) | 0:54 | — |
 | [Piano music and 3D animation rendered in Blender](https://x.com/kevin_t_ngo/status/2105304249060274631) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 1:12 | — |
 | [Photorealistic Earth simulator](https://x.com/RiadEtm/status/2116974743005913262) | Opus 5.5 | [@RiadEtm](https://x.com/RiadEtm) | 0:50 | — |
@@ -68,6 +69,7 @@
 | [3D apartment furnished from floor plan](https://x.com/0x_elaro/status/2125327281132564701) | Opus 5.5 | [@0x_elaro](https://x.com/0x_elaro) | 0:23 | — |
 | [Houdini scene built via voice with Claude](https://x.com/hectorVFX/status/2111435045109903540) | Opus 5.5 | [@hectorVFX](https://x.com/hectorVFX) | 0:15 | — |
 | [Interactive 3D dystopian city diorama](https://x.com/akakuma0219/status/2103820733159981151) | Opus 5.5 | [@akakuma0219](https://x.com/akakuma0219) | 0:52 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103820733159981151) |
+| [Music box cylinder city playing waltz](https://x.com/RezAIT00/status/2129648692613234759) | Sonnet 5.5 | [@RezAIT00](https://x.com/RezAIT00) | 0:45 | — |
 | [Trip photos redrawn in acrylic painting style](https://x.com/ann_nnng/status/2102573127192727704) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:22 | — |
 | [Detailed 3D model of a bullet train](https://x.com/higgsfield_ai/status/2102507018372436264) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:18 | — |
 | [3D Character Dance Stage Video](https://x.com/Dstudio_ai/status/2118943445842804929) | Opus 5.5 | [@Dstudio_ai](https://x.com/Dstudio_ai) | 1:14 | — |
@@ -96,6 +98,7 @@
 | [Animated Three.js recreation of a room](https://x.com/MengTo/status/2119103146974957675) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 0:24 | — |
 | [Holographic 3D trading card design](https://x.com/MengTo/status/2104565735288938804) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 0:30 | — |
 | [Generative JavaScript artwork](https://x.com/mickeyxfriedman/status/2115932308138287552) | Opus 5.5 | [@mickeyxfriedman](https://x.com/mickeyxfriedman) | 0:29 | — |
+| [3D scene built with Blender and Unity](https://x.com/rewind02/status/2129550074829001054) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:09 | — |
 | [Interactive 3D visual scene with camera control](https://x.com/yoshi_visuals/status/2127029072429830199) | Opus 5.5 | [@yoshi_visuals](https://x.com/yoshi_visuals) | 1:00 | — |
 | [Interactive Japanese garden simulation](https://x.com/SouranyPhomhome/status/2103539410302038359) | Opus 5.5 | [@SouranyPhomhome](https://x.com/SouranyPhomhome) | 2:36 | — |
 | [Motorcycle park racing game](https://x.com/chrisjdimarco/status/2104598205417591120) | Opus 5.5 | [@chrisjdimarco](https://x.com/chrisjdimarco) | 1:40 | — |
@@ -194,6 +197,7 @@
 | [Exploded robot gorilla model](https://x.com/Bober_smart/status/2116895037862633476) | Opus 5.5 | [@Bober_smart](https://x.com/Bober_smart) | 0:25 | — |
 | [Sink Village 3D scene built with subagents](https://x.com/scottstts/status/2115439498729603545) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 1:19 | — |
 | [River Non-Uniform Flow Visualization](https://x.com/dobokuya77/status/2106604492728967620) | Opus 5.5 | [@dobokuya77](https://x.com/dobokuya77) | 0:46 | — |
+| [Japanese townscape 3D assets](https://x.com/yugiriworks/status/2129520646510248044) | Opus 5.5 | [@yugiriworks](https://x.com/yugiriworks) | 3:11 | — |
 | [Cocktail glass liquid effect scene](https://x.com/ann_nnng/status/2107095740485144817) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:16 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2107095740485144817) |
 | [Playable three.js scene](https://x.com/aokocax/status/2103011071820996673) | Opus 5.5 | [@aokocax](https://x.com/aokocax) | 0:21 | — |
 | [Blueprint turned into a Blender 3D video](https://x.com/Ayu_AI_0912/status/2103021748551872907) | Opus 5.5 | [@Ayu_AI_0912](https://x.com/Ayu_AI_0912) | 0:15 | — |
@@ -224,6 +228,7 @@
 | [Rainy night convenience store miniature scene](https://x.com/NFT_Chen/status/2109420193399357665) | Opus 5.5 | [@NFT_Chen](https://x.com/NFT_Chen) | 1:53 | — |
 | [Result of a wild creative request](https://x.com/Sonecarox/status/2103126446403379220) | Opus 5.5 | [@Sonecarox](https://x.com/Sonecarox) | 3:21 | — |
 | [Three.js generative 3D experience](https://x.com/chetanankola/status/2103008022369099992) | Opus 5.5 | [@chetanankola](https://x.com/chetanankola) | 0:28 | — |
+| [Rigged 3D legionary warrior model](https://x.com/0xKense1/status/2129585502839812117) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:22 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2129585502839812117) |
 | [3D skeleton drawn into pixel side profile](https://x.com/rehan_shei/status/2116450527290736731) | Opus 5.5 | [@rehan_shei](https://x.com/rehan_shei) | 0:49 | — |
 | [Realistic interactive 3D scene](https://x.com/jasteinerman/status/2115852348018798874) | Opus 5.5 | [@jasteinerman](https://x.com/jasteinerman) | 1:04 | — |
 | [90s-style demoscene demo in C/OpenGL](https://x.com/gandamu_ml/status/2102919394775220530) | Opus 5.5 | [@gandamu_ml](https://x.com/gandamu_ml) | 6:23 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102919394775220530) |
@@ -543,6 +548,7 @@
 | [Real-time UE5 VJ visuals excerpt](https://x.com/MasanoriYoshii/status/2108198854017606086) | Opus 5.5 | [@MasanoriYoshii](https://x.com/MasanoriYoshii) | 1:00 | — |
 | [Cyberpunk pixel art animation](https://x.com/L_ARCH_01/status/2103137546662515107) | Opus 5.5 | [@L_ARCH_01](https://x.com/L_ARCH_01) | 1:04 | — |
 | [Rigged 3D shark with swim and bite animations](https://x.com/maxt3chno/status/2113934291818221665) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:27 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2113934291818221665) |
+| [Interactive 3D pixel art magic tome](https://x.com/dmitri_builds/status/2129526974443843638) | Opus 5.5 | [@dmitri_builds](https://x.com/dmitri_builds) | 0:13 | — |
 | [Colorfigures-style coffee machine 3D model](https://x.com/numaausaumon/status/2112220170727080328) | Opus 5.5 | [@numaausaumon](https://x.com/numaausaumon) | 0:53 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112220170727080328) |
 | [Interactive soft-body jelly marlin](https://x.com/vib3coded/status/2115752978946687084) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115752978946687084) |
 | [Pool scene with jelly fish from earlier projects](https://x.com/vib3coded/status/2115912302272618696) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:16 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115912302272618696) |

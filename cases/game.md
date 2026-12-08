@@ -1,6 +1,6 @@
 # Games
 
-512 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+516 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -112,6 +112,7 @@
 | [Opus 5.5 game generation run with full economy loop](https://x.com/theo/status/2102877145399975952) | Opus 5.5 | [@theo](https://x.com/theo) | 1:16 | — |
 | [Dyson Fragment browser game](https://x.com/dummerspast39/status/2112275947634446639) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 1:31 | — |
 | [Logistics strategy game](https://x.com/alexcooldev/status/2106835487365419479) | Opus 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 1:14 | — |
+| [Game-style character select HUD](https://x.com/kokushing/status/2129417870765629444) | Opus 5.5 | [@kokushing](https://x.com/kokushing) | 0:26 | — |
 | [Tesla roadster racing game](https://x.com/0xAidanAi/status/2112306978567672030) | Opus 5.5 | [@0xAidanAi](https://x.com/0xAidanAi) | 0:42 | — |
 | [Browser multiplayer Tesla Roadster game](https://x.com/aymericrabot/status/2111519266898169925) | Opus 5.5 | [@aymericrabot](https://x.com/aymericrabot) | 1:03 | — |
 | [Playable game built with Blender and Unreal](https://x.com/dhruvalgolakiya/status/2115106296794104086) | Opus 5.5 | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | 1:22 | — |
@@ -262,6 +263,7 @@
 | [Cozy game prototype 'Lantern Hallow'](https://x.com/notjazii/status/2109957002822889591) | Opus 5.5 | [@notjazii](https://x.com/notjazii) | 0:42 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109957002822889591) |
 | [Pod racer game with graphics and sound](https://x.com/Aurelien_Gz/status/2103195122422755563) | Opus 5.5 | [@Aurelien_Gz](https://x.com/Aurelien_Gz) | 0:33 | — |
 | [Browser-based PvP MMORPG early prototype](https://x.com/mbkcry_burak/status/2127033628215390447) | Opus 5.5 | [@mbkcry_burak](https://x.com/mbkcry_burak) | 2:43 | — |
+| [Drivable bathtub buggy game prototype](https://x.com/Stefan_3D_AI/status/2129510365717565648) | Opus 5.5 | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | 1:24 | — |
 | [Game-like warehouse management software](https://x.com/ai_ba_reza/status/2106623136548720897) | Opus 5.5 | [@ai_ba_reza](https://x.com/ai_ba_reza) | 1:12 | — |
 | [3D kart racing game with real-world tracks](https://x.com/KenLin1985/status/2103866807954399530) | Opus 5.5 | [@KenLin1985](https://x.com/KenLin1985) | 2:57 | — |
 | [Trailer Park Warfare browser shooter game](https://x.com/KaladinOG/status/2112624828767154621) | Opus 5.5 | [@KaladinOG](https://x.com/KaladinOG) | 0:52 | — |
@@ -322,6 +324,7 @@
 | [Zero-gravity movement shooter](https://x.com/0xPBIT/status/2106048668826546247) | Opus 5.5 | [@0xPBIT](https://x.com/0xPBIT) | 1:28 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106048668826546247) |
 | [Original Three.js Game Built in 24 Hours](https://x.com/midn1ghtexigent/status/2118836711480508631) | Opus 5.5 | [@midn1ghtexigent](https://x.com/midn1ghtexigent) | 0:30 | — |
 | [Realistic snow scene game build](https://x.com/jumperz/status/2102486361068425247) | Opus 5.5 | [@jumperz](https://x.com/jumperz) | 2:01 | — |
+| [Dark fantasy action RPG in Unreal Engine](https://x.com/rewind02/status/2129601515723665806) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 2:20 | — |
 | [Mixed reality layer for GTA V](https://x.com/stspanho/status/2117381588694757863) | Opus 5.5 | [@stspanho](https://x.com/stspanho) | 1:29 | — |
 | [Card game direction redesign for a Steam festival](https://x.com/ShadeLurk/status/2102626930977870238) | Opus 5.5 | [@ShadeLurk](https://x.com/ShadeLurk) | 0:31 | — |
 | [Real-world business tycoon game](https://x.com/alexcooldev/status/2114379700802076753) | Opus 5.5 / Sonnet 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 4:11 | — |
@@ -453,6 +456,7 @@
 | [Space civilization browser game](https://x.com/konstantinsaifo/status/2105261985235444072) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 1:01 | — |
 | [Roblox game prototype](https://x.com/JohnKlerAI/status/2118888042115277111) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:07 | — |
 | [Procedural mountain flight simulator](https://x.com/cyrilXBT/status/2103737605510836371) | Opus 5.5 | [@cyrilXBT](https://x.com/cyrilXBT) | 0:15 | — |
+| [3D game creature animations and movement mechanics](https://x.com/QORPOworld/status/2129594049451508207) | Opus 5.5 | [@QORPOworld](https://x.com/QORPOworld) | 0:41 | — |
 | [Multiplayer seaside town game with NPCs](https://x.com/chongdashu/status/2108195439606681975) | Haiku 5.5 | [@chongdashu](https://x.com/chongdashu) | 0:42 | — |
 | [Game battle screen in development](https://x.com/FRIENDS73539897/status/2103675800277106751) | Opus 5.5 | [@FRIENDS73539897](https://x.com/FRIENDS73539897) | 0:42 | — |
 | [Roblox model rigging and animation test](https://x.com/BlackJackieRBLX/status/2111556784418599403) | Opus 5.5 | [@BlackJackieRBLX](https://x.com/BlackJackieRBLX) | 0:28 | — |

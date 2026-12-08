@@ -1,6 +1,6 @@
 # 科普讲解
 
-共 257 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 258 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -190,6 +190,7 @@
 | [3Blue1Brown 风格的注意力机制讲解](https://x.com/Michaelzsguo/status/2103433947040415996) | Opus 5.5 | [@Michaelzsguo](https://x.com/Michaelzsguo) | 4:40 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103433947040415996) |
 | [鸟类是现存恐龙的3D互动课本](https://x.com/techartist_/status/2115846417873039593) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:22 | — |
 | [Gemini语音合成选项讲解视频](https://x.com/seiiiiiiiiiiru/status/2103590369816375359) | Opus 5.5 | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) | 0:30 | — |
+| [挡风玻璃雨滴运动分析](https://x.com/kagakusuru_sora/status/2129410043653296611) | Opus 5.5 | [@kagakusuru_sora](https://x.com/kagakusuru_sora) | 1:01 | — |
 | [基于3D心脏的十二导联心电图互动图谱](https://x.com/therealRYC/status/2115898852704456739) | Opus 5.5 | [@therealRYC](https://x.com/therealRYC) | 0:49 | — |
 | [罗马帝国纪录片](https://x.com/tkz_aiart/status/2105983802367688910) | Opus 5.5 | [@tkz_aiart](https://x.com/tkz_aiart) | 2:16 | — |
 | [扁平矢量风小狗逐周成长科普动画](https://x.com/TAYL7N/status/2127811870211887612) | Opus 5.5 | [@TAYL7N](https://x.com/TAYL7N) | 2:47 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2127811870211887612) |

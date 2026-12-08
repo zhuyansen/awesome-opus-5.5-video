@@ -1,6 +1,6 @@
 # 角色故事
 
-共 285 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 286 个作品，其中 65 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -91,6 +91,7 @@
 | [在飞机上使用无线网络的水獭](https://x.com/emollick/status/2112656453685367004) | Opus 5.5 | [@emollick](https://x.com/emollick) | 1:50 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112656453685367004) |
 | [令人动容的短片测试片段](https://x.com/RileyRalmuto/status/2102679018206052828) | Opus 5.5 | [@RileyRalmuto](https://x.com/RileyRalmuto) | 0:16 | — |
 | [p(Bloom）加长版音乐视频](https://x.com/PuppyPriestess/status/2105116325794488736) | Opus 5.5 | [@PuppyPriestess](https://x.com/PuppyPriestess) | 3:15 | — |
+| [代码重制的电视剧经典场景](https://x.com/AIMevzulari/status/2129670109677437295) | Opus 5.5 | [@AIMevzulari](https://x.com/AIMevzulari) | 1:34 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2129670109677437295) |
 | [指环王故事动画](https://x.com/kevin_t_ngo/status/2110385144846840172) | Opus 5.5 / Haiku 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 2:16 | — |
 | [带音效配乐的长篇AI视频](https://x.com/dhruvalgolakiya/status/2102733714845491558) | Opus 5.5 | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | 2:04 | — |
 | [复仇者联盟风格电影短片](https://x.com/Xanderwow_A/status/2113345392238903325) | Opus 5.5 | [@Xanderwow_A](https://x.com/Xanderwow_A) | 2:53 | — |

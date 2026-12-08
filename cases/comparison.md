@@ -1,6 +1,6 @@
 # Model comparisons
 
-684 works, 216 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+686 works, 218 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -255,6 +255,7 @@
 | [GPT vs Sonnet launch film comparison](https://x.com/QwintyM/status/2105314602322174143) | Sonnet 5.5 | [@QwintyM](https://x.com/QwintyM) | 1:00 | — |
 | [City-building comparison in Cities: Skylines](https://x.com/radshaan/status/2126737836208693490) | Opus 5.5 | [@radshaan](https://x.com/radshaan) | 0:37 | — |
 | [Kimi and Opus scene comparison](https://x.com/nicos_ai/status/2114063235083358330) | Opus 5.5 | [@nicos_ai](https://x.com/nicos_ai) | 0:25 | — |
+| [Walking horse drawing comparison](https://x.com/TsenJonathan/status/2129606578433409247) | Opus 5.5 | [@TsenJonathan](https://x.com/TsenJonathan) | 0:30 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2129606578433409247) |
 | [Four-model 3D rocket launch comparison](https://x.com/higgsfield_ai/status/2102565251883606206) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:17 | — |
 | [Mickey Mouse 3D recreation, two models compared](https://x.com/luckeyfaraday/status/2115459494163402987) | Opus 5.5 | [@luckeyfaraday](https://x.com/luckeyfaraday) | 0:12 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115459494163402987) |
 | [Ember Vale 3D open-world action RPG](https://x.com/noclipepe/status/2117222592536789149) | Opus 5.5 / Fable 5.5 (preview) | [@noclipepe](https://x.com/noclipepe) | 0:48 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117222592536789149) |
@@ -557,6 +558,7 @@
 | [Lighthouse scene built by three models](https://x.com/EnvolDev/status/2114037839281508431) | Opus 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
 | [Jelly Garden 3D model comparison](https://x.com/marcthecreatorr/status/2110057849653002459) | Opus 5.5 | [@marcthecreatorr](https://x.com/marcthecreatorr) | 0:42 | — |
 | [Pelican driving roadster model comparison](https://x.com/noclipepe/status/2112534811466223703) | Opus 5.5 / Haiku 5.5 | [@noclipepe](https://x.com/noclipepe) | 0:24 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112534811466223703) |
+| [Rainy ramen alley 3D splatting comparison](https://x.com/teddyaisi/status/2129454770297688133) | Opus 5.5 | [@teddyaisi](https://x.com/teddyaisi) | 0:20 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2129454770297688133) |
 | [Haunted house website comparison](https://x.com/keydol123/status/2116556350130163783) | Opus 5.5 | [@keydol123](https://x.com/keydol123) | 0:24 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2116556350130163783) |
 | [Same prompt across four models](https://x.com/heliocosta/status/2113737965704990914) | Opus 5.5 | [@heliocosta](https://x.com/heliocosta) | 0:15 | — |
 | [Minecraft house and llama build comparison](https://x.com/nik_akki/status/2110807768550764628) | Opus 5.5 | [@nik_akki](https://x.com/nik_akki) | 0:19 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110807768550764628) |

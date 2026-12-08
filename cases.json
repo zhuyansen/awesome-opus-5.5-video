@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-07T12:48:01.531Z",
- "updated_at": "2026-12-07T12:48:01.531Z",
+ "stats_checked_at": "2026-12-08T01:17:15.261Z",
+ "updated_at": "2026-12-08T01:17:15.261Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -9108,6 +9108,36 @@
    "resources": []
   },
   {
+   "id": "2129582921811918914",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "单次提示生成的复杂3D世界演示",
+    "en": "One-shot interactive 3D world demo"
+   },
+   "creator": {
+    "handle": "RezAIT00",
+    "name": "Rez"
+   },
+   "original_post_url": "https://x.com/RezAIT00/status/2129582921811918914",
+   "posted_at": "2026-12-06T14:25:08.000Z",
+   "language": "en",
+   "duration_seconds": 100,
+   "views": 207078,
+   "likes": 3300,
+   "bookmarks": 1463,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129582819940655104/img/zKkzjQ7GFVJkUDLU.jpg",
+   "tools_reported": [
+    "Opus"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2102681647720395115",
    "models": [
     "opus-5.5"
@@ -13543,6 +13573,38 @@
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128262127496659153"
    },
    "resources": []
+  },
+  {
+   "id": "2129648692613234759",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "八音盒滚筒上的奏乐城市",
+    "en": "Music box cylinder city playing waltz"
+   },
+   "creator": {
+    "handle": "RezAIT00",
+    "name": "Rez"
+   },
+   "original_post_url": "https://x.com/RezAIT00/status/2129648692613234759",
+   "posted_at": "2026-12-06T18:46:29.000Z",
+   "language": "en",
+   "duration_seconds": 45,
+   "views": 143708,
+   "likes": 1908,
+   "bookmarks": 849,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129648531698749440/img/GGzcsHnnfC5H7VzZ.jpg",
+   "tools_reported": [
+    "Opus"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": [
+    "https://github.com/RezAIT00/agent-demos/tree/main/prompts/music-box-city"
+   ]
   },
   {
    "id": "2102948414824812739",
@@ -18698,6 +18760,43 @@
    "resources": []
   },
   {
+   "id": "2129417870765629444",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "手游风格角色选择界面与HUD",
+    "en": "Game-style character select HUD"
+   },
+   "creator": {
+    "handle": "kokushing",
+    "name": "黒神(kokushin)"
+   },
+   "original_post_url": "https://x.com/kokushing/status/2129417870765629444",
+   "posted_at": "2026-12-06T03:29:17.000Z",
+   "language": "ja",
+   "duration_seconds": 26,
+   "views": 104636,
+   "likes": 2376,
+   "bookmarks": 1668,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129417545648361472/img/cXqKq0tGjLD-CLIL.jpg",
+   "tools_reported": [
+    "Tripo",
+    "Charakuru",
+    "Claude Code",
+    "Codex CLI",
+    "GPT-Images 2.5",
+    "Blender",
+    "Three.js",
+    "three-vrm"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103489466841362886",
    "models": [
     "opus-5.5"
@@ -18749,6 +18848,37 @@
    "views_checked_at": "2026-12-07T12:48:01.531Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2103493001955663872/img/D4A46xTCQnkjKUhi.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129550074829001054",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "Blender与Unity协作生成的3D场景",
+    "en": "3D scene built with Blender and Unity"
+   },
+   "creator": {
+    "handle": "rewind02",
+    "name": "rewind"
+   },
+   "original_post_url": "https://x.com/rewind02/status/2129550074829001054",
+   "posted_at": "2026-12-06T12:14:37.000Z",
+   "language": "en",
+   "duration_seconds": 9,
+   "views": 104203,
+   "likes": 1258,
+   "bookmarks": 1260,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129550041756971008/img/dP4p-qxHCcrNyuXn.jpg",
+   "tools_reported": [
+    "Blender",
+    "Unity"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -19500,6 +19630,34 @@
     "PostgreSQL"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129510962940072293",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "Vox风格动效动画",
+    "en": "Vox-style motion graphics animation"
+   },
+   "creator": {
+    "handle": "treyscalez",
+    "name": "trey"
+   },
+   "original_post_url": "https://x.com/treyscalez/status/2129510962940072293",
+   "posted_at": "2026-12-06T09:39:12.000Z",
+   "language": "en",
+   "duration_seconds": 32,
+   "views": 100951,
+   "likes": 1251,
+   "bookmarks": 2004,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129510742386782210/img/snASHqzKgzzYCmKR.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -31078,6 +31236,42 @@
    "resources": []
   },
   {
+   "id": "2129670109677437295",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "代码重制的电视剧经典场景",
+    "en": "Code-recreated TV drama scene"
+   },
+   "creator": {
+    "handle": "AIMevzulari",
+    "name": "Eray’la Yapay Zeka"
+   },
+   "original_post_url": "https://x.com/AIMevzulari/status/2129670109677437295",
+   "posted_at": "2026-12-06T20:11:36.000Z",
+   "language": "tr",
+   "duration_seconds": 94,
+   "views": 59508,
+   "likes": 223,
+   "bookmarks": 199,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129669170732118016/img/xMPKOuwL06POSlIn.jpg",
+   "tools_reported": [
+    "Canvas 2D"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/AIMevzulari/status/2129670109677437295",
+    "length": 81,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2129670109677437295"
+   },
+   "resources": []
+  },
+  {
    "id": "2125548561890771349",
    "models": [
     "opus-5.5"
@@ -35862,6 +36056,44 @@
    "resources": []
   },
   {
+   "id": "2129606578433409247",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "模型绘制行走马匹效果对比",
+    "en": "Walking horse drawing comparison"
+   },
+   "creator": {
+    "handle": "TsenJonathan",
+    "name": "Jonathan Tsen"
+   },
+   "original_post_url": "https://x.com/TsenJonathan/status/2129606578433409247",
+   "posted_at": "2026-12-06T15:59:09.000Z",
+   "language": "pt",
+   "duration_seconds": 30,
+   "views": 49875,
+   "likes": 171,
+   "bookmarks": 59,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129605343390912512/img/_7FVqpXeG6eCGjkO.jpg",
+   "tools_reported": [
+    "Qwen 4",
+    "Qwen 4 Uncensored",
+    "Qwen 3.6"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "author_reply",
+    "source_url": "https://x.com/TsenJonathan/status/2129606584930082902",
+    "length": 92,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2129606578433409247"
+   },
+   "resources": []
+  },
+  {
    "id": "2103545533474206118",
    "models": [
     "opus-5.5"
@@ -35993,6 +36225,36 @@
     "length": 27,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115459494163402987"
    },
+   "resources": []
+  },
+  {
+   "id": "2129520646510248044",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "日本街景3D资产生成",
+    "en": "Japanese townscape 3D assets"
+   },
+   "creator": {
+    "handle": "yugiriworks",
+    "name": "UKIUKI｜個人ゲーム開発"
+   },
+   "original_post_url": "https://x.com/yugiriworks/status/2129520646510248044",
+   "posted_at": "2026-12-06T10:17:41.000Z",
+   "language": "ja",
+   "duration_seconds": 191,
+   "views": 49711,
+   "likes": 667,
+   "bookmarks": 396,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129519875496525825/img/92ls1U49LA8OVUzx.jpg",
+   "tools_reported": [
+    "Astra 6.2"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -41829,6 +42091,45 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129585502839812117",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "骨骼绑定三维罗马军团战士",
+    "en": "Rigged 3D legionary warrior model"
+   },
+   "creator": {
+    "handle": "0xKense1",
+    "name": "Kensei"
+   },
+   "original_post_url": "https://x.com/0xKense1/status/2129585502839812117",
+   "posted_at": "2026-12-06T14:35:24.000Z",
+   "language": "en",
+   "duration_seconds": 22,
+   "views": 40396,
+   "likes": 588,
+   "bookmarks": 1041,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129585194302660608/img/4eZlee70KD64JDh-.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Blender",
+    "Tripo H3.5",
+    "Mixamo"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/0xKense1/status/2129585647304200256",
+    "length": 2768,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2129585502839812117"
+   },
    "resources": []
   },
   {
@@ -49273,6 +49574,43 @@
     "Three.js"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129510365717565648",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "可驾驶浴缸越野车游戏原型",
+    "en": "Drivable bathtub buggy game prototype"
+   },
+   "creator": {
+    "handle": "Stefan_3D_AI",
+    "name": "Stefan 3D AI"
+   },
+   "original_post_url": "https://x.com/Stefan_3D_AI/status/2129510365717565648",
+   "posted_at": "2026-12-06T09:36:50.000Z",
+   "language": "en",
+   "duration_seconds": 84,
+   "views": 30965,
+   "likes": 750,
+   "bookmarks": 451,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129509662349479936/img/3hPMFAjLaAXP8V7U.jpg",
+   "tools_reported": [
+    "Hermes Agent",
+    "Claude Fable 5.2",
+    "Meshy T3",
+    "GPT Image 2.5",
+    "Blender",
+    "Unity 6",
+    "Nano Banana Pro",
+    "Higgsfield"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -62998,6 +63336,41 @@
    "resources": []
   },
   {
+   "id": "2129601515723665806",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "虚幻引擎暗黑奇幻动作RPG游戏",
+    "en": "Dark fantasy action RPG in Unreal Engine"
+   },
+   "creator": {
+    "handle": "rewind02",
+    "name": "rewind"
+   },
+   "original_post_url": "https://x.com/rewind02/status/2129601515723665806",
+   "posted_at": "2026-12-06T15:39:02.000Z",
+   "language": "en",
+   "duration_seconds": 140,
+   "views": 20764,
+   "likes": 265,
+   "bookmarks": 301,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129601380230787072/img/irRxVyAgVnxYu5xc.jpg",
+   "tools_reported": [
+    "Unreal Engine 5.8",
+    "GPT-6.2 Astra",
+    "Astra Image Gen",
+    "Tripo",
+    "Blender",
+    "MetaHuman"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2112542223862780143",
    "models": [
     "opus-5.5"
@@ -63342,6 +63715,41 @@
     "Claude Code"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129623487350521893",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "多智能体协作视频制作",
+    "en": "Multi-agent video production workflow"
+   },
+   "creator": {
+    "handle": "canghe",
+    "name": "苍何"
+   },
+   "original_post_url": "https://x.com/canghe/status/2129623487350521893",
+   "posted_at": "2026-12-06T17:06:20.000Z",
+   "language": "zh",
+   "duration_seconds": 191,
+   "views": 20541,
+   "likes": 167,
+   "bookmarks": 186,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129622391672410112/img/WG9n7rliKO4Mwt0R.jpg",
+   "tools_reported": [
+    "Orca",
+    "Codex",
+    "Antigravity",
+    "Gemini 4 Neno",
+    "GPT-6.2 Astra",
+    "DeepSeek"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -69832,6 +70240,34 @@
    "resources": []
   },
   {
+   "id": "2129410043653296611",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "挡风玻璃雨滴运动分析",
+    "en": "Windshield raindrop motion analysis"
+   },
+   "creator": {
+    "handle": "kagakusuru_sora",
+    "name": "小林 悠介｜科学する空・NEXUS物理"
+   },
+   "original_post_url": "https://x.com/kagakusuru_sora/status/2129410043653296611",
+   "posted_at": "2026-12-06T02:58:11.000Z",
+   "language": "ja",
+   "duration_seconds": 61,
+   "views": 17239,
+   "likes": 239,
+   "bookmarks": 73,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129409998665166848/img/KbKP1u0jHu3j_Hgu.jpg",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103767411870535868",
    "models": [
     "opus-5.5"
@@ -76228,6 +76664,44 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129454770297688133",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "雨夜拉面巷3D高斯泼溅对比",
+    "en": "Rainy ramen alley 3D splatting comparison"
+   },
+   "creator": {
+    "handle": "teddyaisi",
+    "name": "Teddy"
+   },
+   "original_post_url": "https://x.com/teddyaisi/status/2129454770297688133",
+   "posted_at": "2026-12-06T05:55:55.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 14158,
+   "likes": 327,
+   "bookmarks": 268,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129454542320521216/img/PLFfunVdRleOoNJn.jpg",
+   "tools_reported": [
+    "Gemini 4 Neon",
+    "Gemini 4 Carbon",
+    "GPT-6.2-Astra"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "post",
+    "source_url": "https://x.com/teddyaisi/status/2129454770297688133",
+    "length": 163,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2129454770297688133"
+   },
    "resources": []
   },
   {
@@ -86106,6 +86580,43 @@
    "resources": []
   },
   {
+   "id": "2129576048408903885",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "程序化3D球雨动态制作流程",
+    "en": "Procedural 3D ball rain motion workflow"
+   },
+   "creator": {
+    "handle": "plusxbt",
+    "name": "plus"
+   },
+   "original_post_url": "https://x.com/plusxbt/status/2129576048408903885",
+   "posted_at": "2026-12-06T13:57:50.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 10817,
+   "likes": 177,
+   "bookmarks": 222,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129575778153095168/img/Hlw2suPSu4pkIWCh.jpg",
+   "tools_reported": [
+    "Remotion",
+    "Anime.js",
+    "Tween.js",
+    "maath",
+    "SVGO",
+    "Three.js",
+    "WebGLStudio",
+    "Assimp"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2112519702987854162",
    "models": [
     "opus-5.5"
@@ -90165,6 +90676,34 @@
     "Roblox"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129594049451508207",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "游戏角色三维动画与移动机制",
+    "en": "3D game creature animations and movement mechanics"
+   },
+   "creator": {
+    "handle": "QORPOworld",
+    "name": "QORPO WORLD"
+   },
+   "original_post_url": "https://x.com/QORPOworld/status/2129594049451508207",
+   "posted_at": "2026-12-06T15:09:21.000Z",
+   "language": "en",
+   "duration_seconds": 41,
+   "views": 9311,
+   "likes": 176,
+   "bookmarks": 122,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129593988994785280/img/rjUOXWqRsSg3vuGF.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -96693,6 +97232,36 @@
    "resources": []
   },
   {
+   "id": "2129526974443843638",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "像素风三维魔法书动画与编辑器",
+    "en": "Interactive 3D pixel art magic tome"
+   },
+   "creator": {
+    "handle": "dmitri_builds",
+    "name": "Dmitri"
+   },
+   "original_post_url": "https://x.com/dmitri_builds/status/2129526974443843638",
+   "posted_at": "2026-12-06T10:42:50.000Z",
+   "language": "en",
+   "duration_seconds": 13,
+   "views": 7170,
+   "likes": 181,
+   "bookmarks": 129,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129526925508984833/img/B-IZEoKn_A0WdShm.jpg",
+   "tools_reported": [
+    "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2112220170727080328",
    "models": [
     "opus-5.5"
@@ -97489,6 +98058,34 @@
     "length": 19,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103481769999876528"
    },
+   "resources": []
+  },
+  {
+   "id": "2129516699527340273",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "单提示词视觉效果展示",
+    "en": "Single-prompt visual demo"
+   },
+   "creator": {
+    "handle": "alexroyhe",
+    "name": "Alex roy"
+   },
+   "original_post_url": "https://x.com/alexroyhe/status/2129516699527340273",
+   "posted_at": "2026-12-06T10:02:00.000Z",
+   "language": "en",
+   "duration_seconds": 6,
+   "views": 6855,
+   "likes": 102,
+   "bookmarks": 100,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129439964110954496/img/CtYEJo4GYoMjo6Ws.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -99238,6 +99835,38 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2103746493522059264/img/OpO8wWNerotJlr0L.jpg",
    "tools_reported": [],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129646180049338529",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "物理建模传统和乐器演奏",
+    "en": "Physics-modeled traditional Japanese instruments"
+   },
+   "creator": {
+    "handle": "BaronPotato",
+    "name": "イモ男爵"
+   },
+   "original_post_url": "https://x.com/BaronPotato/status/2129646180049338529",
+   "posted_at": "2026-12-06T18:36:30.000Z",
+   "language": "ja",
+   "duration_seconds": 95,
+   "views": 5922,
+   "likes": 157,
+   "bookmarks": 79,
+   "views_checked_at": "2026-12-08T01:17:15.261Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129643575352975360/img/5whhgn_yppvmTWRF.jpg",
+   "tools_reported": [
+    "Astra",
+    "Neon",
+    "Qwen4"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },

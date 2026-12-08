@@ -1,6 +1,6 @@
 # Motion graphics & UI
 
-390 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+392 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -84,6 +84,7 @@
 | [Reusable prompt template for a product motion video](https://x.com/ann_nnng/status/2103723183899852885) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:15 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103723183899852885) |
 | [Video generated from single prompt](https://x.com/bitfish/status/2103647787795824856) | Opus 5.5 | [@bitfish](https://x.com/bitfish) | 2:55 | — |
 | [301 recreated viral video effects](https://x.com/yihui_indie/status/2104122905961595267) | Opus 5.5 | [@yihui_indie](https://x.com/yihui_indie) | 13:39 | — |
+| [Vox-style motion graphics animation](https://x.com/treyscalez/status/2129510962940072293) | Opus 5.5 | [@treyscalez](https://x.com/treyscalez) | 0:32 | — |
 | [Motion graphics video](https://x.com/pratyushrungta/status/2104525735713206557) | Opus 5.5 | [@pratyushrungta](https://x.com/pratyushrungta) | 3:30 | — |
 | [Anatomy reveal motion design skill demo](https://x.com/0xMovez/status/2110735931401457935) | Opus 5.5 | [@0xMovez](https://x.com/0xMovez) | 0:12 | — |
 | [Animation Meant to Feel Like AGI](https://x.com/notjazii/status/2117221957104239010) | Fable 5.5 (preview) | [@notjazii](https://x.com/notjazii) | 4:23 | — |
@@ -381,6 +382,7 @@
 | [PayBox logo brand-sting animation](https://x.com/0xValure/status/2103603025579331584) | Opus 5.5 | [@0xValure](https://x.com/0xValure) | 0:10 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103603025579331584) |
 | [Tester's attempt at the viral showreel prompt](https://x.com/codeSTACKr/status/2103656229717328129) | Opus 5.5 | [@codeSTACKr](https://x.com/codeSTACKr) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103656229717328129) |
 | [One-shot motion graphics with original music](https://x.com/DentalAkimoto/status/2103417432757166200) | Opus 5.5 | [@DentalAkimoto](https://x.com/DentalAkimoto) | 0:15 | — |
+| [Single-prompt visual demo](https://x.com/alexroyhe/status/2129516699527340273) | Opus 5.5 | [@alexroyhe](https://x.com/alexroyhe) | 0:06 | — |
 | [Motion showreel from the Japanese version of the viral prompt](https://x.com/MatoToushi/status/2103484692997804334) | Opus 5.5 | [@MatoToushi](https://x.com/MatoToushi) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103484692997804334) |
 | [Bakumatsu-era first-person shooter video](https://x.com/CHIBIKURO_QnQ/status/2119399349511934269) | Opus 5.5 | [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ) | 0:30 | — |
 | [Watercolor fall animation](https://x.com/ishuagra02/status/2106000055706784118) | Fable 5.5 (preview) | [@ishuagra02](https://x.com/ishuagra02) | 0:25 | — |

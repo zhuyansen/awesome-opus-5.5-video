@@ -1,6 +1,6 @@
 # Explainers & education
 
-257 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+258 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -190,6 +190,7 @@
 | [3Blue1Brown-style explainer of the attention mechanism](https://x.com/Michaelzsguo/status/2103433947040415996) | Opus 5.5 | [@Michaelzsguo](https://x.com/Michaelzsguo) | 4:40 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103433947040415996) |
 | [3D book on birds as living dinosaurs](https://x.com/techartist_/status/2115846417873039593) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:22 | — |
 | [Explainer video comparing Gemini TTS options](https://x.com/seiiiiiiiiiiru/status/2103590369816375359) | Opus 5.5 | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) | 0:30 | — |
+| [Windshield raindrop motion analysis](https://x.com/kagakusuru_sora/status/2129410043653296611) | Opus 5.5 | [@kagakusuru_sora](https://x.com/kagakusuru_sora) | 1:01 | — |
 | [Interactive 12-lead EKG atlas with 3D heart](https://x.com/therealRYC/status/2115898852704456739) | Opus 5.5 | [@therealRYC](https://x.com/therealRYC) | 0:49 | — |
 | [Roman Empire Documentary](https://x.com/tkz_aiart/status/2105983802367688910) | Opus 5.5 | [@tkz_aiart](https://x.com/tkz_aiart) | 2:16 | — |
 | [Flat-vector puppy-by-week explainer animation](https://x.com/TAYL7N/status/2127811870211887612) | Opus 5.5 | [@TAYL7N](https://x.com/TAYL7N) | 2:47 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2127811870211887612) |

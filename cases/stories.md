@@ -1,6 +1,6 @@
 # Characters & stories
 
-285 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+286 works, 65 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -91,6 +91,7 @@
 | [Otter on a plane using Wi-Fi](https://x.com/emollick/status/2112656453685367004) | Opus 5.5 | [@emollick](https://x.com/emollick) | 1:50 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112656453685367004) |
 | [Emotional short film test clip](https://x.com/RileyRalmuto/status/2102679018206052828) | Opus 5.5 | [@RileyRalmuto](https://x.com/RileyRalmuto) | 0:16 | — |
 | [p(Bloom) extended music video](https://x.com/PuppyPriestess/status/2105116325794488736) | Opus 5.5 | [@PuppyPriestess](https://x.com/PuppyPriestess) | 3:15 | — |
+| [Code-recreated TV drama scene](https://x.com/AIMevzulari/status/2129670109677437295) | Opus 5.5 | [@AIMevzulari](https://x.com/AIMevzulari) | 1:34 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2129670109677437295) |
 | [The One Ring story animation](https://x.com/kevin_t_ngo/status/2110385144846840172) | Opus 5.5 / Haiku 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 2:16 | — |
 | [Long-form AI video with audio and sound](https://x.com/dhruvalgolakiya/status/2102733714845491558) | Opus 5.5 | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | 2:04 | — |
 | [Avengers-inspired cinematic video](https://x.com/Xanderwow_A/status/2113345392238903325) | Opus 5.5 | [@Xanderwow_A](https://x.com/Xanderwow_A) | 2:53 | — |
