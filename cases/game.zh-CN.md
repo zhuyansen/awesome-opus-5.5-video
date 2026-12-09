@@ -1,6 +1,6 @@
 # 游戏
 
-共 516 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 520 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -47,6 +47,7 @@
 | [《铁甲飞龙》重制演示](https://x.com/yasei_no_otoko/status/2103868553242058933) | Opus 5.5 | [@yasei_no_otoko](https://x.com/yasei_no_otoko) | 2:47 | — |
 | [青蛙国王浏览器模拟器](https://x.com/Belbizaz/status/2115878504067915826) | Opus 5.5 | [@Belbizaz](https://x.com/Belbizaz) | 0:34 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2115878504067915826) |
 | [电车难题游戏](https://x.com/soyukke_game/status/2102899404336493045) | Opus 5.5 | [@soyukke_game](https://x.com/soyukke_game) | 0:19 | — |
+| [多人开放世界点灯游戏](https://x.com/IndieRoom_/status/2129838676645740616) | Opus 5.5 | [@IndieRoom_](https://x.com/IndieRoom_) | 1:19 | — |
 | [AI通过截图自我修正游戏画面](https://x.com/prasenx/status/2107451914954911838) | Opus 5.5 | [@prasenx](https://x.com/prasenx) | 5:20 | — |
 | [孤岛惊魂3克隆游戏（优化版）](https://x.com/maxt3chno/status/2103960867327115462) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 2:08 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103960867327115462) |
 | [AI 制作的塔防游戏预告片](https://x.com/remoteugur/status/2116660949042045216) | Opus 5.5 | [@remoteugur](https://x.com/remoteugur) | 1:00 | — |
@@ -54,6 +55,7 @@
 | [无尽射击手机游戏](https://x.com/Andrew_Blumson/status/2103861788987068922) | Opus 5.5 | [@Andrew_Blumson](https://x.com/Andrew_Blumson) | 2:06 | — |
 | [《鸣潮》Roblox 移植版](https://x.com/phantomloxx/status/2116250433177939990) | Opus 5.5 | [@phantomloxx](https://x.com/phantomloxx) | 3:38 | — |
 | [用Opus 5.5制作的类Flappy Bird游戏](https://x.com/errenozgur/status/2112454816316158084) | Opus 5.5 | [@errenozgur](https://x.com/errenozgur) | 0:36 | — |
+| [24小时开发的原创3D游戏](https://x.com/Grrted/status/2129956932014219695) | Opus 5.5 | [@Grrted](https://x.com/Grrted) | 0:39 | — |
 | [无限自我演化的后室游戏](https://x.com/apekshik/status/2118847014071120179) | Opus 5.5 | [@apekshik](https://x.com/apekshik) | 1:40 | — |
 | [雨夜便利店游戏](https://x.com/NFT_Chen/status/2109034305968336929) | Opus 5.5 | [@NFT_Chen](https://x.com/NFT_Chen) | 0:47 | — |
 | [Unreal引擎游戏世界搭建](https://x.com/xikhar/status/2111290504491258080) | Opus 5.5 | [@xikhar](https://x.com/xikhar) | 1:36 | — |
@@ -301,6 +303,7 @@
 | [商业大亨游戏扩展](https://x.com/alexcooldev/status/2113708852147638345) | Opus 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 1:34 | — |
 | [写实废港第一人称射击游戏](https://x.com/samamiku4/status/2114303409449021452) | Opus 5.5 | [@samamiku4](https://x.com/samamiku4) | 1:00 | — |
 | [AI制作的三维游戏概念](https://x.com/techartist_/status/2112265555780771886) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:28 | — |
+| [霓虹城市回合制战术游戏](https://x.com/rewind02/status/2129968541616980022) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 1:33 | — |
 | [3D像素风室内排球游戏](https://x.com/vib3coded/status/2117367865632227543) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2117367865632227543) |
 | [拍打暴走马屁股小游戏](https://x.com/zenbuaini/status/2105261845963817140) | Sonnet 5.5 | [@zenbuaini](https://x.com/zenbuaini) | 0:22 | — |
 | [无限程序化生成的探索世界](https://x.com/argofowl/status/2102529695908806728) | Opus 5.5 | [@argofowl](https://x.com/argofowl) | 1:21 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102529695908806728) |
@@ -372,6 +375,7 @@
 | [体素三国无双动作游戏](https://x.com/sciencedegens/status/2103768914551603465) | Opus 5.5 | [@sciencedegens](https://x.com/sciencedegens) | 1:47 | — |
 | [受喷射战士启发的浏览器游戏v3](https://x.com/JaydenDavisNC/status/2103666159916638384) | Opus 5.5 | [@JaydenDavisNC](https://x.com/JaydenDavisNC) | 2:42 | — |
 | [B2B SaaS飞行模拟游戏](https://x.com/donaldjewkes/status/2108267057485898032) | Opus 5.5 | [@donaldjewkes](https://x.com/donaldjewkes) | 0:25 | — |
+| [手绘草图变为可玩游戏](https://x.com/Jakeronthia_/status/2129834022889230550) | Opus 5.5 | [@Jakeronthia_](https://x.com/Jakeronthia_) | 0:47 | — |
 | [浮空岛像素风F1赛车游戏](https://x.com/vib3coded/status/2117913818252644522) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2117913818252644522) |
 | [重放编程会话数据的芯片工厂模拟](https://x.com/anxuanng/status/2116466573846438062) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:25 | — |
 | [像素风格肉鸽小游戏](https://x.com/KanaWorks_AI/status/2103691326088962290) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:36 | — |

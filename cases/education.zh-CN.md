@@ -1,6 +1,6 @@
 # 科普讲解
 
-共 258 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 259 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -259,6 +259,7 @@
 | [为Anthropic科学博客制作的讲解视频](https://x.com/deepwhitman/status/2103562764929389035) | Opus 5.5 | [@deepwhitman](https://x.com/deepwhitman) | 1:39 | — |
 | [浏览器中的3D电子实验台](https://x.com/ruizemanueldev/status/2118183814815994174) | Opus 5.5 | [@ruizemanueldev](https://x.com/ruizemanueldev) | 0:57 | — |
 | [热钱包与冷钱包区别讲解视频](https://x.com/sergitosergito/status/2103835390998388796) | Opus 5.5 | [@sergitosergito](https://x.com/sergitosergito) | 1:36 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103835390998388796) |
+| [人手肌腱与肌肉运动模拟](https://x.com/Ovrento/status/2130047688888684904) | Opus 5.5 | [@Ovrento](https://x.com/Ovrento) | 0:20 | — |
 | [极寒天气电网运行模拟](https://x.com/konstantinsaifo/status/2126937152395325493) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:36 | — |
 | [交互式V8发动机模拟器](https://x.com/elvar_official/status/2119492039255749069) | Opus 5.5 | [@elvar_official](https://x.com/elvar_official) | 0:26 | — |
 | [奈良景点旅行动画指南](https://x.com/CHIBIKURO_QnQ/status/2120848591904489575) | Opus 5.5 | [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ) | 1:39 | — |

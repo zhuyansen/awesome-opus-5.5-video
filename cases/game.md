@@ -1,6 +1,6 @@
 # Games
 
-516 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+520 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -47,6 +47,7 @@
 | [Panzer Dragoon recreation](https://x.com/yasei_no_otoko/status/2103868553242058933) | Opus 5.5 | [@yasei_no_otoko](https://x.com/yasei_no_otoko) | 2:47 | — |
 | [Frog King browser simulator](https://x.com/Belbizaz/status/2115878504067915826) | Opus 5.5 | [@Belbizaz](https://x.com/Belbizaz) | 0:34 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115878504067915826) |
 | [Trolley problem game](https://x.com/soyukke_game/status/2102899404336493045) | Opus 5.5 | [@soyukke_game](https://x.com/soyukke_game) | 0:19 | — |
+| [Multiplayer open-world lamp lighting game](https://x.com/IndieRoom_/status/2129838676645740616) | Opus 5.5 | [@IndieRoom_](https://x.com/IndieRoom_) | 1:19 | — |
 | [AI iteratively fixes its own game via screenshots](https://x.com/prasenx/status/2107451914954911838) | Opus 5.5 | [@prasenx](https://x.com/prasenx) | 5:20 | — |
 | [Far Cry 3 clone game (polished)](https://x.com/maxt3chno/status/2103960867327115462) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 2:08 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103960867327115462) |
 | [AI-built tower defense game trailer](https://x.com/remoteugur/status/2116660949042045216) | Opus 5.5 | [@remoteugur](https://x.com/remoteugur) | 1:00 | — |
@@ -54,6 +55,7 @@
 | [Endless shooter mobile game](https://x.com/Andrew_Blumson/status/2103861788987068922) | Opus 5.5 | [@Andrew_Blumson](https://x.com/Andrew_Blumson) | 2:06 | — |
 | [Wuthering Waves Roblox port](https://x.com/phantomloxx/status/2116250433177939990) | Opus 5.5 | [@phantomloxx](https://x.com/phantomloxx) | 3:38 | — |
 | [Flappy Bird style game built with Opus 5.5](https://x.com/errenozgur/status/2112454816316158084) | Opus 5.5 | [@errenozgur](https://x.com/errenozgur) | 0:36 | — |
+| [Original 3D game made in 24 hours](https://x.com/Grrted/status/2129956932014219695) | Opus 5.5 | [@Grrted](https://x.com/Grrted) | 0:39 | — |
 | [Infinite self-evolving Backrooms game](https://x.com/apekshik/status/2118847014071120179) | Opus 5.5 | [@apekshik](https://x.com/apekshik) | 1:40 | — |
 | [Rainy night convenience store game](https://x.com/NFT_Chen/status/2109034305968336929) | Opus 5.5 | [@NFT_Chen](https://x.com/NFT_Chen) | 0:47 | — |
 | [Unreal Engine game world build](https://x.com/xikhar/status/2111290504491258080) | Opus 5.5 | [@xikhar](https://x.com/xikhar) | 1:36 | — |
@@ -301,6 +303,7 @@
 | [Business tycoon game expansion](https://x.com/alexcooldev/status/2113708852147638345) | Opus 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 1:34 | — |
 | [Photorealistic port FPS game](https://x.com/samamiku4/status/2114303409449021452) | Opus 5.5 | [@samamiku4](https://x.com/samamiku4) | 1:00 | — |
 | [AI-built 3D game concept](https://x.com/techartist_/status/2112265555780771886) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:28 | — |
+| [Neon city turn-based tactics game](https://x.com/rewind02/status/2129968541616980022) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 1:33 | — |
 | [3D pixel-art indoor volleyball game](https://x.com/vib3coded/status/2117367865632227543) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117367865632227543) |
 | [Horse-slapping arcade mini-game](https://x.com/zenbuaini/status/2105261845963817140) | Sonnet 5.5 | [@zenbuaini](https://x.com/zenbuaini) | 0:22 | — |
 | [Endless procedurally generated exploration world](https://x.com/argofowl/status/2102529695908806728) | Opus 5.5 | [@argofowl](https://x.com/argofowl) | 1:21 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102529695908806728) |
@@ -372,6 +375,7 @@
 | [Voxel Three Kingdoms hack-and-slash game](https://x.com/sciencedegens/status/2103768914551603465) | Opus 5.5 | [@sciencedegens](https://x.com/sciencedegens) | 1:47 | — |
 | [Splatoon-inspired browser game v3](https://x.com/JaydenDavisNC/status/2103666159916638384) | Opus 5.5 | [@JaydenDavisNC](https://x.com/JaydenDavisNC) | 2:42 | — |
 | [B2B SaaS flight simulator game](https://x.com/donaldjewkes/status/2108267057485898032) | Opus 5.5 | [@donaldjewkes](https://x.com/donaldjewkes) | 0:25 | — |
+| [Hand-drawn prototype turned playable game](https://x.com/Jakeronthia_/status/2129834022889230550) | Opus 5.5 | [@Jakeronthia_](https://x.com/Jakeronthia_) | 0:47 | — |
 | [Pixel-art Formula 1 game on a floating island](https://x.com/vib3coded/status/2117913818252644522) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117913818252644522) |
 | [Chip fab simulation replaying Claude Code sessions](https://x.com/anxuanng/status/2116466573846438062) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:25 | — |
 | [Pixel-art roguelike mini game](https://x.com/KanaWorks_AI/status/2103691326088962290) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:36 | — |

@@ -1,6 +1,6 @@
 # 动效设计
 
-共 392 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 394 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@
 | [帧复刻质量测试](https://x.com/AQS_kr/status/2103751625932255482) | Opus 5.5 | [@AQS_kr](https://x.com/AQS_kr) | 0:23 | — |
 | [多AI工具舞蹈动效](https://x.com/sankakuten91256/status/2103483923783373039) | Opus 5.5 | [@sankakuten91256](https://x.com/sankakuten91256) | 0:15 | — |
 | [Remotion 渲染的 15 秒动效自荐片](https://x.com/ajith_io/status/2103449416325890146) | Opus 5.5 | [@ajith_io](https://x.com/ajith_io) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103449416325890146) |
+| [杠铃动作分析视频叠加](https://x.com/0xJeyx/status/2129996505377300945) | Opus 5.5 | [@0xJeyx](https://x.com/0xJeyx) | 0:15 | — |
 | [活动宣传短片](https://x.com/tkm_hmng8/status/2105255710531674358) | Opus 5.5 | [@tkm_hmng8](https://x.com/tkm_hmng8) | 0:50 | — |
 | [xhigh 档位生成的动效自荐片](https://x.com/kenn/status/2103337314021937232) | Opus 5.5 | [@kenn](https://x.com/kenn) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103337314021937232) |
 | [像素风巫师施法动画](https://x.com/majidmanzarpour/status/2102476258948927543) | Opus 5.5 | [@majidmanzarpour](https://x.com/majidmanzarpour) | 0:11 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102476258948927543) |
@@ -248,6 +249,7 @@
 | [弹弓式拖放删除文件交互动效](https://x.com/gabriell_lab/status/2126321083116925366) | Opus 5.5 | [@gabriell_lab](https://x.com/gabriell_lab) | 0:20 | — |
 | [动效设计作品](https://x.com/ZAKEditing/status/2128256082925556106) | Opus 5.5 | [@ZAKEditing](https://x.com/ZAKEditing) | 0:17 | — |
 | [用Grot Bot图标集制作的动效视频](https://x.com/Multi_Serio_Ai/status/2105722219892789560) | Opus 5.5 | [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai) | 3:04 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105722219892789560) |
+| [多种视觉风格实验合集](https://x.com/pradeepXkapoor/status/2129881933605908673) | Opus 5.5 | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 0:02 | — |
 | [2.5D视差动画制作演示](https://x.com/higgsfield_ai/status/2103964599737536831) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:11 | — |
 | [人工指导的动效作品](https://x.com/johncodunayo/status/2105283066604454395) | Opus 5.5 | [@johncodunayo](https://x.com/johncodunayo) | 0:08 | — |
 | [AI仿制参考视频（对比呈现）](https://x.com/ailker/status/2103843841442730275) | Opus 5.5 | [@ailker](https://x.com/ailker) | 0:11 | — |

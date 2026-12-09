@@ -1,6 +1,6 @@
 # Explainers & education
 
-258 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+259 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -259,6 +259,7 @@
 | [Explainer video for an Anthropic science blog post](https://x.com/deepwhitman/status/2103562764929389035) | Opus 5.5 | [@deepwhitman](https://x.com/deepwhitman) | 1:39 | — |
 | [Browser-based 3D electronics workbench](https://x.com/ruizemanueldev/status/2118183814815994174) | Opus 5.5 | [@ruizemanueldev](https://x.com/ruizemanueldev) | 0:57 | — |
 | [Hot vs cold crypto wallet explainer](https://x.com/sergitosergito/status/2103835390998388796) | Opus 5.5 | [@sergitosergito](https://x.com/sergitosergito) | 1:36 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103835390998388796) |
+| [Human hand tendon and muscle simulation](https://x.com/Ovrento/status/2130047688888684904) | Opus 5.5 | [@Ovrento](https://x.com/Ovrento) | 0:20 | — |
 | [Cold weather power grid simulation](https://x.com/konstantinsaifo/status/2126937152395325493) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:36 | — |
 | [Interactive V8 engine simulator](https://x.com/elvar_official/status/2119492039255749069) | Opus 5.5 | [@elvar_official](https://x.com/elvar_official) | 0:26 | — |
 | [Animated Nara travel guide](https://x.com/CHIBIKURO_QnQ/status/2120848591904489575) | Opus 5.5 | [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ) | 1:39 | — |

@@ -1,6 +1,6 @@
 # Motion graphics & UI
 
-392 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+394 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@
 | [Frame replication quality test](https://x.com/AQS_kr/status/2103751625932255482) | Opus 5.5 | [@AQS_kr](https://x.com/AQS_kr) | 0:23 | — |
 | [Multi-AI-tool dance motion graphics](https://x.com/sankakuten91256/status/2103483923783373039) | Opus 5.5 | [@sankakuten91256](https://x.com/sankakuten91256) | 0:15 | — |
 | [15-second motion showreel rendered with Remotion](https://x.com/ajith_io/status/2103449416325890146) | Opus 5.5 | [@ajith_io](https://x.com/ajith_io) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103449416325890146) |
+| [Barbell form check video overlay](https://x.com/0xJeyx/status/2129996505377300945) | Opus 5.5 | [@0xJeyx](https://x.com/0xJeyx) | 0:15 | — |
 | [Event promotional short video](https://x.com/tkm_hmng8/status/2105255710531674358) | Opus 5.5 | [@tkm_hmng8](https://x.com/tkm_hmng8) | 0:50 | — |
 | [Motion showreel generated at xhigh effort](https://x.com/kenn/status/2103337314021937232) | Opus 5.5 | [@kenn](https://x.com/kenn) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103337314021937232) |
 | [Animated pixel art wizard casting a spell](https://x.com/majidmanzarpour/status/2102476258948927543) | Opus 5.5 | [@majidmanzarpour](https://x.com/majidmanzarpour) | 0:11 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102476258948927543) |
@@ -248,6 +249,7 @@
 | [Slingshot file deletion UI animation](https://x.com/gabriell_lab/status/2126321083116925366) | Opus 5.5 | [@gabriell_lab](https://x.com/gabriell_lab) | 0:20 | — |
 | [Motion design animation](https://x.com/ZAKEditing/status/2128256082925556106) | Opus 5.5 | [@ZAKEditing](https://x.com/ZAKEditing) | 0:17 | — |
 | [Motion graphic video made from GrotBot icon collection](https://x.com/Multi_Serio_Ai/status/2105722219892789560) | Opus 5.5 | [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai) | 3:04 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105722219892789560) |
+| [Visual style experiments compilation](https://x.com/pradeepXkapoor/status/2129881933605908673) | Opus 5.5 | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 0:02 | — |
 | [2.5D parallax animation technique](https://x.com/higgsfield_ai/status/2103964599737536831) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:11 | — |
 | [Hand-directed motion graphics piece](https://x.com/johncodunayo/status/2105283066604454395) | Opus 5.5 | [@johncodunayo](https://x.com/johncodunayo) | 0:08 | — |
 | [AI recreation of reference video (side-by-side)](https://x.com/ailker/status/2103843841442730275) | Opus 5.5 | [@ailker](https://x.com/ailker) | 0:11 | — |

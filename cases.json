@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-08T01:17:15.261Z",
- "updated_at": "2026-12-08T01:17:15.261Z",
+ "stats_checked_at": "2026-12-09T01:17:20.419Z",
+ "updated_at": "2026-12-09T01:17:20.419Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -2606,6 +2606,41 @@
     "length": 2123,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110131790136401989"
    },
+   "resources": []
+  },
+  {
+   "id": "2129996505377300945",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "杠铃动作分析视频叠加",
+    "en": "Barbell form check video overlay"
+   },
+   "creator": {
+    "handle": "0xJeyx",
+    "name": "Jey"
+   },
+   "original_post_url": "https://x.com/0xJeyx/status/2129996505377300945",
+   "posted_at": "2026-12-07T17:48:34.000Z",
+   "language": "en",
+   "duration_seconds": 15,
+   "views": 632081,
+   "likes": 4614,
+   "bookmarks": 5258,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129581728037511168/img/p-OrUbD_3KticKt1.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Python",
+    "MediaPipe",
+    "OpenCV",
+    "NumPy",
+    "FFmpeg"
+   ],
+   "reference_assets": true,
+   "prompt": null,
    "resources": []
   },
   {
@@ -5631,6 +5666,36 @@
    "resources": []
   },
   {
+   "id": "2129838676645740616",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "多人开放世界点灯游戏",
+    "en": "Multiplayer open-world lamp lighting game"
+   },
+   "creator": {
+    "handle": "IndieRoom_",
+    "name": "IndieRoom"
+   },
+   "original_post_url": "https://x.com/IndieRoom_/status/2129838676645740616",
+   "posted_at": "2026-12-07T07:21:25.000Z",
+   "language": "en",
+   "duration_seconds": 79,
+   "views": 346860,
+   "likes": 349,
+   "bookmarks": 96,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129836342033219584/img/V0lqzwBBt7NJpuXb.jpg",
+   "tools_reported": [
+    "Meshy"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2105822678519001360",
    "models": [
     "fable-5.5"
@@ -6780,6 +6845,40 @@
     "Claude Code"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129956932014219695",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "24小时开发的原创3D游戏",
+    "en": "Original 3D game made in 24 hours"
+   },
+   "creator": {
+    "handle": "Grrted",
+    "name": "Garret"
+   },
+   "original_post_url": "https://x.com/Grrted/status/2129956932014219695",
+   "posted_at": "2026-12-07T15:11:19.000Z",
+   "language": "en",
+   "duration_seconds": 39,
+   "views": 281253,
+   "likes": 18076,
+   "bookmarks": 794,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129576613776134144/img/nfjTm0Lf7R_B7GzS.jpg",
+   "tools_reported": [
+    "Flux 3 Max",
+    "GPT Image",
+    "Tripo",
+    "Blender",
+    "Three.js"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -14205,6 +14304,43 @@
    ],
    "reference_assets": true,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129932613246996714",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "3D赛车场景生成模型对比",
+    "en": "3D racing scene model comparison"
+   },
+   "creator": {
+    "handle": "sjparthi93",
+    "name": "Parthi"
+   },
+   "original_post_url": "https://x.com/sjparthi93/status/2129932613246996714",
+   "posted_at": "2026-12-07T13:34:41.000Z",
+   "language": "en",
+   "duration_seconds": 25,
+   "views": 138418,
+   "likes": 885,
+   "bookmarks": 191,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129932562391035905/img/vFfmvCuTnACoBzF8.jpg",
+   "tools_reported": [
+    "ChatGPT Astra 6.2",
+    "GPT-6.3 Astra"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/sjparthi93/status/2129932613246996714",
+    "length": 24,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2129932613246996714"
+   },
    "resources": []
   },
   {
@@ -31236,6 +31372,45 @@
    "resources": []
   },
   {
+   "id": "2129946540277928051",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "森林巨怪3D游戏Boss建模与绑定",
+    "en": "Rigged and animated 3D forest boss"
+   },
+   "creator": {
+    "handle": "0xKense1",
+    "name": "Kensei"
+   },
+   "original_post_url": "https://x.com/0xKense1/status/2129946540277928051",
+   "posted_at": "2026-12-07T14:30:02.000Z",
+   "language": "en",
+   "duration_seconds": 16,
+   "views": 59526,
+   "likes": 828,
+   "bookmarks": 1095,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129945825103249408/img/BoS8gPf-o8TB_U3O.jpg",
+   "tools_reported": [
+    "Tripo",
+    "Blender",
+    "Claude Code",
+    "Python"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/0xKense1/status/2129946590374719727",
+    "length": 1397,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2129946540277928051"
+   },
+   "resources": []
+  },
+  {
    "id": "2129670109677437295",
    "models": [
     "opus-5.5"
@@ -40343,6 +40518,39 @@
     "Gemini Neon"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129965741890003133",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "交互式三维智能家居控制桌面应用",
+    "en": "Interactive 3D smart home control Mac app"
+   },
+   "creator": {
+    "handle": "MengTo",
+    "name": "Meng To"
+   },
+   "original_post_url": "https://x.com/MengTo/status/2129965741890003133",
+   "posted_at": "2026-12-07T15:46:20.000Z",
+   "language": "en",
+   "duration_seconds": 74,
+   "views": 43736,
+   "likes": 673,
+   "bookmarks": 984,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2129965693068255233/pu/img/8dM9xtMRs9uQFG8I.jpg",
+   "tools_reported": [
+    "Three.js",
+    "Claude Code",
+    "REA",
+    "Monid"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -49547,6 +49755,37 @@
    "resources": []
   },
   {
+   "id": "2129912167889830372",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "虚幻引擎与Blender三维场景演示",
+    "en": "3D scene built with Blender and Unreal Engine"
+   },
+   "creator": {
+    "handle": "rewind02",
+    "name": "rewind"
+   },
+   "original_post_url": "https://x.com/rewind02/status/2129912167889830372",
+   "posted_at": "2026-12-07T12:13:27.000Z",
+   "language": "en",
+   "duration_seconds": 9,
+   "views": 31006,
+   "likes": 460,
+   "bookmarks": 448,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129912125350879232/img/SRzh4504hPH0zHKu.jpg",
+   "tools_reported": [
+    "Blender",
+    "Unreal Engine"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2127033628215390447",
    "models": [
     "opus-5.5"
@@ -54851,6 +55090,36 @@
    "resources": []
   },
   {
+   "id": "2129754548877005266",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "嵌套3D弹珠无限缩放场景",
+    "en": "Nested 3D marble zoom scene"
+   },
+   "creator": {
+    "handle": "RezAIT00",
+    "name": "Rez"
+   },
+   "original_post_url": "https://x.com/RezAIT00/status/2129754548877005266",
+   "posted_at": "2026-12-07T01:47:08.000Z",
+   "language": "en",
+   "duration_seconds": 30,
+   "views": 26457,
+   "likes": 572,
+   "bookmarks": 297,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129753684892348416/img/hYTG2bO6h4o7BrU2.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": [
+    "https://github.com/RezAIT00/agent-demos/tree/main/prompts/ouroboros"
+   ]
+  },
+  {
    "id": "2106248621519978867",
    "models": [
     "fable-5.5"
@@ -59255,6 +59524,38 @@
     "Gemini 4 Argon"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129968541616980022",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "霓虹城市回合制战术游戏",
+    "en": "Neon city turn-based tactics game"
+   },
+   "creator": {
+    "handle": "rewind02",
+    "name": "rewind"
+   },
+   "original_post_url": "https://x.com/rewind02/status/2129968541616980022",
+   "posted_at": "2026-12-07T15:57:27.000Z",
+   "language": "en",
+   "duration_seconds": 93,
+   "views": 23090,
+   "likes": 582,
+   "bookmarks": 485,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129968209231073280/img/K43ZongN2nF3gGm1.jpg",
+   "tools_reported": [
+    "Blender",
+    "Substance",
+    "Codex"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -66154,6 +66455,34 @@
    "resources": []
   },
   {
+   "id": "2129881933605908673",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "多种视觉风格实验合集",
+    "en": "Visual style experiments compilation"
+   },
+   "creator": {
+    "handle": "pradeepXkapoor",
+    "name": "Pradeep Kapoor"
+   },
+   "original_post_url": "https://x.com/pradeepXkapoor/status/2129881933605908673",
+   "posted_at": "2026-12-07T10:13:18.000Z",
+   "language": "en",
+   "duration_seconds": 2,
+   "views": 19303,
+   "likes": 310,
+   "bookmarks": 246,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129881901959946240/img/dlSA1D5l8ZpA4DNd.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2118317021935071339",
    "models": [
     "fable-5.5"
@@ -66827,6 +67156,36 @@
    "views_checked_at": "2026-12-07T12:48:01.531Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111128367982669824/img/sgLRPYZaqQpCydFS.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129762844325601517",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "AI狙击机器人编程1v1对战",
+    "en": "Sniper bot coding arena 1v1 match"
+   },
+   "creator": {
+    "handle": "vtroc7",
+    "name": "vtroc7"
+   },
+   "original_post_url": "https://x.com/vtroc7/status/2129762844325601517",
+   "posted_at": "2026-12-07T02:20:05.000Z",
+   "language": "en",
+   "duration_seconds": 277,
+   "views": 18948,
+   "likes": 123,
+   "bookmarks": 35,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129760948822974464/img/icG9RMZdQOFrE2GO.jpg",
+   "tools_reported": [
+    "Gemini 4 Neon"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -72180,6 +72539,36 @@
    "resources": []
   },
   {
+   "id": "2129834022889230550",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "手绘草图变为可玩游戏",
+    "en": "Hand-drawn prototype turned playable game"
+   },
+   "creator": {
+    "handle": "Jakeronthia_",
+    "name": "Jake"
+   },
+   "original_post_url": "https://x.com/Jakeronthia_/status/2129834022889230550",
+   "posted_at": "2026-12-07T07:02:56.000Z",
+   "language": "en",
+   "duration_seconds": 47,
+   "views": 16361,
+   "likes": 378,
+   "bookmarks": 190,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129690499271249920/img/I6kDiNovy3fVjEeC.jpg",
+   "tools_reported": [
+    "Godot"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2105376621737746716",
    "models": [
     "opus-5.5"
@@ -74928,6 +75317,36 @@
     "Higgsfield"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130057795966038367",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "《绝命毒师》可交互三维场景复刻",
+    "en": "Playable Breaking Bad Three.js scene recreation"
+   },
+   "creator": {
+    "handle": "maxt3chno",
+    "name": "Max"
+   },
+   "original_post_url": "https://x.com/maxt3chno/status/2130057795966038367",
+   "posted_at": "2026-12-07T21:52:07.000Z",
+   "language": "en",
+   "duration_seconds": 42,
+   "views": 14963,
+   "likes": 336,
+   "bookmarks": 135,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130056187773100032/img/SiVoNdLvyIhavVym.jpg",
+   "tools_reported": [
+    "Three.js"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -78340,6 +78759,36 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2119571920874323968/img/ZBl8-NbbzQB075vQ.jpg",
    "tools_reported": [],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130001936464396347",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "1:1维多利亚港香港城市三维重建",
+    "en": "1:1 scale Hong Kong harbour 3D city build"
+   },
+   "creator": {
+    "handle": "Kaiven_official",
+    "name": "Kaiven"
+   },
+   "original_post_url": "https://x.com/Kaiven_official/status/2130001936464396347",
+   "posted_at": "2026-12-07T18:10:09.000Z",
+   "language": "en",
+   "duration_seconds": 24,
+   "views": 13598,
+   "likes": 187,
+   "bookmarks": 240,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129996762740056064/img/gRMRDTXx5iwveLXb.jpg",
+   "tools_reported": [
+    "MANIFEST"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -89242,6 +89691,36 @@
    "resources": []
   },
   {
+   "id": "2129869452074516825",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "双模型任务耗时与成本对比",
+    "en": "Two-model task speed and cost comparison"
+   },
+   "creator": {
+    "handle": "pr0mptcat",
+    "name": "PromptCat"
+   },
+   "original_post_url": "https://x.com/pr0mptcat/status/2129869452074516825",
+   "posted_at": "2026-12-07T09:23:43.000Z",
+   "language": "en",
+   "duration_seconds": 14,
+   "views": 9899,
+   "likes": 153,
+   "bookmarks": 34,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129867620417490944/img/_wNbQGo2aUvgoiPJ.jpg",
+   "tools_reported": [
+    "MiniMax M4"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2116148349791346698",
    "models": [
     "opus-5.5"
@@ -94557,6 +95036,36 @@
    "resources": []
   },
   {
+   "id": "2129924134310441289",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "双模型生成效果并排对比",
+    "en": "Side-by-side model generation comparison"
+   },
+   "creator": {
+    "handle": "aiwithadb",
+    "name": "A.D.BARRY"
+   },
+   "original_post_url": "https://x.com/aiwithadb/status/2129924134310441289",
+   "posted_at": "2026-12-07T13:01:00.000Z",
+   "language": "in",
+   "duration_seconds": 12,
+   "views": 7999,
+   "likes": 130,
+   "bookmarks": 10,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129913955099279360/img/2HsfMEmy6OGNVWNI.jpg",
+   "tools_reported": [
+    "Gemini 4 Neon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2128153123193495954",
    "models": [
     "opus-5.5"
@@ -94581,6 +95090,34 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128152871191330816/img/IOUU2pC30XqHyxJz.jpg",
    "tools_reported": [],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130017272160780339",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "多智能体住宅水暖电管线协同布线模拟",
+    "en": "Multi-agent plumbing, HVAC and electrical routing in a house"
+   },
+   "creator": {
+    "handle": "Solvaix",
+    "name": "Solvaix"
+   },
+   "original_post_url": "https://x.com/Solvaix/status/2130017272160780339",
+   "posted_at": "2026-12-07T19:11:06.000Z",
+   "language": "en",
+   "duration_seconds": 40,
+   "views": 7971,
+   "likes": 101,
+   "bookmarks": 91,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130016154496241664/img/sItFsK9RUfP4XYBv.jpg",
+   "tools_reported": [],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -95312,6 +95849,41 @@
     "TraceMaker"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129914500610761079",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "手写WebGPU日式茶庭三维渲染场景",
+    "en": "Custom WebGPU Japanese tea garden 3D scene"
+   },
+   "creator": {
+    "handle": "KanaWorks_AI",
+    "name": "KANA｜東京AI映像"
+   },
+   "original_post_url": "https://x.com/KanaWorks_AI/status/2129914500610761079",
+   "posted_at": "2026-12-07T12:22:43.000Z",
+   "language": "ja",
+   "duration_seconds": 15,
+   "views": 7781,
+   "likes": 109,
+   "bookmarks": 82,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129912648112447488/img/FymSqTGOiAiYiUE-.jpg",
+   "tools_reported": [
+    "WebGPU",
+    "WGSL",
+    "TypeScript",
+    "Vite",
+    "Tripo",
+    "Seed Audio 1.5"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -97514,6 +98086,38 @@
    "resources": []
   },
   {
+   "id": "2130090319459016714",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "HappyWan角色配音同步短片",
+    "en": "HappyWan character short with synced AI voice"
+   },
+   "creator": {
+    "handle": "seiiiiiiiiiiru",
+    "name": "SEIIIRU😈AIを使う映像クリエイター"
+   },
+   "original_post_url": "https://x.com/seiiiiiiiiiiru/status/2130090319459016714",
+   "posted_at": "2026-12-08T00:01:21.000Z",
+   "language": "ja",
+   "duration_seconds": 45,
+   "views": 7107,
+   "likes": 123,
+   "bookmarks": 66,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130089295411281921/img/2gISwmGKjHh5f1PX.jpg",
+   "tools_reported": [
+    "HappyWan",
+    "Seed Audio 1.5",
+    "Pika"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2113170819635609957",
    "models": [
     "opus-5.5"
@@ -97541,6 +98145,39 @@
     "Seedance 2.5"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129971391457820979",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "银翼杀手布拉德伯里街3D场景",
+    "en": "Blade Runner Bradbury Street 3D scene"
+   },
+   "creator": {
+    "handle": "echtzeittokyo",
+    "name": "echtzeittokyo エヒトツァイト"
+   },
+   "original_post_url": "https://x.com/echtzeittokyo/status/2129971391457820979",
+   "posted_at": "2026-12-07T16:08:47.000Z",
+   "language": "en",
+   "duration_seconds": 19,
+   "views": 7038,
+   "likes": 269,
+   "bookmarks": 112,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129971303822086145/img/WEckWanKug9aZJrx.jpg",
+   "tools_reported": [
+    "Claude Fable 5.2",
+    "Unreal Engine 5.8",
+    "DLSS 5",
+    "Tripo"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -99361,6 +99998,34 @@
    "bookmarks": 48,
    "views_checked_at": "2026-12-07T12:48:01.531Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111185230971428864/img/pqToGVOOJcOAf0Tw.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130047688888684904",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "人手肌腱与肌肉运动模拟",
+    "en": "Human hand tendon and muscle simulation"
+   },
+   "creator": {
+    "handle": "Ovrento",
+    "name": "Ovrento"
+   },
+   "original_post_url": "https://x.com/Ovrento/status/2130047688888684904",
+   "posted_at": "2026-12-07T21:11:58.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 6175,
+   "likes": 101,
+   "bookmarks": 93,
+   "views_checked_at": "2026-12-09T01:17:20.419Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130047151128346625/img/m-d8Z98CfKDY-8tI.jpg",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
