@@ -1,6 +1,6 @@
 # 动效设计
 
-共 394 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 395 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -340,6 +340,7 @@
 | [手机上制作的首个动态设计](https://x.com/jessica_moon04/status/2112440320386314407) | Sonnet 5.5 | [@jessica_moon04](https://x.com/jessica_moon04) | 0:26 | — |
 | [无需 After Effects 的动效](https://x.com/seeconvm/status/2113685606022742308) | Opus 5.5 | [@seeconvm](https://x.com/seeconvm) | 0:14 | — |
 | [诗歌主题动效实验](https://x.com/julianleiss/status/2118406663434879113) | Opus 5.5 | [@julianleiss](https://x.com/julianleiss) | 0:54 | — |
+| [代码驱动的拼贴解说动画](https://x.com/Aygramm_/status/2130260887172763664) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:31 | — |
 | [基于简历生成的动效展示视频](https://x.com/vedolos/status/2103520155640938565) | Opus 5.5 | [@vedolos](https://x.com/vedolos) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103520155640938565) |
 | [互动像素骷髅](https://x.com/ann_nnng/status/2116174452522435044) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:28 | — |
 | [时尚海报动态设计](https://x.com/ponzponz15/status/2106266004515172366) | Opus 5.5 | [@ponzponz15](https://x.com/ponzponz15) | 0:46 | — |

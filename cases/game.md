@@ -1,6 +1,6 @@
 # Games
 
-520 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+524 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -62,6 +62,7 @@
 | [Family D&D game with an AI game master](https://x.com/MengTo/status/2115756268925448353) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:00 | — |
 | [Japanese-style boating game](https://x.com/buildwithsid/status/2103198490746900830) | Opus 5.5 | [@buildwithsid](https://x.com/buildwithsid) | 1:11 | — |
 | [Multiplayer heist game built overnight](https://x.com/jsnnsa/status/2102862008467194151) | Opus 5.5 | [@jsnnsa](https://x.com/jsnnsa) | 0:38 | — |
+| [Open-world browser game built in 33 days](https://x.com/RasterRain/status/2130173426895859845) | Opus 5.5 | [@RasterRain](https://x.com/RasterRain) | 1:49 | — |
 | [Among Us clone built with AI agents](https://x.com/MrTacticalX/status/2111447971468579029) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 1:56 | — |
 | [Unreal Engine 5 racing game](https://x.com/GPTabby/status/2119909996645298519) | Fable 5.5 (preview) | [@GPTabby](https://x.com/GPTabby) | 0:20 | — |
 | [3D pixel games](https://x.com/AmirMushich/status/2116509069477621819) | Opus 5.5 | [@AmirMushich](https://x.com/AmirMushich) | 0:29 | — |
@@ -145,6 +146,7 @@
 | [Browser RTS game prototype inspired by AoE II](https://x.com/Linus_K_AI/status/2124790912618545223) | Opus 5.5 | [@Linus_K_AI](https://x.com/Linus_K_AI) | 0:53 | — |
 | [Prototype game with reflections on AI limits](https://x.com/R_Nikaido/status/2103056107749212458) | Opus 5.5 | [@R_Nikaido](https://x.com/R_Nikaido) | 0:16 | — |
 | [Forsaken game recreated in Roblox](https://x.com/Nolgthorn/status/2115242108877672487) | Opus 5.5 | [@Nolgthorn](https://x.com/Nolgthorn) | 0:39 | — |
+| [Browser game built with Three.js](https://x.com/Remi_joel_/status/2130195431799824850) | Opus 5.5 | [@Remi_joel_](https://x.com/Remi_joel_) | 0:20 | — |
 | [Beach fishing game with day/night cycle](https://x.com/sorenxet/status/2111583999294398792) | Opus 5.5 | [@sorenxet](https://x.com/sorenxet) | 1:03 | — |
 | [Ghost-hunting Unity game prototype](https://x.com/rewind02/status/2110333960702091428) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:24 | — |
 | [Dandy’s World Roblox remake](https://x.com/solarzz_zz/status/2118179398650093577) | Opus 5.5 | [@solarzz_zz](https://x.com/solarzz_zz) | 0:28 | — |
@@ -229,6 +231,7 @@
 | [3D Dragon Ball story game remake](https://x.com/SUOHA_AI/status/2110713533193453572) | Opus 5.5 | [@SUOHA_AI](https://x.com/SUOHA_AI) | 0:29 | — |
 | [DOOM Odamex ported to WASM multiplayer](https://x.com/levelsio/status/2108218387474100370) | Opus 5.5 | [@levelsio](https://x.com/levelsio) | 1:01 | — |
 | [Worms Armageddon recreation](https://x.com/emmanuel_2m/status/2104009685271814193) | Opus 5.5 | [@emmanuel_2m](https://x.com/emmanuel_2m) | 0:46 | — |
+| [Ink-wash style 3D action game demo](https://x.com/Saccc_c/status/2130358844144628043) | Opus 5.5 | [@Saccc_c](https://x.com/Saccc_c) | 0:44 | — |
 | [Bully port in Unreal with full map, vehicles, weapons](https://x.com/ashen_one/status/2112725241319301315) | Opus 5.5 | [@ashen_one](https://x.com/ashen_one) | 4:10 | — |
 | [Riga open-world crime game](https://x.com/johnsavage_ai/status/2109028480629592418) | Opus 5.5 | [@johnsavage_ai](https://x.com/johnsavage_ai) | 0:49 | — |
 | [Mining operations strategy game](https://x.com/tradphi/status/2107022944916709886) | Opus 5.5 | [@tradphi](https://x.com/tradphi) | 0:30 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2107022944916709886) |
@@ -524,3 +527,4 @@
 | [Playable theme park strategy game](https://x.com/anxuanng/status/2111528513690026292) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
 | [Game Boy-style Magic: The Gathering card game](https://x.com/kylebrussell/status/2118874479862419640) | Opus 5.5 | [@kylebrussell](https://x.com/kylebrussell) | 0:44 | — |
 | [Fallout 2 mod porting Megaton from Fallout 3](https://x.com/parhelion318/status/2108606277618413780) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 1:10 | — |
+| [Noir rooftop sniper browser game](https://x.com/Rubzem/status/2130379187500511250) | Opus 5.5 | [@Rubzem](https://x.com/Rubzem) | 0:59 | — |

@@ -1,6 +1,6 @@
 # Product demos & ads
 
-297 works, 53 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+298 works, 53 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -45,6 +45,7 @@
 | [PDF concept turned into a prototype](https://x.com/seeconvm/status/2116502065950441554) | Opus 5.5 | [@seeconvm](https://x.com/seeconvm) | 0:14 | — |
 | [Apple-style product launch video](https://x.com/twoclipping/status/2103835273813496100) | Opus 5.5 | [@twoclipping](https://x.com/twoclipping) | 0:29 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103835273813496100) |
 | [iPhone Duo app redesign demo video](https://x.com/anshuc/status/2103598854801084824) | Opus 5.5 | [@anshuc](https://x.com/anshuc) | 1:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103598854801084824) |
+| [Workout form analyzer with live overlay](https://x.com/0xJeyx/status/2130384145708720362) | Opus 5.5 | [@0xJeyx](https://x.com/0xJeyx) | 0:19 | — |
 | [Trade Journal open-source app edit](https://x.com/LuxAlgo/status/2104668775798739107) | Opus 5.5 | [@LuxAlgo](https://x.com/LuxAlgo) | 0:30 | — |
 | [Redesigned railway station UX concept](https://x.com/jgarcelan/status/2103131351557763433) | Opus 5.5 | [@jgarcelan](https://x.com/jgarcelan) | 0:15 | — |
 | [15-minute spawn7 product launch event](https://x.com/jsnnsa/status/2128262127496659153) | Opus 5.5 | [@jsnnsa](https://x.com/jsnnsa) | 14:43 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128262127496659153) |

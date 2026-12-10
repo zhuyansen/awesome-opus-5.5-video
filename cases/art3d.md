@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-575 works, 118 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+579 works, 119 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -224,6 +224,7 @@
 | [Generated beach scene](https://x.com/akiba_tokyo_jp/status/2104731596494659706) | Sonnet 5.5 | [@akiba_tokyo_jp](https://x.com/akiba_tokyo_jp) | 0:30 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104731596494659706) |
 | [Adaptive micro apartment 3D scene](https://x.com/techartist_/status/2102813614797472162) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:19 | — |
 | [Interactive 3D smart home control Mac app](https://x.com/MengTo/status/2129965741890003133) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:14 | — |
+| [3D miniature worlds inside cut fruits](https://x.com/RezAIT00/status/2130284353376678365) | Sonnet 5.5 | [@RezAIT00](https://x.com/RezAIT00) | 0:40 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2130284353376678365) |
 | [Live water simulation demo](https://x.com/Avenoxai/status/2102500841097756743) | Opus 5.5 | [@Avenoxai](https://x.com/Avenoxai) | 1:01 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102500841097756743) |
 | [Pop-up book carousel](https://x.com/techartist_/status/2116407421065482362) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:24 | — |
 | [Code-built seaplane 3D model](https://x.com/maxt3chno/status/2107112922354790508) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 1:46 | — |
@@ -417,6 +418,7 @@
 | [Foldable phone rebuilt part by part in code](https://x.com/andreysuperior/status/2113644365876691235) | Opus 5.5 | [@andreysuperior](https://x.com/andreysuperior) | 0:24 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2113644365876691235) |
 | [Autonomous robot spider full design](https://x.com/konstantinsaifo/status/2107146625785205035) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:40 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2107146625785205035) |
 | [Tool to convert icons into 3D assets](https://x.com/MengTo/status/2107445210011849103) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 0:57 | — |
+| [Pixel-art 3D xianxia scene](https://x.com/op7418/status/2130293078938534047) | Opus 5.5 | [@op7418](https://x.com/op7418) | 0:29 | — |
 | [3D apartment flythrough from floorplan brochure](https://x.com/0xKitsui/status/2126728690222403873) | Opus 5.5 | [@0xKitsui](https://x.com/0xKitsui) | 0:24 | — |
 | [Paradise City theme park 3D recreation](https://x.com/Neetfujisub/status/2103658660874621079) | Opus 5.5 | [@Neetfujisub](https://x.com/Neetfujisub) | 1:35 | — |
 | [Playable Breaking Bad Three.js scene recreation](https://x.com/maxt3chno/status/2130057795966038367) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:42 | — |
@@ -537,6 +539,7 @@
 | [Multi-agent plumbing, HVAC and electrical routing in a house](https://x.com/Solvaix/status/2130017272160780339) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:40 | — |
 | [Procedural 3D worlds and katana character in browser](https://x.com/OmedVibeCodes/status/2127735965846208588) | Sonnet 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:30 | — |
 | [Procedural texturing test](https://x.com/wizardbrainz/status/2112599376438907310) | Opus 5.5 | [@wizardbrainz](https://x.com/wizardbrainz) | 0:10 | — |
+| [Procedural 3D train station scene in Blender](https://x.com/0x_kern/status/2130285863246406129) | Opus 5.5 | [@0x_kern](https://x.com/0x_kern) | 0:32 | — |
 | [Custom WebGPU Japanese tea garden 3D scene](https://x.com/KanaWorks_AI/status/2129914500610761079) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:15 | — |
 | [Voxel propaganda animation](https://x.com/dummerspast39/status/2111957286620930535) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 4:32 | — |
 | [Cozy 3D Blender animation](https://x.com/notjazii/status/2128121535818776936) | Opus 5.5 | [@notjazii](https://x.com/notjazii) | 0:37 | — |
@@ -569,6 +572,7 @@
 | [Single-file Three.js scene](https://x.com/beyondwudan/status/2109432722250957122) | Opus 5.5 / Fable 5.5 (preview) | [@beyondwudan](https://x.com/beyondwudan) | 0:48 | — |
 | [Realtime path tracing of massive 3D armies](https://x.com/wizardbrainz/status/2123935773561094149) | Opus 5.5 | [@wizardbrainz](https://x.com/wizardbrainz) | 1:46 | — |
 | [Explorable 3D nature world with sound by Opus 5.5](https://x.com/techartist_/status/2111187771440370028) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:30 | — |
+| [3D sailing ship and ocean in Three.js](https://x.com/marcthecreatorr/status/2130290361557798939) | Sonnet 5.5 | [@marcthecreatorr](https://x.com/marcthecreatorr) | 0:59 | — |
 | [Particle water simulation with raymarching](https://x.com/hartspecs/status/2105715231884468384) | Opus 5.5 | [@hartspecs](https://x.com/hartspecs) | 0:21 | — |
 | [Voxel pagoda](https://x.com/LuminaBench/status/2107965327040475264) | Haiku 5.5 | [@LuminaBench](https://x.com/LuminaBench) | 0:13 | — |
 | [House interior light baking result](https://x.com/scottstts/status/2112569441854669069) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 3:40 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112569441854669069) |

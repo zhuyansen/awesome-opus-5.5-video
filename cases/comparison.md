@@ -1,6 +1,6 @@
 # Model comparisons
 
-690 works, 219 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+693 works, 219 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -335,6 +335,7 @@
 | [Math problem-solving video comparison](https://x.com/akokoi1/status/2103708700800409972) | Opus 5.5 | [@akokoi1](https://x.com/akokoi1) | 3:10 | — |
 | [Opus vs Sonnet motion graphics showreel](https://x.com/HO_BA/status/2104659606672912822) | Opus 5.5 / Sonnet 5.5 | [@HO_BA](https://x.com/HO_BA) | 0:30 | — |
 | [Three-model one-shot build comparison](https://x.com/jaimintf/status/2110454477027496395) | Opus 5.5 | [@jaimintf](https://x.com/jaimintf) | 0:15 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110454477027496395) |
+| [Model output comparison](https://x.com/GamefxAI/status/2130354900114780529) | Sonnet 5.5 | [@GamefxAI](https://x.com/GamefxAI) | 0:42 | — |
 | [Tokyo Tower 3D model comparison](https://x.com/seki_anos/status/2102675477257494615) | Opus 5.5 | [@seki_anos](https://x.com/seki_anos) | 0:15 | — |
 | [Jet ski ocean physics model comparison](https://x.com/AI_Screening/status/2105711106983694560) | Opus 5.5 / Sonnet 5.5 | [@AI_Screening](https://x.com/AI_Screening) | 0:24 | — |
 | [Articulated Lamp Animation in Blender](https://x.com/zavrenn/status/2103181133198639614) | Opus 5.5 | [@zavrenn](https://x.com/zavrenn) | 0:06 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103181133198639614) |
@@ -480,6 +481,7 @@
 | [Jelly dolphin physics comparison](https://x.com/vib3coded/status/2115015297195225283) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115015297195225283) |
 | [Side-view running cheetah comparison](https://x.com/HarshithLucky3/status/2119424342773866559) | Opus 5.5 | [@HarshithLucky3](https://x.com/HarshithLucky3) | 0:15 | — |
 | [Four-model robot scene comparison](https://x.com/Model_Culture/status/2120973310959784394) | Opus 5.5 | [@Model_Culture](https://x.com/Model_Culture) | 0:10 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2120973310959784394) |
+| [Model output comparison](https://x.com/OmedVibeCodes/status/2130379187760615753) | Opus 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:20 | — |
 | [Da Vinci workshop 3D build: Gemini vs Opus](https://x.com/techhalla/status/2110121002332295599) | Opus 5.5 | [@techhalla](https://x.com/techhalla) | 1:41 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110121002332295599) |
 | [OpenAI agent dots animation: Opus vs GPT-6.1](https://x.com/kepochnik/status/2107443775232438381) | Opus 5.5 | [@kepochnik](https://x.com/kepochnik) | 0:18 | — |
 | [Floating Kingdom model comparison](https://x.com/marcthecreatorr/status/2114074078340649183) | Opus 5.5 | [@marcthecreatorr](https://x.com/marcthecreatorr) | 1:07 | — |
@@ -656,6 +658,7 @@
 | [Low-poly Japanese railway station diorama](https://x.com/vib3coded/status/2111965632338292943) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111965632338292943) |
 | [Same prompt, four models side by side](https://x.com/hsprafrique/status/2112184729307091130) | Opus 5.5 / Sonnet 5.5 | [@hsprafrique](https://x.com/hsprafrique) | 0:25 | — |
 | [Lava lamp 3D render benchmark test](https://x.com/SimonasLTU1/status/2108159697782239511) | Haiku 5.5 | [@SimonasLTU1](https://x.com/SimonasLTU1) | 0:18 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2108159697782239511) |
+| [Models painting an avatar stroke by stroke](https://x.com/YunYouJun/status/2130342123832791311) | Opus 5.5 | [@YunYouJun](https://x.com/YunYouJun) | 0:14 | — |
 | [Night shift horror game, two models compared](https://x.com/kepochnik/status/2111421758691827905) | Opus 5.5 | [@kepochnik](https://x.com/kepochnik) | 2:24 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111421758691827905) |
 | [3D render comparison Gemini vs Opus](https://x.com/xikhar/status/2110525248257089589) | Opus 5.5 | [@xikhar](https://x.com/xikhar) | 0:10 | — |
 | [Pelican drawing test side by side](https://x.com/filicroval/status/2125300216257749281) | Opus 5.5 | [@filicroval](https://x.com/filicroval) | 0:58 | — |

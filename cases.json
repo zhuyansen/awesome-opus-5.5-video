@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-09T01:17:20.419Z",
- "updated_at": "2026-12-09T01:17:20.419Z",
+ "stats_checked_at": "2026-12-10T01:17:16.381Z",
+ "updated_at": "2026-12-10T01:17:16.381Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -8331,6 +8331,41 @@
    "resources": []
   },
   {
+   "id": "2130173426895859845",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "33天打造的网页开放世界游戏",
+    "en": "Open-world browser game built in 33 days"
+   },
+   "creator": {
+    "handle": "RasterRain",
+    "name": "Raster Rain"
+   },
+   "original_post_url": "https://x.com/RasterRain/status/2130173426895859845",
+   "posted_at": "2026-12-08T05:31:36.000Z",
+   "language": "en",
+   "duration_seconds": 109,
+   "views": 230555,
+   "likes": 228,
+   "bookmarks": 156,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130172796194148352/img/8uoXZ_ZwtwKX5asP.jpg",
+   "tools_reported": [
+    "MeshyAI",
+    "Meshy Agent",
+    "Unity",
+    "Google Flow Music",
+    "Seedance 2.5",
+    "Claude Fable 5.2"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2114312573390602417",
    "models": [
     "opus-5.5"
@@ -13353,6 +13388,41 @@
     "length": 71,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103598854801084824"
    },
+   "resources": []
+  },
+  {
+   "id": "2130384145708720362",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "带实时数据面板的健身动作分析器",
+    "en": "Workout form analyzer with live overlay"
+   },
+   "creator": {
+    "handle": "0xJeyx",
+    "name": "Jey"
+   },
+   "original_post_url": "https://x.com/0xJeyx/status/2130384145708720362",
+   "posted_at": "2026-12-08T19:28:55.000Z",
+   "language": "en",
+   "duration_seconds": 19,
+   "views": 146468,
+   "likes": 1771,
+   "bookmarks": 2073,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130380382218379264/img/VfKcckdbEzoOfNjQ.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Python",
+    "MediaPipe",
+    "NumPy",
+    "OpenCV",
+    "FFmpeg"
+   ],
+   "reference_assets": true,
+   "prompt": null,
    "resources": []
   },
   {
@@ -26689,6 +26759,37 @@
    "resources": []
   },
   {
+   "id": "2130195431799824850",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "基于Three.js制作的网页游戏",
+    "en": "Browser game built with Three.js"
+   },
+   "creator": {
+    "handle": "Remi_joel_",
+    "name": "RemiDev"
+   },
+   "original_post_url": "https://x.com/Remi_joel_/status/2130195431799824850",
+   "posted_at": "2026-12-08T06:59:02.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 71105,
+   "likes": 553,
+   "bookmarks": 650,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130190632693972992/img/PSUlGdlHqkFa8U1l.jpg",
+   "tools_reported": [
+    "Three.js",
+    "Tripo AI"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2106806604922540440",
    "models": [
     "opus-5.5"
@@ -34346,6 +34447,34 @@
    "resources": []
   },
   {
+   "id": "2130198577595187325",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "AI剪辑视频成品演示",
+    "en": "AI-edited video showcase"
+   },
+   "creator": {
+    "handle": "OrionAnkit",
+    "name": "Orion"
+   },
+   "original_post_url": "https://x.com/OrionAnkit/status/2130198577595187325",
+   "posted_at": "2026-12-08T07:11:32.000Z",
+   "language": "en",
+   "duration_seconds": 54,
+   "views": 53552,
+   "likes": 1116,
+   "bookmarks": 699,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130198414503927808/img/B-gw1lF0qnuFDBSL.jpg",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2129244443576553762",
    "models": [
     "opus-5.5"
@@ -41022,6 +41151,40 @@
    ]
   },
   {
+   "id": "2130284353376678365",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "切开水果呈现微缩世界的3D短片",
+    "en": "3D miniature worlds inside cut fruits"
+   },
+   "creator": {
+    "handle": "RezAIT00",
+    "name": "Rez"
+   },
+   "original_post_url": "https://x.com/RezAIT00/status/2130284353376678365",
+   "posted_at": "2026-12-08T12:52:23.000Z",
+   "language": "en",
+   "duration_seconds": 40,
+   "views": 42785,
+   "likes": 976,
+   "bookmarks": 419,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130281738664296449/img/8v_InyorFj9CDqzI.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/RezAIT00/status/2130284353376678365",
+    "length": 85,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2130284353376678365"
+   },
+   "resources": []
+  },
+  {
    "id": "2103020750060028222",
    "models": [
     "opus-5.5"
@@ -42145,6 +42308,34 @@
    "resources": []
   },
   {
+   "id": "2130421783606296865",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "Theta神经网络原理解析动画",
+    "en": "Theta neural network explainer video"
+   },
+   "creator": {
+    "handle": "HassamAbdulGani",
+    "name": "Hassam Gani"
+   },
+   "original_post_url": "https://x.com/HassamAbdulGani/status/2130421783606296865",
+   "posted_at": "2026-12-08T21:58:29.000Z",
+   "language": "en",
+   "duration_seconds": 95,
+   "views": 40741,
+   "likes": 910,
+   "bookmarks": 783,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130421461043093505/img/iH_iZHFOvy1evtru.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103819121821728993",
    "models": [
     "opus-5.5"
@@ -42236,6 +42427,37 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116422726374264832/img/0Wip71uph6uYodzp.jpg",
    "tools_reported": [
     "statechart"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130358844144628043",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "水墨国风3D动作游戏演示",
+    "en": "Ink-wash style 3D action game demo"
+   },
+   "creator": {
+    "handle": "Saccc_c",
+    "name": "Sac"
+   },
+   "original_post_url": "https://x.com/Saccc_c/status/2130358844144628043",
+   "posted_at": "2026-12-08T17:48:23.000Z",
+   "language": "zh",
+   "duration_seconds": 44,
+   "views": 40512,
+   "likes": 330,
+   "bookmarks": 277,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130358695808880640/img/5fI10EDGu3mK50Up.jpg",
+   "tools_reported": [
+    "Aura",
+    "Fable 5.2"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -45132,6 +45354,37 @@
     "length": 50,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103272493658353765"
    },
+   "resources": []
+  },
+  {
+   "id": "2130308922707997087",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "Blender预演转实拍风格视频",
+    "en": "Blender previs to live-action V2V video"
+   },
+   "creator": {
+    "handle": "3DVR3",
+    "name": "ミスターVR / Mr.VR🕶"
+   },
+   "original_post_url": "https://x.com/3DVR3/status/2130308922707997087",
+   "posted_at": "2026-12-08T14:30:01.000Z",
+   "language": "ja",
+   "duration_seconds": 75,
+   "views": 36562,
+   "likes": 425,
+   "bookmarks": 240,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130307674533449728/img/G-i8aXL7SUfWi8gS.jpg",
+   "tools_reported": [
+    "Blender",
+    "Wan 4.0"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -48047,6 +48300,36 @@
    "views_checked_at": "2026-12-07T12:48:01.531Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112964065655934977/img/mz8UlmnhQ7F9MUev.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130354900114780529",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "模型输出效果对比",
+    "en": "Model output comparison"
+   },
+   "creator": {
+    "handle": "GamefxAI",
+    "name": "Aymane"
+   },
+   "original_post_url": "https://x.com/GamefxAI/status/2130354900114780529",
+   "posted_at": "2026-12-08T17:32:42.000Z",
+   "language": "en",
+   "duration_seconds": 42,
+   "views": 32788,
+   "likes": 783,
+   "bookmarks": 164,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130354708023816192/img/CvaBDIkEw2jbzfNk.jpg",
+   "tools_reported": [
+    "Sonnet 5.6"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -65928,6 +66211,36 @@
    "resources": []
   },
   {
+   "id": "2130379187760615753",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "模型输出效果对比",
+    "en": "Model output comparison"
+   },
+   "creator": {
+    "handle": "OmedVibeCodes",
+    "name": "OmedTheVibeCoder"
+   },
+   "original_post_url": "https://x.com/OmedVibeCodes/status/2130379187760615753",
+   "posted_at": "2026-12-08T19:09:13.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 19598,
+   "likes": 214,
+   "bookmarks": 63,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130378701237833728/img/5jMLCLDhYVCzZo2x.jpg",
+   "tools_reported": [
+    "Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2128697574857339029",
    "models": [
     "opus-5.5"
@@ -68773,6 +69086,37 @@
     "Fable 5.1"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130336163496067250",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "由PSD原画制作的虚拟形象",
+    "en": "Character model rigged from PSD"
+   },
+   "creator": {
+    "handle": "RanaVtb",
+    "name": "TobaRana 鳥羽樂奈 - 靛之森Ainomori"
+   },
+   "original_post_url": "https://x.com/RanaVtb/status/2130336163496067250",
+   "posted_at": "2026-12-08T16:18:15.000Z",
+   "language": "zh",
+   "duration_seconds": 16,
+   "views": 18135,
+   "likes": 308,
+   "bookmarks": 287,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130335681708978176/img/bQqUo26qQyc2zBXp.jpg",
+   "tools_reported": [
+    "Yenz v2d",
+    "Fable 5.2"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -74853,6 +75197,38 @@
    "resources": []
   },
   {
+   "id": "2130293078938534047",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "像素风3D仙侠场景",
+    "en": "Pixel-art 3D xianxia scene"
+   },
+   "creator": {
+    "handle": "op7418",
+    "name": "歸藏(guizang.ai)"
+   },
+   "original_post_url": "https://x.com/op7418/status/2130293078938534047",
+   "posted_at": "2026-12-08T13:27:03.000Z",
+   "language": "zh",
+   "duration_seconds": 29,
+   "views": 15305,
+   "likes": 117,
+   "bookmarks": 75,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130292953671454720/img/dp8fW0cBUx5zWJ6O.jpg",
+   "tools_reported": [
+    "Neon",
+    "Three.js",
+    "GLSL"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2126728690222403873",
    "models": [
     "opus-5.5"
@@ -80527,6 +80903,43 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113624914024407040/img/e3eLweseEn-pZCmk.jpg",
    "tools_reported": [
     "colorfigures"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130304376246092250",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "自动化AI视频创作工作流",
+    "en": "Automated AI video production workflow"
+   },
+   "creator": {
+    "handle": "tanglele0318",
+    "name": "木渡川"
+   },
+   "original_post_url": "https://x.com/tanglele0318/status/2130304376246092250",
+   "posted_at": "2026-12-08T14:11:57.000Z",
+   "language": "zh",
+   "duration_seconds": 64,
+   "views": 12967,
+   "likes": 214,
+   "bookmarks": 294,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130299651203178496/img/hEygATt75mDquM67.jpg",
+   "tools_reported": [
+    "Orca",
+    "Antigravity agy",
+    "4carbon",
+    "Google Flow",
+    "Nano Banana 2.1",
+    "Omni 1.2 Flash",
+    "Gemini API",
+    "lyria-3.5"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -88413,6 +88826,36 @@
    "resources": []
   },
   {
+   "id": "2130260887172763664",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "代码驱动的拼贴解说动画",
+    "en": "Code-animated image collage explainer"
+   },
+   "creator": {
+    "handle": "Aygramm_",
+    "name": "Ayomide Adeji"
+   },
+   "original_post_url": "https://x.com/Aygramm_/status/2130260887172763664",
+   "posted_at": "2026-12-08T11:19:08.000Z",
+   "language": "en",
+   "duration_seconds": 31,
+   "views": 10343,
+   "likes": 180,
+   "bookmarks": 203,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/media/HZA04r5WkAAjgZU.jpg",
+   "tools_reported": [
+    "Nano Banana Pro"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2112006151885705553",
    "models": [
     "opus-5.5"
@@ -92876,6 +93319,42 @@
    ]
   },
   {
+   "id": "2130342123832791311",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "多模型逐笔绘制头像对比",
+    "en": "Models painting an avatar stroke by stroke"
+   },
+   "creator": {
+    "handle": "YunYouJun",
+    "name": "YunYouJun 云游君"
+   },
+   "original_post_url": "https://x.com/YunYouJun/status/2130342123832791311",
+   "posted_at": "2026-12-08T16:41:56.000Z",
+   "language": "en",
+   "duration_seconds": 14,
+   "views": 8730,
+   "likes": 116,
+   "bookmarks": 110,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130341925689643008/img/NSRmFcw7S7_HM-yd.jpg",
+   "tools_reported": [
+    "Rust",
+    "wgpu",
+    "MCP",
+    "GPT-6.2-Sol",
+    "GPT-6.2-Astra",
+    "Gemini 4",
+    "4carbon"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2111421758691827905",
    "models": [
     "opus-5.5"
@@ -95517,6 +95996,40 @@
     "PixelLab"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130285863246406129",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "Blender程序化3D火车站场景",
+    "en": "Procedural 3D train station scene in Blender"
+   },
+   "creator": {
+    "handle": "0x_kern",
+    "name": "Kern"
+   },
+   "original_post_url": "https://x.com/0x_kern/status/2130285863246406129",
+   "posted_at": "2026-12-08T12:58:23.000Z",
+   "language": "en",
+   "duration_seconds": 32,
+   "views": 7851,
+   "likes": 105,
+   "bookmarks": 117,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130285383476707328/img/K_J77p1V94zCi6tl.jpg",
+   "tools_reported": [
+    "Blender",
+    "Tripo",
+    "ChatGPT",
+    "HunyuanVideo-Foley",
+    "Claude Code"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -100121,6 +100634,37 @@
    "resources": []
   },
   {
+   "id": "2130290361557798939",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "Three.js 3D帆船与海洋场景",
+    "en": "3D sailing ship and ocean in Three.js"
+   },
+   "creator": {
+    "handle": "marcthecreatorr",
+    "name": "Marcel"
+   },
+   "original_post_url": "https://x.com/marcthecreatorr/status/2130290361557798939",
+   "posted_at": "2026-12-08T13:16:15.000Z",
+   "language": "en",
+   "duration_seconds": 59,
+   "views": 6155,
+   "likes": 152,
+   "bookmarks": 37,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130289812414271488/img/CMJN4ED7wDjWXY__.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2105715231884468384",
    "models": [
     "opus-5.5"
@@ -101290,6 +101834,36 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2118338526030790657/img/62Qqc-bz77imbIay.jpg",
    "tools_reported": [],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130379187500511250",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "黑色电影风格屋顶狙击游戏",
+    "en": "Noir rooftop sniper browser game"
+   },
+   "creator": {
+    "handle": "Rubzem",
+    "name": "S"
+   },
+   "original_post_url": "https://x.com/Rubzem/status/2130379187500511250",
+   "posted_at": "2026-12-08T19:09:13.000Z",
+   "language": "en",
+   "duration_seconds": 59,
+   "views": 5452,
+   "likes": 114,
+   "bookmarks": 11,
+   "views_checked_at": "2026-12-10T01:17:16.381Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130379124162379776/img/fb-VQlTrGAvrTqxS.jpg",
+   "tools_reported": [
+    "Aura"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },

@@ -1,6 +1,6 @@
 # Music, editing & production
 
-217 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+220 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -62,6 +62,7 @@
 | [Bass music generated with code](https://x.com/aj_dev_smith/status/2102504509637587339) | Opus 5.5 | [@aj_dev_smith](https://x.com/aj_dev_smith) | 2:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102504509637587339) |
 | [AI-composed electronic music video](https://x.com/leodavincs3/status/2103777099941060913) | Opus 5.5 | [@leodavincs3](https://x.com/leodavincs3) | 2:32 | — |
 | [Opus 5.5 plus Gemini TTS demo](https://x.com/YoheiN2023/status/2103590367518171295) | Opus 5.5 | [@YoheiN2023](https://x.com/YoheiN2023) | 0:15 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103590367518171295) |
+| [AI-edited video showcase](https://x.com/OrionAnkit/status/2130198577595187325) | Opus 5.5 | [@OrionAnkit](https://x.com/OrionAnkit) | 0:54 | — |
 | [Procedural collage music video editing tool](https://x.com/tapehead_Lab/status/2120122000727220618) | Opus 5.5 | [@tapehead_Lab](https://x.com/tapehead_Lab) | 0:49 | — |
 | [Procedural 3D dance video framework](https://x.com/lucianlamp/status/2116804148301848846) | Opus 5.5 | [@lucianlamp](https://x.com/lucianlamp) | 0:15 | — |
 | [Single-prompt automated video edit](https://x.com/davydavincii/status/2128121009949556948) | Opus 5.5 | [@davydavincii](https://x.com/davydavincii) | 1:09 | — |
@@ -91,6 +92,7 @@
 | [Anime character reporter composited into walk vlog](https://x.com/nakazakifam/status/2126966477441929257) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:52 | — |
 | [Making-of video for a generated PV](https://x.com/hello_sugimoto/status/2103514349901926401) | Opus 5.5 | [@hello_sugimoto](https://x.com/hello_sugimoto) | 0:30 | — |
 | [RISC-V emulator built in VRChat shader](https://x.com/Michael_Moroz_/status/2107713497224130638) | Opus 5.5 | [@Michael_Moroz_](https://x.com/Michael_Moroz_) | 3:11 | — |
+| [Blender previs to live-action V2V video](https://x.com/3DVR3/status/2130308922707997087) | Opus 5.5 | [@3DVR3](https://x.com/3DVR3) | 1:15 | — |
 | [Talking-head video converted to line-art B-roll](https://x.com/AxtonLiu/status/2102827887732932956) | Opus 5.5 | [@AxtonLiu](https://x.com/AxtonLiu) | 1:24 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102827887732932956) |
 | [One-shot video outdoing a 2-month editing pipeline](https://x.com/SimonHoiberg/status/2103916672080097521) | Opus 5.5 | [@SimonHoiberg](https://x.com/SimonHoiberg) | 0:15 | — |
 | [Single-prompt video edit with Opus and Blender](https://x.com/rileybrown/status/2111616349071913051) | Opus 5.5 | [@rileybrown](https://x.com/rileybrown) | 1:22 | — |
@@ -161,6 +163,7 @@
 | [YouTube video edited with Opus and HeyGen](https://x.com/MakeAI_CEO/status/2103086491157336249) | Opus 5.5 | [@MakeAI_CEO](https://x.com/MakeAI_CEO) | 1:03 | — |
 | [Satoru Gojo temporal grid video edit](https://x.com/aimikoda/status/2115118260060656126) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:33 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115118260060656126) |
 | [Invented-genre mass choir](https://x.com/balaena01/status/2119787191723511907) | Opus 5.5 | [@balaena01](https://x.com/balaena01) | 1:26 | — |
+| [Automated AI video production workflow](https://x.com/tanglele0318/status/2130304376246092250) | Opus 5.5 | [@tanglele0318](https://x.com/tanglele0318) | 1:04 | — |
 | [Bach-style Goldberg Variation composition](https://x.com/dotkrueger/status/2103671847531516144) | Opus 5.5 | [@dotkrueger](https://x.com/dotkrueger) | 2:02 | — |
 | [Automated content video edit](https://x.com/condzxyz/status/2110068531941527601) | Opus 5.5 | [@condzxyz](https://x.com/condzxyz) | 7:49 | — |
 | [One-click 3D animated short](https://x.com/whothefukboris/status/2126310824922710094) | Opus 5.5 | [@whothefukboris](https://x.com/whothefukboris) | 0:55 | — |

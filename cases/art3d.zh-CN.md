@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 575 个作品，其中 118 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 579 个作品，其中 119 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -224,6 +224,7 @@
 | [生成的海滩场景](https://x.com/akiba_tokyo_jp/status/2104731596494659706) | Sonnet 5.5 | [@akiba_tokyo_jp](https://x.com/akiba_tokyo_jp) | 0:30 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2104731596494659706) |
 | [可变形迷你公寓3D场景](https://x.com/techartist_/status/2102813614797472162) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:19 | — |
 | [交互式三维智能家居控制桌面应用](https://x.com/MengTo/status/2129965741890003133) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:14 | — |
+| [切开水果呈现微缩世界的3D短片](https://x.com/RezAIT00/status/2130284353376678365) | Sonnet 5.5 | [@RezAIT00](https://x.com/RezAIT00) | 0:40 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2130284353376678365) |
 | [直播制作的水面模拟](https://x.com/Avenoxai/status/2102500841097756743) | Opus 5.5 | [@Avenoxai](https://x.com/Avenoxai) | 1:01 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102500841097756743) |
 | [立体弹出书旋转展示](https://x.com/techartist_/status/2116407421065482362) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:24 | — |
 | [纯代码构建的水上飞机3D模型](https://x.com/maxt3chno/status/2107112922354790508) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 1:46 | — |
@@ -417,6 +418,7 @@
 | [用代码逐个零件重建的折叠手机](https://x.com/andreysuperior/status/2113644365876691235) | Opus 5.5 | [@andreysuperior](https://x.com/andreysuperior) | 0:24 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2113644365876691235) |
 | [自主机器蜘蛛完整设计](https://x.com/konstantinsaifo/status/2107146625785205035) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:40 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2107146625785205035) |
 | [将图标转换为3D素材的工具](https://x.com/MengTo/status/2107445210011849103) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 0:57 | — |
+| [像素风3D仙侠场景](https://x.com/op7418/status/2130293078938534047) | Opus 5.5 | [@op7418](https://x.com/op7418) | 0:29 | — |
 | [由户型宣传页生成的3D公寓漫游](https://x.com/0xKitsui/status/2126728690222403873) | Opus 5.5 | [@0xKitsui](https://x.com/0xKitsui) | 0:24 | — |
 | [乐天世界主题公园3D重现](https://x.com/Neetfujisub/status/2103658660874621079) | Opus 5.5 | [@Neetfujisub](https://x.com/Neetfujisub) | 1:35 | — |
 | [《绝命毒师》可交互三维场景复刻](https://x.com/maxt3chno/status/2130057795966038367) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:42 | — |
@@ -537,6 +539,7 @@
 | [多智能体住宅水暖电管线协同布线模拟](https://x.com/Solvaix/status/2130017272160780339) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:40 | — |
 | [浏览器纯代码生成的 3D 世界与武士场景](https://x.com/OmedVibeCodes/status/2127735965846208588) | Sonnet 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:30 | — |
 | [程序化材质测试](https://x.com/wizardbrainz/status/2112599376438907310) | Opus 5.5 | [@wizardbrainz](https://x.com/wizardbrainz) | 0:10 | — |
+| [Blender程序化3D火车站场景](https://x.com/0x_kern/status/2130285863246406129) | Opus 5.5 | [@0x_kern](https://x.com/0x_kern) | 0:32 | — |
 | [手写WebGPU日式茶庭三维渲染场景](https://x.com/KanaWorks_AI/status/2129914500610761079) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:15 | — |
 | [像素风宣传动画](https://x.com/dummerspast39/status/2111957286620930535) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 4:32 | — |
 | [温馨Blender 3D动画](https://x.com/notjazii/status/2128121535818776936) | Opus 5.5 | [@notjazii](https://x.com/notjazii) | 0:37 | — |
@@ -569,6 +572,7 @@
 | [单文件Three.js场景](https://x.com/beyondwudan/status/2109432722250957122) | Opus 5.5 / Fable 5.5 (preview) | [@beyondwudan](https://x.com/beyondwudan) | 0:48 | — |
 | [大规模军团实时路径追踪渲染](https://x.com/wizardbrainz/status/2123935773561094149) | Opus 5.5 | [@wizardbrainz](https://x.com/wizardbrainz) | 1:46 | — |
 | [由Opus 5.5制作的可探索3D自然世界及音效](https://x.com/techartist_/status/2111187771440370028) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:30 | — |
+| [Three.js 3D帆船与海洋场景](https://x.com/marcthecreatorr/status/2130290361557798939) | Sonnet 5.5 | [@marcthecreatorr](https://x.com/marcthecreatorr) | 0:59 | — |
 | [粒子水模拟与光线行进渲染](https://x.com/hartspecs/status/2105715231884468384) | Opus 5.5 | [@hartspecs](https://x.com/hartspecs) | 0:21 | — |
 | [体素宝塔](https://x.com/LuminaBench/status/2107965327040475264) | Haiku 5.5 | [@LuminaBench](https://x.com/LuminaBench) | 0:13 | — |
 | [房屋内部光照烘焙效果](https://x.com/scottstts/status/2112569441854669069) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 3:40 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112569441854669069) |

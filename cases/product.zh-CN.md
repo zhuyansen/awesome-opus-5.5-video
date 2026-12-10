@@ -1,6 +1,6 @@
 # 产品广告
 
-共 297 个作品，其中 53 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 298 个作品，其中 53 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -45,6 +45,7 @@
 | [将 PDF 想法变成原型](https://x.com/seeconvm/status/2116502065950441554) | Opus 5.5 | [@seeconvm](https://x.com/seeconvm) | 0:14 | — |
 | [苹果发布会风格产品视频](https://x.com/twoclipping/status/2103835273813496100) | Opus 5.5 | [@twoclipping](https://x.com/twoclipping) | 0:29 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103835273813496100) |
 | [iPhone Duo应用改版演示视频](https://x.com/anshuc/status/2103598854801084824) | Opus 5.5 | [@anshuc](https://x.com/anshuc) | 1:00 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103598854801084824) |
+| [带实时数据面板的健身动作分析器](https://x.com/0xJeyx/status/2130384145708720362) | Opus 5.5 | [@0xJeyx](https://x.com/0xJeyx) | 0:19 | — |
 | [开源交易日志应用编辑](https://x.com/LuxAlgo/status/2104668775798739107) | Opus 5.5 | [@LuxAlgo](https://x.com/LuxAlgo) | 0:30 | — |
 | [铁路车站体验重新设计概念](https://x.com/jgarcelan/status/2103131351557763433) | Opus 5.5 | [@jgarcelan](https://x.com/jgarcelan) | 0:15 | — |
 | [spawn7产品15分钟发布会视频](https://x.com/jsnnsa/status/2128262127496659153) | Opus 5.5 | [@jsnnsa](https://x.com/jsnnsa) | 14:43 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2128262127496659153) |
