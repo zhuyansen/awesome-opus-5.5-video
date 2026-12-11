@@ -1,6 +1,6 @@
 # 角色故事
 
-共 287 个作品，其中 65 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 289 个作品，其中 65 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -246,6 +246,7 @@
 | [权游风格片头动画](https://x.com/trymirage/status/2118811269079695372) | Opus 5.5 | [@trymirage](https://x.com/trymirage) | 0:39 | — |
 | [装死的小龙短片](https://x.com/GlitterPixely/status/2114718084418441431) | Opus 5.5 | [@GlitterPixely](https://x.com/GlitterPixely) | 0:56 | — |
 | [小企鹅用树皮雪橇运送巨大苹果](https://x.com/HeyAbhishek/status/2114340975132950878) | Opus 5.5 | [@HeyAbhishek](https://x.com/HeyAbhishek) | 0:30 | — |
+| [AI编导短片《织机》](https://x.com/RileyRalmuto/status/2130710275728769509) | Opus 5.5 | [@RileyRalmuto](https://x.com/RileyRalmuto) | 6:17 | — |
 | [动画短片作品](https://x.com/jackfriks/status/2103525576912855363) | Opus 5.5 | [@jackfriks](https://x.com/jackfriks) | 0:35 | — |
 | [Claude吐槽各种奇葩问题的视频](https://x.com/belltyler/status/2103879008261931055) | Opus 5.5 | [@belltyler](https://x.com/belltyler) | 1:30 | — |
 | [超级智能眼中的恐惧](https://x.com/jtevesobs/status/2106973139368296606) | Opus 5.5 | [@jtevesobs](https://x.com/jtevesobs) | 3:43 | — |
@@ -272,6 +273,7 @@
 | [纯代码制作的克苏鲁神话动画](https://x.com/yachimat_manga/status/2102531524663099868) | Opus 5.5 | [@yachimat_manga](https://x.com/yachimat_manga) | 1:01 | — |
 | [《日出之前》短片动画](https://x.com/aimikoda/status/2110450438638342283) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:30 | — |
 | [根据歌曲歌词一次生成的音乐视频](https://x.com/ParanoidAmerica/status/2103570879619686717) | Opus 5.5 | [@ParanoidAmerica](https://x.com/ParanoidAmerica) | 2:21 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103570879619686717) |
+| [双角色45秒对话短篇动画](https://x.com/wtry1102/status/2130866509480395151) | Opus 5.5 | [@wtry1102](https://x.com/wtry1102) | 0:45 | — |
 | [指环王开场场景重现](https://x.com/devteamdrew/status/2110433119731945964) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 1:33 | — |
 | [短篇动画视频](https://x.com/BubbleBrain/status/2117629531733332057) | Fable 5.5 (preview) | [@BubbleBrain](https://x.com/BubbleBrain) | 2:15 | — |
 | [片场上的智能体短动画](https://x.com/devteamdrew/status/2114890266192515520) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:47 | — |

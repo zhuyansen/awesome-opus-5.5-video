@@ -1,6 +1,6 @@
 # 游戏
 
-共 524 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 528 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -46,6 +46,7 @@
 | [《凯伦大作战》网页游戏](https://x.com/KaladinOG/status/2112185653157118438) | Opus 5.5 | [@KaladinOG](https://x.com/KaladinOG) | 0:54 | — |
 | [《铁甲飞龙》重制演示](https://x.com/yasei_no_otoko/status/2103868553242058933) | Opus 5.5 | [@yasei_no_otoko](https://x.com/yasei_no_otoko) | 2:47 | — |
 | [青蛙国王浏览器模拟器](https://x.com/Belbizaz/status/2115878504067915826) | Opus 5.5 | [@Belbizaz](https://x.com/Belbizaz) | 0:34 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2115878504067915826) |
+| [读取PDF教材出题的游戏模组](https://x.com/Keyfobe/status/2130708860360962541) | Opus 5.5 | [@Keyfobe](https://x.com/Keyfobe) | 1:45 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2130708860360962541) |
 | [电车难题游戏](https://x.com/soyukke_game/status/2102899404336493045) | Opus 5.5 | [@soyukke_game](https://x.com/soyukke_game) | 0:19 | — |
 | [多人开放世界点灯游戏](https://x.com/IndieRoom_/status/2129838676645740616) | Opus 5.5 | [@IndieRoom_](https://x.com/IndieRoom_) | 1:19 | — |
 | [AI通过截图自我修正游戏画面](https://x.com/prasenx/status/2107451914954911838) | Opus 5.5 | [@prasenx](https://x.com/prasenx) | 5:20 | — |
@@ -116,6 +117,7 @@
 | [戴森碎片浏览器游戏](https://x.com/dummerspast39/status/2112275947634446639) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 1:31 | — |
 | [物流策略游戏](https://x.com/alexcooldev/status/2106835487365419479) | Opus 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 1:14 | — |
 | [手游风格角色选择界面与HUD](https://x.com/kokushing/status/2129417870765629444) | Opus 5.5 | [@kokushing](https://x.com/kokushing) | 0:26 | — |
+| [持枪老鼠3D射击游戏](https://x.com/Remi_joel_/status/2130920106368831511) | Opus 5.5 | [@Remi_joel_](https://x.com/Remi_joel_) | 0:20 | — |
 | [特斯拉跑酷竞速游戏](https://x.com/0xAidanAi/status/2112306978567672030) | Opus 5.5 | [@0xAidanAi](https://x.com/0xAidanAi) | 0:42 | — |
 | [浏览器多人特斯拉跑车游戏](https://x.com/aymericrabot/status/2111519266898169925) | Opus 5.5 | [@aymericrabot](https://x.com/aymericrabot) | 1:03 | — |
 | [用 Blender 和 Unreal 制作的可玩游戏](https://x.com/dhruvalgolakiya/status/2115106296794104086) | Opus 5.5 | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | 1:22 | — |
@@ -217,6 +219,7 @@
 | [iPhone上运行的iOS游戏演示](https://x.com/alexcooldev/status/2111814584063713307) | Opus 5.5 / Sonnet 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 0:50 | — |
 | [1:1旧金山开放世界游戏城市巡礼](https://x.com/ziwenxu_/status/2126465601811911023) | Opus 5.5 | [@ziwenxu_](https://x.com/ziwenxu_) | 8:21 | — |
 | [商业帝国经营类游戏原型](https://x.com/alexcooldev/status/2109511085481197657) | Opus 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 1:49 | — |
+| [夜视战术射击游戏原型](https://x.com/0xKense1/status/2130676295730155525) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:28 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2130676295730155525) |
 | [Roblox一次生成特效](https://x.com/VlprioN/status/2108210439813529910) | Opus 5.5 | [@VlprioN](https://x.com/VlprioN) | 0:28 | — |
 | [独自开发的治愈系农场游戏](https://x.com/sorenxet/status/2111458380854296639) | Opus 5.5 | [@sorenxet](https://x.com/sorenxet) | 0:15 | — |
 | [通过MCP工具制作的赛博朋克类肉鸽射击游戏](https://x.com/VORTEX_Promos/status/2103622389573505119) | Opus 5.5 | [@VORTEX_Promos](https://x.com/VORTEX_Promos) | 11:57 | — |
@@ -373,6 +376,7 @@
 | [迷你开放世界驾驶游戏](https://x.com/Emremorkoc/status/2113375394929824221) | Opus 5.5 | [@Emremorkoc](https://x.com/Emremorkoc) | 3:18 | — |
 | [像素风拳击游戏](https://x.com/vib3coded/status/2116453377785598191) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2116453377785598191) |
 | [精灵图眼部嘴部动画](https://x.com/ShadeLurk/status/2102479519018066344) | Opus 5.5 | [@ShadeLurk](https://x.com/ShadeLurk) | 0:24 | — |
+| [网页版赛博朋克赛车游戏演示](https://x.com/parazar/status/2130703091670385034) | Opus 5.5 | [@parazar](https://x.com/parazar) | 1:30 | — |
 | [包含117个动画的角色动画控制器](https://x.com/MrCollison/status/2107932939816435792) | Opus 5.5 | [@MrCollison](https://x.com/MrCollison) | 2:44 | — |
 | [像素风喷火龙大战水箭龟游戏](https://x.com/anxuanng/status/2113692879680115199) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:27 | — |
 | [体素三国无双动作游戏](https://x.com/sciencedegens/status/2103768914551603465) | Opus 5.5 | [@sciencedegens](https://x.com/sciencedegens) | 1:47 | — |

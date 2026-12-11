@@ -1,6 +1,6 @@
 # Characters & stories
 
-287 works, 65 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+289 works, 65 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -246,6 +246,7 @@
 | [Game of Thrones-style title sequence](https://x.com/trymirage/status/2118811269079695372) | Opus 5.5 | [@trymirage](https://x.com/trymirage) | 0:39 | — |
 | [Dragon playing possum short film](https://x.com/GlitterPixely/status/2114718084418441431) | Opus 5.5 | [@GlitterPixely](https://x.com/GlitterPixely) | 0:56 | — |
 | [Penguin hauls a giant apple on a bark sled](https://x.com/HeyAbhishek/status/2114340975132950878) | Opus 5.5 | [@HeyAbhishek](https://x.com/HeyAbhishek) | 0:30 | — |
+| [The Loom AI-directed short film](https://x.com/RileyRalmuto/status/2130710275728769509) | Opus 5.5 | [@RileyRalmuto](https://x.com/RileyRalmuto) | 6:17 | — |
 | [Short animated mini film](https://x.com/jackfriks/status/2103525576912855363) | Opus 5.5 | [@jackfriks](https://x.com/jackfriks) | 0:35 | — |
 | [Claude reacting to silly questions video](https://x.com/belltyler/status/2103879008261931055) | Opus 5.5 | [@belltyler](https://x.com/belltyler) | 1:30 | — |
 | [What fear feels like to a superintelligence](https://x.com/jtevesobs/status/2106973139368296606) | Opus 5.5 | [@jtevesobs](https://x.com/jtevesobs) | 3:43 | — |
@@ -272,6 +273,7 @@
 | [Cthulhu mythos animated short (code-only)](https://x.com/yachimat_manga/status/2102531524663099868) | Opus 5.5 | [@yachimat_manga](https://x.com/yachimat_manga) | 1:01 | — |
 | [Before Sunrise short animated film](https://x.com/aimikoda/status/2110450438638342283) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:30 | — |
 | [One-shot music video from song and lyrics](https://x.com/ParanoidAmerica/status/2103570879619686717) | Opus 5.5 | [@ParanoidAmerica](https://x.com/ParanoidAmerica) | 2:21 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103570879619686717) |
+| [Two-character 45-second dialogue short anime](https://x.com/wtry1102/status/2130866509480395151) | Opus 5.5 | [@wtry1102](https://x.com/wtry1102) | 0:45 | — |
 | [Lord of the Rings opening scene recreation](https://x.com/devteamdrew/status/2110433119731945964) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 1:33 | — |
 | [Short animated video](https://x.com/BubbleBrain/status/2117629531733332057) | Fable 5.5 (preview) | [@BubbleBrain](https://x.com/BubbleBrain) | 2:15 | — |
 | [Agent on a film set short animation](https://x.com/devteamdrew/status/2114890266192515520) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:47 | — |

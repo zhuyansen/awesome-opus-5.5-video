@@ -1,6 +1,6 @@
 # 产品广告
 
-共 298 个作品，其中 53 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 300 个作品，其中 53 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -131,6 +131,7 @@
 | [CapLog应用更新宣传视频](https://x.com/mommmkan/status/2105242269536354704) | Opus 5.5 | [@mommmkan](https://x.com/mommmkan) | 0:26 | — |
 | [拍照菜单口味匹配应用演示](https://x.com/Lovable/status/2112191630266761382) | Opus 5.5 | [@Lovable](https://x.com/Lovable) | 0:05 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112191630266761382) |
 | [用一句Opus 5.5提示词复刻的改装车应用](https://x.com/ErnestoSOFTWARE/status/2104955803492864077) | Opus 5.5 | [@ErnestoSOFTWARE](https://x.com/ErnestoSOFTWARE) | 0:14 | — |
+| [AI卧推动作分析工具演示](https://x.com/0xJeyx/status/2130733015126917238) | Opus 5.5 | [@0xJeyx](https://x.com/0xJeyx) | 0:22 | — |
 | [基于Zed代码库生成的产品宣传视频](https://x.com/op7418/status/2103300490184564849) | Opus 5.5 | [@op7418](https://x.com/op7418) | 0:51 | — |
 | [实时视频重打光工具](https://x.com/egebese/status/2128501624524157120) | Opus 5.5 | [@egebese](https://x.com/egebese) | 0:22 | — |
 | [土壤湿度自动灌溉物联网设备](https://x.com/sora19ai/status/2104114219235090574) | Opus 5.5 | [@sora19ai](https://x.com/sora19ai) | 0:35 | — |
@@ -288,6 +289,7 @@
 | [安卓版达芬奇调色风格应用](https://x.com/4k_isn/status/2110398564610523199) | Opus 5.5 | [@4k_isn](https://x.com/4k_isn) | 1:42 | — |
 | [15秒动效展示片](https://x.com/AntSeed/status/2104659402007703925) | Sonnet 5.5 | [@AntSeed](https://x.com/AntSeed) | 0:15 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2104659402007703925) |
 | [粉丝站宣传视频](https://x.com/nek0n0tem0/status/2103637250420658403) | Opus 5.5 | [@nek0n0tem0](https://x.com/nek0n0tem0) | 0:15 | — |
+| [交互式个人作品集网站演示](https://x.com/sajibrahmanx/status/2130682992012214774) | Opus 5.5 | [@sajibrahmanx](https://x.com/sajibrahmanx) | 1:03 | — |
 | [用自定义Skill生成产品宣传片](https://x.com/berryxia/status/2103419787565216023) | Opus 5.5 | [@berryxia](https://x.com/berryxia) | 1:01 | — |
 | [自动生成的新功能演示视频](https://x.com/okkshitij/status/2103570489071608061) | Opus 5.5 | [@okkshitij](https://x.com/okkshitij) | 0:37 | — |
 | [纯代码生成60帧广告片](https://x.com/Aygramm_/status/2124142792977093019) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:28 | — |

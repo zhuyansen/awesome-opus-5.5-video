@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 579 个作品，其中 119 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 588 个作品，其中 120 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -40,6 +40,7 @@
 | [草图到房屋三维建模动画](https://x.com/techartist_/status/2102503719762018434) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:19 | — |
 | [户型图生成的3D可漫游住宅](https://x.com/everestchris6/status/2110036224320884998) | Opus 5.5 | [@everestchris6](https://x.com/everestchris6) | 0:14 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2110036224320884998) |
 | [参考视频还原3D水面效果](https://x.com/Aurelien_Gz/status/2102479887495758076) | Opus 5.5 | [@Aurelien_Gz](https://x.com/Aurelien_Gz) | 0:22 | — |
+| [雨夜小巷实时光影互动场景](https://x.com/KanaWorks_AI/status/2130907191117062567) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:40 | — |
 | [交互式水面模拟效果](https://x.com/sonia_code/status/2104320172815503463) | Opus 5.5 | [@sonia_code](https://x.com/sonia_code) | 0:18 | — |
 | [樱花季日本小镇可探索场景](https://x.com/gmi_cloud/status/2102950788641501367) | Opus 5.5 | [@gmi_cloud](https://x.com/gmi_cloud) | 1:21 | — |
 | [单句提示词生成的黏土动画](https://x.com/alexalbert__/status/2102458348511879448) | Opus 5.5 | [@alexalbert__](https://x.com/alexalbert__) | 0:22 | — |
@@ -106,6 +107,7 @@
 | [带纹理的村庄地图](https://x.com/rehan_shei/status/2114573844858159372) | Opus 5.5 | [@rehan_shei](https://x.com/rehan_shei) | 0:42 | — |
 | [Atlas与P-body体素传送门场景](https://x.com/legit_api/status/2111193444345667813) | Fable 5.5 (preview) | [@legit_api](https://x.com/legit_api) | 1:53 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2111193444345667813) |
 | [AI自画像与原创钢琴配乐](https://x.com/kevin_t_ngo/status/2102878288008057171) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 0:20 | — |
+| [Blender与虚幻引擎三维场景](https://x.com/rewind02/status/2130641948059017411) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:14 | — |
 | [海岸观景台场景生成](https://x.com/LexnLin/status/2105704408898003333) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:30 | — |
 | [一次生成的纽约电影场景](https://x.com/Mr_Salio/status/2111097153074470950) | Fable 5.5 (preview) | [@Mr_Salio](https://x.com/Mr_Salio) | 0:39 | — |
 | [带雾效系统的3D场景](https://x.com/chetanankola/status/2118631658979250631) | Opus 5.5 | [@chetanankola](https://x.com/chetanankola) | 0:23 | — |
@@ -292,6 +294,7 @@
 | [由二维施工计划图生成的 Blender 4D 施工模型](https://x.com/dobokuya77/status/2121936943969898742) | Opus 5.5 | [@dobokuya77](https://x.com/dobokuya77) | 0:51 | — |
 | [Blender绑定基础角色](https://x.com/rewind02/status/2119035947211685947) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:04 | — |
 | [仅用一个HTML文件制作的海洋场景](https://x.com/AHSeslami/status/2112130638124138759) | Opus 5.5 | [@AHSeslami](https://x.com/AHSeslami) | 0:32 | — |
+| [草图转绑定3D游戏角色流程](https://x.com/0xKense1/status/2131034023019303040) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:16 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2131034023019303040) |
 | [逼真3D涩谷十字路口场景](https://x.com/Nkondo_funtech/status/2126241762511577116) | Opus 5.5 | [@Nkondo_funtech](https://x.com/Nkondo_funtech) | 0:30 | — |
 | [嵌套3D弹珠无限缩放场景](https://x.com/RezAIT00/status/2129754548877005266) | Sonnet 5.5 | [@RezAIT00](https://x.com/RezAIT00) | 0:30 | — |
 | [由个人推文构建的城市可视化](https://x.com/paularambles/status/2107125351784886642) | Opus 5.5 | [@paularambles](https://x.com/paularambles) | 0:46 | — |
@@ -300,6 +303,7 @@
 | [《彼方へ》三维意境短片](https://x.com/scottstts/status/2115883707072385445) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 1:17 | — |
 | [AI生成视觉短片](https://x.com/gizakdag/status/2117604816491085982) | Opus 5.5 | [@gizakdag](https://x.com/gizakdag) | 0:20 | — |
 | [宇航员骑鹈鹕骑自行车的SVG动画](https://x.com/ChrisGPT/status/2117495471346176156) | Fable 5.5 (preview) | [@ChrisGPT](https://x.com/ChrisGPT) | 0:09 | — |
+| [3D兔子角色在单张AI照片中行走](https://x.com/KanaWorks_AI/status/2130992602107580482) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:38 | — |
 | [复刻《食物森林》动画短片](https://x.com/scottstts/status/2113955828021563857) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 0:12 | — |
 | [Blender拉面店场景](https://x.com/victormustar/status/2109922839671562534) | Opus 5.5 | [@victormustar](https://x.com/victormustar) | 0:15 | — |
 | [黑色星期五仓库2D与3D模拟](https://x.com/konstantinsaifo/status/2112108122126827887) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:45 | — |
@@ -315,6 +319,7 @@
 | [背负苔藓花园的巨兽动画](https://x.com/theparuchh/status/2117293762153951564) | Opus 5.5 | [@theparuchh](https://x.com/theparuchh) | 1:53 | — |
 | [WebGL 视觉效果实验场](https://x.com/Kubai087/status/2116207122535035178) | Opus 5.5 | [@Kubai087](https://x.com/Kubai087) | 0:52 | — |
 | [带检查场景的三维绑定角色](https://x.com/sorenxet/status/2118357592946757797) | Opus 5.5 | [@sorenxet](https://x.com/sorenxet) | 0:04 | — |
+| [3D角色模型清理与骨骼绑定](https://x.com/0x_kern/status/2130652546700025999) | Opus 5.5 | [@0x_kern](https://x.com/0x_kern) | 0:27 | — |
 | [通过MCP给3D角色戴戒指](https://x.com/skyflash521/status/2111388497718423744) | Opus 5.5 | [@skyflash521](https://x.com/skyflash521) | 0:08 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2111388497718423744) |
 | [浏览器中可交互的3D果冻橙子](https://x.com/vib3coded/status/2110665495221268915) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2110665495221268915) |
 | [Claude 设计的三维机器人身体](https://x.com/SkyeSharkie/status/2118589617490604211) | Opus 5.5 | [@SkyeSharkie](https://x.com/SkyeSharkie) | 0:36 | — |
@@ -389,6 +394,7 @@
 | [Haiku 5.5一笔画人脸挑战](https://x.com/Avenoxai/status/2108930079363637288) | Haiku 5.5 | [@Avenoxai](https://x.com/Avenoxai) | 0:21 | — |
 | [AI工作智能体的3D虚拟办公室](https://x.com/anxuanng/status/2110453070236922090) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
 | [平面图生成的3D日本农舍与武士宅邸对比](https://x.com/Nyxera0x/status/2125947735660486857) | Opus 5.5 | [@Nyxera0x](https://x.com/Nyxera0x) | 0:16 | — |
+| [纯代码海洋流体与鲸鱼仿真短片](https://x.com/chetaslua/status/2130677755134259355) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:10 | — |
 | [绘画风格三维世界](https://x.com/LexnLin/status/2121634005745635683) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:40 | — |
 | [浏览器水面与天空着色器场景](https://x.com/maxt3chno/status/2112213850682536223) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 1:12 | — |
 | [运动员跳远4D重建](https://x.com/higgsfield_ai/status/2102916405314330726) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:08 | — |
@@ -445,6 +451,7 @@
 | [用JS绘制自画像并配钢琴曲](https://x.com/kevin_t_ngo/status/2107462206610935857) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 0:20 | — |
 | [1:1维多利亚港香港城市三维重建](https://x.com/Kaiven_official/status/2130001936464396347) | Opus 5.5 | [@Kaiven_official](https://x.com/Kaiven_official) | 0:24 | — |
 | [3D角色舞蹈动作复刻](https://x.com/Maoku/status/2103663270616039723) | Opus 5.5 | [@Maoku](https://x.com/Maoku) | 0:20 | — |
+| [Three.js三维机器人飞行员场景](https://x.com/RezAIT00/status/2130642492303298649) | Sonnet 5.5 | [@RezAIT00](https://x.com/RezAIT00) | 0:40 | — |
 | [互动果冻压榨玩具](https://x.com/vib3coded/status/2105285992865272110) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105285992865272110) |
 | [为自制3D软件开发的卡通渲染器](https://x.com/sekiun_creation/status/2103462799976575323) | Opus 5.5 | [@sekiun_creation](https://x.com/sekiun_creation) | 0:29 | — |
 | [SpaceX助推器捕获互动模拟](https://x.com/RyanSael/status/2110389281407852962) | Opus 5.5 | [@RyanSael](https://x.com/RyanSael) | 0:34 | — |
@@ -501,6 +508,7 @@
 | [网页端 3D 僵尸动画](https://x.com/maxt3chno/status/2124902808591704448) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:35 | — |
 | [可交互的瑟斯顿几何空间](https://x.com/algekalipso/status/2112304967692484793) | Opus 5.5 | [@algekalipso](https://x.com/algekalipso) | 0:30 | — |
 | [实时三维物流模拟](https://x.com/konstantinsaifo/status/2112802541327331552) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:09 | — |
+| [Unity蒸汽朋克城市3D场景](https://x.com/rewind02/status/2130996953559298386) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:14 | — |
 | [3D 打印机模型](https://x.com/MrTacticalX/status/2121565804374180344) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:42 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2121565804374180344) |
 | [Three.js破坏引擎演示](https://x.com/Ben__Springer/status/2103517427749241133) | Opus 5.5 | [@Ben__Springer](https://x.com/Ben__Springer) | 2:31 | — |
 | [樱花](https://x.com/ZryMiller/status/2118047964019171594) | Opus 5.5 | [@ZryMiller](https://x.com/ZryMiller) | 1:00 | — |
@@ -556,6 +564,7 @@
 | [黑洞吞噬恒星动画](https://x.com/adonis_singh/status/2103816126778003746) | Opus 5.5 | [@adonis_singh](https://x.com/adonis_singh) | 0:28 | — |
 | [Three.js 3D动画视频作品](https://x.com/euviz/status/2124718701035553237) | Opus 5.5 / Sonnet 5.5 / Haiku 5.5 | [@euviz](https://x.com/euviz) | 1:20 | — |
 | [Blender与Three.js三维场景](https://x.com/aakkshhayy/status/2122180195000164838) | Opus 5.5 | [@aakkshhayy](https://x.com/aakkshhayy) | 0:23 | — |
+| [3D 巨轮建造与内部穿行动画](https://x.com/Kaiven_official/status/2130645431453720713) | Opus 5.5 | [@Kaiven_official](https://x.com/Kaiven_official) | 0:24 | — |
 | [UE5实时渲染VJ视觉片段](https://x.com/MasanoriYoshii/status/2108198854017606086) | Opus 5.5 | [@MasanoriYoshii](https://x.com/MasanoriYoshii) | 1:00 | — |
 | [赛博朋克像素艺术动画](https://x.com/L_ARCH_01/status/2103137546662515107) | Opus 5.5 | [@L_ARCH_01](https://x.com/L_ARCH_01) | 1:04 | — |
 | [带骨骼绑定的3D鲨鱼游动与撕咬动画](https://x.com/maxt3chno/status/2113934291818221665) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:27 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2113934291818221665) |

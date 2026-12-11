@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-579 works, 119 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+588 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -40,6 +40,7 @@
 | [Sketch-to-3D house design animation](https://x.com/techartist_/status/2102503719762018434) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:19 | — |
 | [3D walkthrough house from floor plan](https://x.com/everestchris6/status/2110036224320884998) | Opus 5.5 | [@everestchris6](https://x.com/everestchris6) | 0:14 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110036224320884998) |
 | [3D water simulation from video reference](https://x.com/Aurelien_Gz/status/2102479887495758076) | Opus 5.5 | [@Aurelien_Gz](https://x.com/Aurelien_Gz) | 0:22 | — |
+| [Interactive rainy alley lighting scene](https://x.com/KanaWorks_AI/status/2130907191117062567) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:40 | — |
 | [Interactive water surface simulation](https://x.com/sonia_code/status/2104320172815503463) | Opus 5.5 | [@sonia_code](https://x.com/sonia_code) | 0:18 | — |
 | [Explorable Japanese town in blossom season](https://x.com/gmi_cloud/status/2102950788641501367) | Opus 5.5 | [@gmi_cloud](https://x.com/gmi_cloud) | 1:21 | — |
 | [Blender claymation from a single prompt](https://x.com/alexalbert__/status/2102458348511879448) | Opus 5.5 | [@alexalbert__](https://x.com/alexalbert__) | 0:22 | — |
@@ -106,6 +107,7 @@
 | [Textured village map](https://x.com/rehan_shei/status/2114573844858159372) | Opus 5.5 | [@rehan_shei](https://x.com/rehan_shei) | 0:42 | — |
 | [Atlas and P-body voxel portal scene](https://x.com/legit_api/status/2111193444345667813) | Fable 5.5 (preview) | [@legit_api](https://x.com/legit_api) | 1:53 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111193444345667813) |
 | [AI self-portraits with an original piano score](https://x.com/kevin_t_ngo/status/2102878288008057171) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 0:20 | — |
+| [3D Unreal Engine and Blender scene](https://x.com/rewind02/status/2130641948059017411) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:14 | — |
 | [Coastal lookout scene generation](https://x.com/LexnLin/status/2105704408898003333) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:30 | — |
 | [One-shot coded New York cinematic scene](https://x.com/Mr_Salio/status/2111097153074470950) | Fable 5.5 (preview) | [@Mr_Salio](https://x.com/Mr_Salio) | 0:39 | — |
 | [Fog system 3D scene](https://x.com/chetanankola/status/2118631658979250631) | Opus 5.5 | [@chetanankola](https://x.com/chetanankola) | 0:23 | — |
@@ -292,6 +294,7 @@
 | [Blender 4D construction model from a 2D plan](https://x.com/dobokuya77/status/2121936943969898742) | Opus 5.5 | [@dobokuya77](https://x.com/dobokuya77) | 0:51 | — |
 | [Rigged base character in Blender](https://x.com/rewind02/status/2119035947211685947) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:04 | — |
 | [Ocean scene built from a single HTML file](https://x.com/AHSeslami/status/2112130638124138759) | Opus 5.5 | [@AHSeslami](https://x.com/AHSeslami) | 0:32 | — |
+| [Sketch-to-rigged 3D game character pipeline](https://x.com/0xKense1/status/2131034023019303040) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:16 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2131034023019303040) |
 | [Photorealistic 3D Shibuya Scramble Crossing](https://x.com/Nkondo_funtech/status/2126241762511577116) | Opus 5.5 | [@Nkondo_funtech](https://x.com/Nkondo_funtech) | 0:30 | — |
 | [Nested 3D marble zoom scene](https://x.com/RezAIT00/status/2129754548877005266) | Sonnet 5.5 | [@RezAIT00](https://x.com/RezAIT00) | 0:30 | — |
 | [City built from personal tweets](https://x.com/paularambles/status/2107125351784886642) | Opus 5.5 | [@paularambles](https://x.com/paularambles) | 0:46 | — |
@@ -300,6 +303,7 @@
 | [Toward the Beyond, a 3D journey scene](https://x.com/scottstts/status/2115883707072385445) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 1:17 | — |
 | [AI-generated visual clip](https://x.com/gizakdag/status/2117604816491085982) | Opus 5.5 | [@gizakdag](https://x.com/gizakdag) | 0:20 | — |
 | [Animated SVG astronaut on pelican riding a bicycle](https://x.com/ChrisGPT/status/2117495471346176156) | Fable 5.5 (preview) | [@ChrisGPT](https://x.com/ChrisGPT) | 0:09 | — |
+| [3D rabbit walking inside a single AI photo](https://x.com/KanaWorks_AI/status/2130992602107580482) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:38 | — |
 | [Recreation of the Food Forest animated short](https://x.com/scottstts/status/2113955828021563857) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 0:12 | — |
 | [Blender ramen shop scene](https://x.com/victormustar/status/2109922839671562534) | Opus 5.5 | [@victormustar](https://x.com/victormustar) | 0:15 | — |
 | [Black Friday warehouse 2D and 3D simulation](https://x.com/konstantinsaifo/status/2112108122126827887) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:45 | — |
@@ -315,6 +319,7 @@
 | [Moss-covered garden creature animation](https://x.com/theparuchh/status/2117293762153951564) | Opus 5.5 | [@theparuchh](https://x.com/theparuchh) | 1:53 | — |
 | [WebGL visual effects playground](https://x.com/Kubai087/status/2116207122535035178) | Opus 5.5 | [@Kubai087](https://x.com/Kubai087) | 0:52 | — |
 | [Rigged 3D character with review scene](https://x.com/sorenxet/status/2118357592946757797) | Opus 5.5 | [@sorenxet](https://x.com/sorenxet) | 0:04 | — |
+| [3D character rigging and mesh cleanup](https://x.com/0x_kern/status/2130652546700025999) | Opus 5.5 | [@0x_kern](https://x.com/0x_kern) | 0:27 | — |
 | [Adding a ring to a 3D character model via MCP](https://x.com/skyflash521/status/2111388497718423744) | Opus 5.5 | [@skyflash521](https://x.com/skyflash521) | 0:08 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111388497718423744) |
 | [Interactive 3D jelly orange in browser](https://x.com/vib3coded/status/2110665495221268915) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110665495221268915) |
 | [Claude-designed 3D robotic body](https://x.com/SkyeSharkie/status/2118589617490604211) | Opus 5.5 | [@SkyeSharkie](https://x.com/SkyeSharkie) | 0:36 | — |
@@ -389,6 +394,7 @@
 | [Single-line face drawing challenge by Haiku 5.5](https://x.com/Avenoxai/status/2108930079363637288) | Haiku 5.5 | [@Avenoxai](https://x.com/Avenoxai) | 0:21 | — |
 | [3D virtual office for AI worker agents](https://x.com/anxuanng/status/2110453070236922090) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
 | [3D Japanese farmhouse vs samurai house from floor plans](https://x.com/Nyxera0x/status/2125947735660486857) | Opus 5.5 | [@Nyxera0x](https://x.com/Nyxera0x) | 0:16 | — |
+| [Procedural ocean and whale simulation film](https://x.com/chetaslua/status/2130677755134259355) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:10 | — |
 | [Painted 3D world](https://x.com/LexnLin/status/2121634005745635683) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:40 | — |
 | [Browser water and sky shader scene](https://x.com/maxt3chno/status/2112213850682536223) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 1:12 | — |
 | [Athlete long jump reconstructed in 4D](https://x.com/higgsfield_ai/status/2102916405314330726) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:08 | — |
@@ -445,6 +451,7 @@
 | [Self-portrait drawing with piano score](https://x.com/kevin_t_ngo/status/2107462206610935857) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 0:20 | — |
 | [1:1 scale Hong Kong harbour 3D city build](https://x.com/Kaiven_official/status/2130001936464396347) | Opus 5.5 | [@Kaiven_official](https://x.com/Kaiven_official) | 0:24 | — |
 | [3D character dance replication](https://x.com/Maoku/status/2103663270616039723) | Opus 5.5 | [@Maoku](https://x.com/Maoku) | 0:20 | — |
+| [Three.js 3D robot pilot scene](https://x.com/RezAIT00/status/2130642492303298649) | Sonnet 5.5 | [@RezAIT00](https://x.com/RezAIT00) | 0:40 | — |
 | [Interactive jelly press toy](https://x.com/vib3coded/status/2105285992865272110) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105285992865272110) |
 | [Toon shader built for custom 3D software](https://x.com/sekiun_creation/status/2103462799976575323) | Opus 5.5 | [@sekiun_creation](https://x.com/sekiun_creation) | 0:29 | — |
 | [Interactive SpaceX booster catch simulation](https://x.com/RyanSael/status/2110389281407852962) | Opus 5.5 | [@RyanSael](https://x.com/RyanSael) | 0:34 | — |
@@ -501,6 +508,7 @@
 | [Browser-based 3D zombie animation](https://x.com/maxt3chno/status/2124902808591704448) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:35 | — |
 | [Interactive Thurston geometries](https://x.com/algekalipso/status/2112304967692484793) | Opus 5.5 | [@algekalipso](https://x.com/algekalipso) | 0:30 | — |
 | [Live 3D delivery simulation](https://x.com/konstantinsaifo/status/2112802541327331552) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:09 | — |
+| [Steampunk city 3D scene in Unity](https://x.com/rewind02/status/2130996953559298386) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:14 | — |
 | [3D printer model](https://x.com/MrTacticalX/status/2121565804374180344) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:42 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2121565804374180344) |
 | [Three.js destruction engine demo](https://x.com/Ben__Springer/status/2103517427749241133) | Opus 5.5 | [@Ben__Springer](https://x.com/Ben__Springer) | 2:31 | — |
 | [Cherry blossoms](https://x.com/ZryMiller/status/2118047964019171594) | Opus 5.5 | [@ZryMiller](https://x.com/ZryMiller) | 1:00 | — |
@@ -556,6 +564,7 @@
 | [Black hole swallowing a star animation](https://x.com/adonis_singh/status/2103816126778003746) | Opus 5.5 | [@adonis_singh](https://x.com/adonis_singh) | 0:28 | — |
 | [Three.js 3D animated video showcase](https://x.com/euviz/status/2124718701035553237) | Opus 5.5 / Sonnet 5.5 / Haiku 5.5 | [@euviz](https://x.com/euviz) | 1:20 | — |
 | [Blender and Three.js 3D scene](https://x.com/aakkshhayy/status/2122180195000164838) | Opus 5.5 | [@aakkshhayy](https://x.com/aakkshhayy) | 0:23 | — |
+| [3D ship construction and flythrough animation](https://x.com/Kaiven_official/status/2130645431453720713) | Opus 5.5 | [@Kaiven_official](https://x.com/Kaiven_official) | 0:24 | — |
 | [Real-time UE5 VJ visuals excerpt](https://x.com/MasanoriYoshii/status/2108198854017606086) | Opus 5.5 | [@MasanoriYoshii](https://x.com/MasanoriYoshii) | 1:00 | — |
 | [Cyberpunk pixel art animation](https://x.com/L_ARCH_01/status/2103137546662515107) | Opus 5.5 | [@L_ARCH_01](https://x.com/L_ARCH_01) | 1:04 | — |
 | [Rigged 3D shark with swim and bite animations](https://x.com/maxt3chno/status/2113934291818221665) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:27 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2113934291818221665) |

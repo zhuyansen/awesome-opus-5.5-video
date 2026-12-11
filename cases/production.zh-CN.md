@@ -1,6 +1,6 @@
 # 制作流程
 
-共 220 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 221 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@
 | [TTS语音对比解说视频制作](https://x.com/nakazakifam/status/2104803180877906110) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 5:12 | — |
 | [动画发布视频](https://x.com/higgsfield/status/2104573404552819196) | Opus 5.5 | [@higgsfield](https://x.com/higgsfield) | 1:10 | — |
 | [巴赫风格赋格曲创作](https://x.com/aug5thmusic/status/2102758849619062796) | Opus 5.5 | [@aug5thmusic](https://x.com/aug5thmusic) | 2:10 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102758849619062796) |
+| [高位下拉动作分析视频](https://x.com/heshie/status/2131054125357887903) | Opus 5.5 | [@heshie](https://x.com/heshie) | 0:48 | — |
 | [用Synthesizer V和Opus制作的歌曲](https://x.com/qibiz_me/status/2102594977264234578) | Opus 5.5 | [@qibiz_me](https://x.com/qibiz_me) | 2:23 | — |
 | [泰国经济动画解说单集](https://x.com/WaterrrMiao/status/2112122511509065797) | Opus 5.5 | [@WaterrrMiao](https://x.com/WaterrrMiao) | 9:35 | — |
 | [自建剪辑软件自我剪辑演示](https://x.com/NFT_Chen/status/2102681172367323300) | Opus 5.5 | [@NFT_Chen](https://x.com/NFT_Chen) | 0:30 | — |

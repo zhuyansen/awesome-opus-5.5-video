@@ -1,6 +1,6 @@
 # Product demos & ads
 
-298 works, 53 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+300 works, 53 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -131,6 +131,7 @@
 | [CapLog app update promo video](https://x.com/mommmkan/status/2105242269536354704) | Opus 5.5 | [@mommmkan](https://x.com/mommmkan) | 0:26 | — |
 | [Menu-scanning taste-matching app demo](https://x.com/Lovable/status/2112191630266761382) | Opus 5.5 | [@Lovable](https://x.com/Lovable) | 0:05 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112191630266761382) |
 | [Car-modifying app recreated with one Opus 5.5 prompt](https://x.com/ErnestoSOFTWARE/status/2104955803492864077) | Opus 5.5 | [@ErnestoSOFTWARE](https://x.com/ErnestoSOFTWARE) | 0:14 | — |
+| [AI bench press form analyzer demo](https://x.com/0xJeyx/status/2130733015126917238) | Opus 5.5 | [@0xJeyx](https://x.com/0xJeyx) | 0:22 | — |
 | [Product promo video generated from Zed codebase](https://x.com/op7418/status/2103300490184564849) | Opus 5.5 | [@op7418](https://x.com/op7418) | 0:51 | — |
 | [Real-time video relighting tool](https://x.com/egebese/status/2128501624524157120) | Opus 5.5 | [@egebese](https://x.com/egebese) | 0:22 | — |
 | [IoT soil-moisture watering device](https://x.com/sora19ai/status/2104114219235090574) | Opus 5.5 | [@sora19ai](https://x.com/sora19ai) | 0:35 | — |
@@ -288,6 +289,7 @@
 | [DaVinci Resolve style app for Android](https://x.com/4k_isn/status/2110398564610523199) | Opus 5.5 | [@4k_isn](https://x.com/4k_isn) | 1:42 | — |
 | [Fifteen-second motion graphics showreel](https://x.com/AntSeed/status/2104659402007703925) | Sonnet 5.5 | [@AntSeed](https://x.com/AntSeed) | 0:15 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104659402007703925) |
 | [Fan site promotional video](https://x.com/nek0n0tem0/status/2103637250420658403) | Opus 5.5 | [@nek0n0tem0](https://x.com/nek0n0tem0) | 0:15 | — |
+| [Interactive portfolio website demo](https://x.com/sajibrahmanx/status/2130682992012214774) | Opus 5.5 | [@sajibrahmanx](https://x.com/sajibrahmanx) | 1:03 | — |
 | [Product promo video via custom Skill](https://x.com/berryxia/status/2103419787565216023) | Opus 5.5 | [@berryxia](https://x.com/berryxia) | 1:01 | — |
 | [Auto-generated feature demo videos](https://x.com/okkshitij/status/2103570489071608061) | Opus 5.5 | [@okkshitij](https://x.com/okkshitij) | 0:37 | — |
 | [Code-generated 60fps commercial ad](https://x.com/Aygramm_/status/2124142792977093019) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:28 | — |

@@ -1,6 +1,6 @@
 # Model comparisons
 
-693 works, 219 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+698 works, 221 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -318,6 +318,7 @@
 | [Luxury car rental website design comparison](https://x.com/viktoroddy/status/2105226806492283286) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:12 | — |
 | [Code-generated animation model comparison](https://x.com/DanielZambrini/status/2105756266211729596) | Opus 5.5 / Sonnet 5.5 | [@DanielZambrini](https://x.com/DanielZambrini) | 1:06 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105756266211729596) |
 | [Fantasy sci-fi game level: Opus 5.5 vs GPT 6.1 Sol](https://x.com/aniketjart/status/2105102068818362637) | Opus 5.5 | [@aniketjart](https://x.com/aniketjart) | 0:50 | — |
+| [Interactive koi pond feeding comparison](https://x.com/Zyphorrl/status/2130668532962570463) | Opus 5.5 | [@Zyphorrl](https://x.com/Zyphorrl) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2130668532962570463) |
 | [Three.js solar system model comparison](https://x.com/AYi_AInotes/status/2112521204791918675) | Opus 5.5 | [@AYi_AInotes](https://x.com/AYi_AInotes) | 1:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112521204791918675) |
 | [Open-source model comparison](https://x.com/YouArtStudio/status/2112345339269112207) | Opus 5.5 | [@YouArtStudio](https://x.com/YouArtStudio) | 0:25 | — |
 | [Pelican food delivery in rain comparison](https://x.com/Stargridcompass/status/2128710425822871570) | Opus 5.5 | [@Stargridcompass](https://x.com/Stargridcompass) | 0:15 | — |
@@ -369,6 +370,7 @@
 | [Vehicle driving scene animation](https://x.com/VulKan42069/status/2105014206026383409) | Sonnet 5.5 | [@VulKan42069](https://x.com/VulKan42069) | 1:11 | — |
 | [Water simulation model comparison](https://x.com/runable_hq/status/2120097886117781660) | Opus 5.5 | [@runable_hq](https://x.com/runable_hq) | 0:06 | — |
 | [3D backgammon game comparison](https://x.com/Avenoxai/status/2110234309995200610) | Sonnet 5.5 | [@Avenoxai](https://x.com/Avenoxai) | 0:30 | — |
+| [Arcade racer generation model comparison](https://x.com/0X_Vetra/status/2131058407729734092) | Opus 5.5 / Sonnet 5.5 / Haiku 5.5 | [@0X_Vetra](https://x.com/0X_Vetra) | 0:12 | — |
 | [Samurai game: Opus 5.5 vs GPT-6 Astra](https://x.com/higgsfield_ai/status/2102899183342817578) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:15 | — |
 | [Self-promo launch video model comparison](https://x.com/motion_so/status/2105346642203546025) | Opus 5.5 | [@motion_so](https://x.com/motion_so) | 0:50 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105346642203546025) |
 | [3D helicopter build side-by-side comparison](https://x.com/LuminaBench/status/2113963313591705768) | Opus 5.5 | [@LuminaBench](https://x.com/LuminaBench) | 1:38 | — |
@@ -401,8 +403,10 @@
 | [3D animation recreation comparison](https://x.com/maxt3chno/status/2119024722516029898) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:16 | — |
 | [3D AK-47 build comparison](https://x.com/luckeyfaraday/status/2120157341102276769) | Opus 5.5 | [@luckeyfaraday](https://x.com/luckeyfaraday) | 0:21 | — |
 | [Anime combat game dev comparison](https://x.com/higgsfield_ai/status/2110449758439723292) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:30 | — |
+| [Underwater coconut house 3D comparison](https://x.com/maxt3chno/status/2130770581478133830) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:20 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2130770581478133830) |
 | [Snowy Tokyo Station in four 3D renderings](https://x.com/muku_sns/status/2123350518856597619) | Opus 5.5 | [@muku_sns](https://x.com/muku_sns) | 0:10 | — |
 | [Nokia 3310 redesign comparison](https://x.com/AIMind_Ai/status/2117595286109315107) | Opus 5.5 | [@AIMind_Ai](https://x.com/AIMind_Ai) | 0:25 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117595286109315107) |
+| [Plank form video analysis comparison](https://x.com/bynia_m/status/2130662912255557642) | Opus 5.5 | [@bynia_m](https://x.com/bynia_m) | 0:48 | — |
 | [Engine construction model comparison](https://x.com/kinderlayer/status/2116486096771043419) | Opus 5.5 | [@kinderlayer](https://x.com/kinderlayer) | 0:12 | — |
 | [Jelly DVD screensaver comparison](https://x.com/0xRhinoX/status/2117682945116774562) | Opus 5.5 | [@0xRhinoX](https://x.com/0xRhinoX) | 0:25 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117682945116774562) |
 | [Rainbow jelly model comparison](https://x.com/0xRhinoX/status/2114059647233495351) | Opus 5.5 | [@0xRhinoX](https://x.com/0xRhinoX) | 0:28 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2114059647233495351) |
@@ -534,6 +538,7 @@
 | [Side-by-side model output test](https://x.com/andriy_uiux/status/2120426989702320501) | Opus 5.5 | [@andriy_uiux](https://x.com/andriy_uiux) | 0:07 | — |
 | [Plane and waterfall scene model comparison](https://x.com/pegonch/status/2111365849793593530) | Opus 5.5 / Sonnet 5.5 | [@pegonch](https://x.com/pegonch) | 0:25 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111365849793593530) |
 | [Opus vs Codex usage cost for a video task](https://x.com/xilo2991/status/2103702707764883592) | Opus 5.5 | [@xilo2991](https://x.com/xilo2991) | 3:44 | — |
+| [Four-model island world generation comparison](https://x.com/Zyphorrl/status/2131042001516712361) | Opus 5.5 / Sonnet 5.5 / Haiku 5.5 | [@Zyphorrl](https://x.com/Zyphorrl) | 0:12 | — |
 | [Four-model 3D rose generation comparison](https://x.com/Bhavani_00007/status/2105735387973107986) | Sonnet 5.5 | [@Bhavani_00007](https://x.com/Bhavani_00007) | 0:15 | — |
 | [Pirate ship 3D scene comparison](https://x.com/vib3coded/status/2102533729746882985) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:22 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102533729746882985) |
 | [Cursed war hammer 3D modeling comparison](https://x.com/maxt3chno/status/2123911052832190818) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:40 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2123911052832190818) |

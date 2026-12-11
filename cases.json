@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-10T01:17:16.381Z",
- "updated_at": "2026-12-10T01:17:16.381Z",
+ "stats_checked_at": "2026-12-11T16:23:16.697Z",
+ "updated_at": "2026-12-11T16:23:16.697Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -1875,6 +1875,34 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2103357145110474752/img/MidQpU-3UgFCBxmB.jpg",
    "tools_reported": [],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131054125357887903",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "高位下拉动作分析视频",
+    "en": "Lateral pulldown workout analysis video"
+   },
+   "creator": {
+    "handle": "heshie",
+    "name": "Heshie Brody"
+   },
+   "original_post_url": "https://x.com/heshie/status/2131054125357887903",
+   "posted_at": "2026-12-10T15:51:11.000Z",
+   "language": "en",
+   "duration_seconds": 48,
+   "views": 784603,
+   "likes": 382,
+   "bookmarks": 495,
+   "views_checked_at": "2026-12-11T16:23:16.697Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131049944018550784/img/MpsT8WoszsEiWRBw.jpg",
+   "tools_reported": [],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -5444,6 +5472,42 @@
    "resources": []
   },
   {
+   "id": "2130708860360962541",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "读取PDF教材出题的游戏模组",
+    "en": "Game mod quizzing from study PDF"
+   },
+   "creator": {
+    "handle": "Keyfobe",
+    "name": "سلطان"
+   },
+   "original_post_url": "https://x.com/Keyfobe/status/2130708860360962541",
+   "posted_at": "2026-12-09T16:59:13.000Z",
+   "language": "ar",
+   "duration_seconds": 105,
+   "views": 362321,
+   "likes": 3741,
+   "bookmarks": 2239,
+   "views_checked_at": "2026-12-11T01:17:22.004Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130705947865513984/img/UTKhJ6lLuEJ968yN.jpg",
+   "tools_reported": [
+    "ElevenLabs"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/Keyfobe/status/2130708860360962541",
+    "length": 152,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2130708860360962541"
+   },
+   "resources": []
+  },
+  {
    "id": "2114585876160455057",
    "models": [
     "opus-5.5"
@@ -6689,6 +6753,43 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2103179469410226176/img/Ww5WUIlpDLeG_YTx.jpg",
    "tools_reported": [],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130907191117062567",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "雨夜小巷实时光影互动场景",
+    "en": "Interactive rainy alley lighting scene"
+   },
+   "creator": {
+    "handle": "KanaWorks_AI",
+    "name": "KANA｜東京AI映像"
+   },
+   "original_post_url": "https://x.com/KanaWorks_AI/status/2130907191117062567",
+   "posted_at": "2026-12-10T06:07:19.000Z",
+   "language": "ja",
+   "duration_seconds": 40,
+   "views": 292779,
+   "likes": 4381,
+   "bookmarks": 4606,
+   "views_checked_at": "2026-12-11T16:23:16.697Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130906821900820481/img/GQ58_GWTql4XfK2m.jpg",
+   "tools_reported": [
+    "Gemini",
+    "Nano Banana 3",
+    "Three.js",
+    "Vite",
+    "TypeScript",
+    "Python",
+    "NumPy",
+    "OpenCV"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -19153,6 +19254,40 @@
    "resources": []
   },
   {
+   "id": "2130920106368831511",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "持枪老鼠3D射击游戏",
+    "en": "Rat with a gun 3D game"
+   },
+   "creator": {
+    "handle": "Remi_joel_",
+    "name": "RemiDev"
+   },
+   "original_post_url": "https://x.com/Remi_joel_/status/2130920106368831511",
+   "posted_at": "2026-12-10T06:58:38.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 103551,
+   "likes": 717,
+   "bookmarks": 665,
+   "views_checked_at": "2026-12-11T16:23:16.697Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130577323279716352/img/zqvS5au24JTIhS8y.jpg",
+   "tools_reported": [
+    "Three.js",
+    "Tripo AI",
+    "Blender",
+    "Quaternius",
+    "Claude Code"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2112306978567672030",
    "models": [
     "opus-5.5"
@@ -19987,6 +20122,37 @@
     "Fable 5.2",
     "Blender MCP",
     "GPT-6 Astra"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130641948059017411",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "Blender与虚幻引擎三维场景",
+    "en": "3D Unreal Engine and Blender scene"
+   },
+   "creator": {
+    "handle": "rewind02",
+    "name": "rewind"
+   },
+   "original_post_url": "https://x.com/rewind02/status/2130641948059017411",
+   "posted_at": "2026-12-09T12:33:20.000Z",
+   "language": "en",
+   "duration_seconds": 14,
+   "views": 99657,
+   "likes": 1386,
+   "bookmarks": 1338,
+   "views_checked_at": "2026-12-11T01:17:22.004Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130641711831375872/img/hnamcWG40EQjdJgC.jpg",
+   "tools_reported": [
+    "Blender",
+    "Unreal Engine"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -40280,6 +40446,45 @@
    "resources": []
   },
   {
+   "id": "2130676295730155525",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "夜视战术射击游戏原型",
+    "en": "Night-vision tactical shooter game prototype"
+   },
+   "creator": {
+    "handle": "0xKense1",
+    "name": "Kensei"
+   },
+   "original_post_url": "https://x.com/0xKense1/status/2130676295730155525",
+   "posted_at": "2026-12-09T14:49:49.000Z",
+   "language": "en",
+   "duration_seconds": 28,
+   "views": 44041,
+   "likes": 461,
+   "bookmarks": 727,
+   "views_checked_at": "2026-12-11T01:17:22.004Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130636705069670400/img/UTFP2xvSmJ5amPlv.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Unreal Engine",
+    "Unreal MCP",
+    "Python"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/0xKense1/status/2130676361094111284",
+    "length": 1895,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2130676295730155525"
+   },
+   "resources": []
+  },
+  {
    "id": "2103293477912268813",
    "models": [
     "opus-5.5"
@@ -43233,6 +43438,42 @@
    "resources": []
   },
   {
+   "id": "2130733015126917238",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "AI卧推动作分析工具演示",
+    "en": "AI bench press form analyzer demo"
+   },
+   "creator": {
+    "handle": "0xJeyx",
+    "name": "Jey"
+   },
+   "original_post_url": "https://x.com/0xJeyx/status/2130733015126917238",
+   "posted_at": "2026-12-09T18:35:12.000Z",
+   "language": "en",
+   "duration_seconds": 22,
+   "views": 39099,
+   "likes": 381,
+   "bookmarks": 499,
+   "views_checked_at": "2026-12-11T01:17:22.004Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130467985424834560/img/AI9euKxQh4VcF-c5.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Python",
+    "MediaPipe",
+    "NumPy",
+    "OpenCV",
+    "Pillow",
+    "FFmpeg"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2102888874858959029",
    "models": [
     "opus-5.5"
@@ -45651,6 +45892,42 @@
     "source_url": "https://x.com/AxtonLiu/status/2102827887732932956",
     "length": 159,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102827887732932956"
+   },
+   "resources": []
+  },
+  {
+   "id": "2130668532962570463",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "交互式锦鲤池塘喂食对比",
+    "en": "Interactive koi pond feeding comparison"
+   },
+   "creator": {
+    "handle": "Zyphorrl",
+    "name": "Zyphor"
+   },
+   "original_post_url": "https://x.com/Zyphorrl/status/2130668532962570463",
+   "posted_at": "2026-12-09T14:18:58.000Z",
+   "language": "en",
+   "duration_seconds": 15,
+   "views": 36133,
+   "likes": 508,
+   "bookmarks": 380,
+   "views_checked_at": "2026-12-11T01:17:22.004Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130668471306330113/img/q136E1WwpgMjF-Rv.jpg",
+   "tools_reported": [
+    "Gemini 4 Argon"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/Zyphorrl/status/2130668532962570463",
+    "length": 23,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2130668532962570463"
    },
    "resources": []
   },
@@ -51724,6 +52001,36 @@
    "resources": []
   },
   {
+   "id": "2131058407729734092",
+   "models": [
+    "opus-5.5",
+    "sonnet-5.5",
+    "haiku-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "街机赛车生成多模型对比",
+    "en": "Arcade racer generation model comparison"
+   },
+   "creator": {
+    "handle": "0X_Vetra",
+    "name": "VETRA"
+   },
+   "original_post_url": "https://x.com/0X_Vetra/status/2131058407729734092",
+   "posted_at": "2026-12-10T16:08:12.000Z",
+   "language": "en",
+   "duration_seconds": 12,
+   "views": 29406,
+   "likes": 393,
+   "bookmarks": 299,
+   "views_checked_at": "2026-12-11T16:23:16.697Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131057739656826880/img/Nd9j0Z_hQNFE1Tfr.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2102899183342817578",
    "models": [
     "opus-5.5"
@@ -55015,6 +55322,44 @@
    "resources": []
   },
   {
+   "id": "2131034023019303040",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "草图转绑定3D游戏角色流程",
+    "en": "Sketch-to-rigged 3D game character pipeline"
+   },
+   "creator": {
+    "handle": "0xKense1",
+    "name": "Kensei"
+   },
+   "original_post_url": "https://x.com/0xKense1/status/2131034023019303040",
+   "posted_at": "2026-12-10T14:31:18.000Z",
+   "language": "en",
+   "duration_seconds": 16,
+   "views": 26722,
+   "likes": 354,
+   "bookmarks": 469,
+   "views_checked_at": "2026-12-11T16:23:16.697Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131032612416184320/img/zkJ7KKwntu93Lu-q.jpg",
+   "tools_reported": [
+    "Blender",
+    "Claude Code",
+    "Python"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/0xKense1/status/2131034123103867286",
+    "length": 1296,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2131034023019303040"
+   },
+   "resources": []
+  },
+  {
    "id": "2126593505887920385",
    "models": [
     "opus-5.5"
@@ -55373,6 +55718,43 @@
    "resources": []
   },
   {
+   "id": "2130770581478133830",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "水下椰子屋三维场景对比",
+    "en": "Underwater coconut house 3D comparison"
+   },
+   "creator": {
+    "handle": "maxt3chno",
+    "name": "Max"
+   },
+   "original_post_url": "https://x.com/maxt3chno/status/2130770581478133830",
+   "posted_at": "2026-12-09T21:04:29.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 26465,
+   "likes": 212,
+   "bookmarks": 121,
+   "views_checked_at": "2026-12-11T01:17:22.004Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130768995926118401/img/fv9pIv_gf59mn9Rj.jpg",
+   "tools_reported": [
+    "Blender",
+    "Fable 5.2"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/maxt3chno/status/2130770865784545652",
+    "length": 10843,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2130770581478133830"
+   },
+   "resources": []
+  },
+  {
    "id": "2129754548877005266",
    "models": [
     "sonnet-5.5"
@@ -55500,6 +55882,37 @@
     "length": 60,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117595286109315107"
    },
+   "resources": []
+  },
+  {
+   "id": "2130662912255557642",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "平板支撑视频动作分析对比",
+    "en": "Plank form video analysis comparison"
+   },
+   "creator": {
+    "handle": "bynia_m",
+    "name": "Marta Byczek"
+   },
+   "original_post_url": "https://x.com/bynia_m/status/2130662912255557642",
+   "posted_at": "2026-12-09T13:56:38.000Z",
+   "language": "pl",
+   "duration_seconds": 48,
+   "views": 26386,
+   "likes": 376,
+   "bookmarks": 360,
+   "views_checked_at": "2026-12-11T01:17:22.004Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130662858098626560/img/QfgT-Ef8Bm6h2L2e.jpg",
+   "tools_reported": [
+    "Gemini 4 Neon",
+    "MediaPipe Pose"
+   ],
+   "reference_assets": true,
+   "prompt": null,
    "resources": []
   },
   {
@@ -56420,6 +56833,43 @@
     "MiniMax Music 3"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130992602107580482",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "3D兔子角色在单张AI照片中行走",
+    "en": "3D rabbit walking inside a single AI photo"
+   },
+   "creator": {
+    "handle": "KanaWorks_AI",
+    "name": "KANA｜東京AI映像"
+   },
+   "original_post_url": "https://x.com/KanaWorks_AI/status/2130992602107580482",
+   "posted_at": "2026-12-10T11:46:42.000Z",
+   "language": "ja",
+   "duration_seconds": 38,
+   "views": 25826,
+   "likes": 402,
+   "bookmarks": 410,
+   "views_checked_at": "2026-12-11T16:23:16.697Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130992211248697344/img/U3Scitr18duJLo0F.jpg",
+   "tools_reported": [
+    "Gemini",
+    "Nano Banana 3",
+    "Three.js",
+    "Vite",
+    "TypeScript",
+    "Python",
+    "NumPy",
+    "OpenCV"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -59640,6 +60090,38 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2103558540900380672/img/XcQm6xT-lXQSfcwJ.jpg",
    "tools_reported": [],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130652546700025999",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "3D角色模型清理与骨骼绑定",
+    "en": "3D character rigging and mesh cleanup"
+   },
+   "creator": {
+    "handle": "0x_kern",
+    "name": "Kern"
+   },
+   "original_post_url": "https://x.com/0x_kern/status/2130652546700025999",
+   "posted_at": "2026-12-09T13:15:27.000Z",
+   "language": "en",
+   "duration_seconds": 27,
+   "views": 23226,
+   "likes": 251,
+   "bookmarks": 592,
+   "views_checked_at": "2026-12-11T01:17:22.004Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130652453213192193/img/SrJ037m6YMhV5bUw.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Blender",
+    "Tripo"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -69773,6 +70255,37 @@
    "resources": []
   },
   {
+   "id": "2130677755134259355",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "纯代码海洋流体与鲸鱼仿真短片",
+    "en": "Procedural ocean and whale simulation film"
+   },
+   "creator": {
+    "handle": "chetaslua",
+    "name": "Chetaslua"
+   },
+   "original_post_url": "https://x.com/chetaslua/status/2130677755134259355",
+   "posted_at": "2026-12-09T14:55:37.000Z",
+   "language": "en",
+   "duration_seconds": 10,
+   "views": 17843,
+   "likes": 365,
+   "bookmarks": 139,
+   "views_checked_at": "2026-12-11T01:17:22.004Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130677179629568000/img/uq7t_VZ6ZoBp5iaL.jpg",
+   "tools_reported": [
+    "CUDA",
+    "OptiX"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2115399473006334204",
    "models": [
     "opus-5.5"
@@ -71410,6 +71923,38 @@
    "reference_assets": false,
    "prompt": null,
    "resources": []
+  },
+  {
+   "id": "2130703091670385034",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "网页版赛博朋克赛车游戏演示",
+    "en": "Web-based cyberpunk car game demo"
+   },
+   "creator": {
+    "handle": "parazar",
+    "name": "Joseph Azar"
+   },
+   "original_post_url": "https://x.com/parazar/status/2130703091670385034",
+   "posted_at": "2026-12-09T16:36:18.000Z",
+   "language": "en",
+   "duration_seconds": 90,
+   "views": 17024,
+   "likes": 333,
+   "bookmarks": 234,
+   "views_checked_at": "2026-12-11T01:17:22.004Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130699977831698432/img/AVyqMLN6INuqJ5gx.jpg",
+   "tools_reported": [
+    "Spline"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": [
+    "https://github.com/josazar/skill-endless-scene"
+   ]
   },
   {
    "id": "2120531797008175491",
@@ -73610,6 +74155,36 @@
    "bookmarks": 116,
    "views_checked_at": "2026-12-07T12:48:01.531Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2103702053403168768/img/cFCyllb01vHmId77.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131042001516712361",
+   "models": [
+    "opus-5.5",
+    "sonnet-5.5",
+    "haiku-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "四款模型空岛场景生成对比",
+    "en": "Four-model island world generation comparison"
+   },
+   "creator": {
+    "handle": "Zyphorrl",
+    "name": "Zyphor"
+   },
+   "original_post_url": "https://x.com/Zyphorrl/status/2131042001516712361",
+   "posted_at": "2026-12-10T15:03:00.000Z",
+   "language": "en",
+   "duration_seconds": 12,
+   "views": 16056,
+   "likes": 217,
+   "bookmarks": 203,
+   "views_checked_at": "2026-12-11T16:23:16.697Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131041865839382528/img/xaaZj0ddF33wbdA-.jpg",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -79602,6 +80177,36 @@
    "resources": []
   },
   {
+   "id": "2130642492303298649",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "Three.js三维机器人飞行员场景",
+    "en": "Three.js 3D robot pilot scene"
+   },
+   "creator": {
+    "handle": "RezAIT00",
+    "name": "Rez"
+   },
+   "original_post_url": "https://x.com/RezAIT00/status/2130642492303298649",
+   "posted_at": "2026-12-09T12:35:30.000Z",
+   "language": "en",
+   "duration_seconds": 40,
+   "views": 13446,
+   "likes": 287,
+   "bookmarks": 106,
+   "views_checked_at": "2026-12-11T01:17:22.004Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130641387267727361/img/fraV1qyDfW_ZpUK5.jpg",
+   "tools_reported": [
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2105285992865272110",
    "models": [
     "opus-5.5"
@@ -84104,6 +84709,36 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2103546866164252674/img/SBsRA8kgw5DoM4v8.jpg",
    "tools_reported": [
     "TesanaAI"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130710275728769509",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "AI编导短片《织机》",
+    "en": "The Loom AI-directed short film"
+   },
+   "creator": {
+    "handle": "RileyRalmuto",
+    "name": "Riley Coyote"
+   },
+   "original_post_url": "https://x.com/RileyRalmuto/status/2130710275728769509",
+   "posted_at": "2026-12-09T17:04:51.000Z",
+   "language": "en",
+   "duration_seconds": 377,
+   "views": 11943,
+   "likes": 248,
+   "bookmarks": 215,
+   "views_checked_at": "2026-12-11T01:17:22.004Z",
+   "thumbnail_url": "https://pbs.twimg.com/media/HZHNj6DWsAAd6g1.jpg",
+   "tools_reported": [
+    "ElevenLabs"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -88669,6 +89304,37 @@
    "thumbnail_url": "https://pbs.twimg.com/media/HWYXceTX0AAzDrp.jpg",
    "tools_reported": [
     "Paper"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130996953559298386",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "Unity蒸汽朋克城市3D场景",
+    "en": "Steampunk city 3D scene in Unity"
+   },
+   "creator": {
+    "handle": "rewind02",
+    "name": "rewind"
+   },
+   "original_post_url": "https://x.com/rewind02/status/2130996953559298386",
+   "posted_at": "2026-12-10T12:04:00.000Z",
+   "language": "en",
+   "duration_seconds": 14,
+   "views": 10366,
+   "likes": 148,
+   "bookmarks": 117,
+   "views_checked_at": "2026-12-11T16:23:16.697Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130996881534730241/img/sGZKEgFKv8ZValM_.jpg",
+   "tools_reported": [
+    "Blender",
+    "Unity"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -94481,6 +95147,38 @@
    "resources": []
   },
   {
+   "id": "2130866509480395151",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "双角色45秒对话短篇动画",
+    "en": "Two-character 45-second dialogue short anime"
+   },
+   "creator": {
+    "handle": "wtry1102",
+    "name": "WTR"
+   },
+   "original_post_url": "https://x.com/wtry1102/status/2130866509480395151",
+   "posted_at": "2026-12-10T03:25:40.000Z",
+   "language": "ja",
+   "duration_seconds": 45,
+   "views": 8295,
+   "likes": 125,
+   "bookmarks": 108,
+   "views_checked_at": "2026-12-11T16:23:16.697Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130864743212879873/img/hYwTd-3nUrvE_YGk.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "CapCut",
+    "HappyWan"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103596650401018048",
    "models": [
     "opus-5.5"
@@ -97700,6 +98398,62 @@
     "length": 326,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103664956482941143"
    },
+   "resources": []
+  },
+  {
+   "id": "2130682992012214774",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "交互式个人作品集网站演示",
+    "en": "Interactive portfolio website demo"
+   },
+   "creator": {
+    "handle": "sajibrahmanx",
+    "name": "Sajib Rahman"
+   },
+   "original_post_url": "https://x.com/sajibrahmanx/status/2130682992012214774",
+   "posted_at": "2026-12-09T15:16:26.000Z",
+   "language": "en",
+   "duration_seconds": 63,
+   "views": 7409,
+   "likes": 176,
+   "bookmarks": 47,
+   "views_checked_at": "2026-12-11T01:17:22.004Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130682696619941889/img/f-9HcdS5Nxghp_bt.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130645431453720713",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "3D 巨轮建造与内部穿行动画",
+    "en": "3D ship construction and flythrough animation"
+   },
+   "creator": {
+    "handle": "Kaiven_official",
+    "name": "Kaiven"
+   },
+   "original_post_url": "https://x.com/Kaiven_official/status/2130645431453720713",
+   "posted_at": "2026-12-09T12:47:10.000Z",
+   "language": "en",
+   "duration_seconds": 24,
+   "views": 7326,
+   "likes": 114,
+   "bookmarks": 129,
+   "views_checked_at": "2026-12-11T01:17:22.004Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130644187133661184/img/7s4sAnK7ou99aK2v.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {

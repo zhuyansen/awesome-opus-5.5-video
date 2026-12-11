@@ -1,6 +1,6 @@
 # Music, editing & production
 
-220 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+221 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@
 | [TTS comparison explainer video production](https://x.com/nakazakifam/status/2104803180877906110) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 5:12 | — |
 | [Animated Launch Video](https://x.com/higgsfield/status/2104573404552819196) | Opus 5.5 | [@higgsfield](https://x.com/higgsfield) | 1:10 | — |
 | [Bach-style fugue composition](https://x.com/aug5thmusic/status/2102758849619062796) | Opus 5.5 | [@aug5thmusic](https://x.com/aug5thmusic) | 2:10 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102758849619062796) |
+| [Lateral pulldown workout analysis video](https://x.com/heshie/status/2131054125357887903) | Opus 5.5 | [@heshie](https://x.com/heshie) | 0:48 | — |
 | [Song made with Synthesizer V and Opus](https://x.com/qibiz_me/status/2102594977264234578) | Opus 5.5 | [@qibiz_me](https://x.com/qibiz_me) | 2:23 | — |
 | [Thailand economy animated explainer episode](https://x.com/WaterrrMiao/status/2112122511509065797) | Opus 5.5 | [@WaterrrMiao](https://x.com/WaterrrMiao) | 9:35 | — |
 | [Self-built video editor animates its own edit](https://x.com/NFT_Chen/status/2102681172367323300) | Opus 5.5 | [@NFT_Chen](https://x.com/NFT_Chen) | 0:30 | — |
