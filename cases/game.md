@@ -1,6 +1,6 @@
 # Games
 
-528 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+529 works, 67 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -368,6 +368,7 @@
 | [Classic game recreation by multiple AI models](https://x.com/ChrisGPT/status/2103561098930880952) | Opus 5.5 | [@ChrisGPT](https://x.com/ChrisGPT) | 0:36 | — |
 | [Original game built in 24 hours](https://x.com/violettaseki/status/2119240856981107074) | Opus 5.5 | [@violettaseki](https://x.com/violettaseki) | 0:55 | — |
 | [2.5D platformer game prototype](https://x.com/wholyv/status/2128794743891210510) | Sonnet 5.5 | [@wholyv](https://x.com/wholyv) | 0:59 | — |
+| [Hospital night guard zombie shooting game](https://x.com/luccacerf/status/2131196313026920475) | Opus 5.5 / Sonnet 5.5 | [@luccacerf](https://x.com/luccacerf) | 2:38 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2131196313026920475) |
 | [Kong Royale multiplayer battle royale](https://x.com/_MaxBlade/status/2111164202891059422) | Opus 5.5 | [@_MaxBlade](https://x.com/_MaxBlade) | 1:12 | — |
 | [Battle royale game prototype](https://x.com/ruku_practice/status/2103099638517813292) | Opus 5.5 | [@ruku_practice](https://x.com/ruku_practice) | 0:49 | — |
 | [Transformer combat browser game](https://x.com/scottstts/status/2103848386910683142) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 4:51 | — |

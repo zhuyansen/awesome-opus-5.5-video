@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-11T16:23:16.697Z",
- "updated_at": "2026-12-11T16:23:16.697Z",
+ "stats_checked_at": "2026-12-12T01:17:17.002Z",
+ "updated_at": "2026-12-12T01:17:17.002Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -57353,6 +57353,36 @@
    "resources": []
   },
   {
+   "id": "2131087490769637502",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "五分钟视觉创作演示",
+    "en": "Five-minute visual creation demo"
+   },
+   "creator": {
+    "handle": "Aurelien_Gz",
+    "name": "Aurelien"
+   },
+   "original_post_url": "https://x.com/Aurelien_Gz/status/2131087490769637502",
+   "posted_at": "2026-12-10T18:03:46.000Z",
+   "language": "en",
+   "duration_seconds": 32,
+   "views": 25428,
+   "likes": 485,
+   "bookmarks": 407,
+   "views_checked_at": "2026-12-12T01:17:17.002Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131085853959020544/img/s7I8YGHwfPLJvdkh.jpg",
+   "tools_reported": [
+    "Nano Banana 3"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2115203917277716899",
    "models": [
     "opus-5.5"
@@ -70536,6 +70566,50 @@
    "resources": []
   },
   {
+   "id": "2131196313026920475",
+   "models": [
+    "opus-5.5",
+    "sonnet-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "医院夜班守卫丧尸射击游戏",
+    "en": "Hospital night guard zombie shooting game"
+   },
+   "creator": {
+    "handle": "luccacerf",
+    "name": "Lucca Cerf"
+   },
+   "original_post_url": "https://x.com/luccacerf/status/2131196313026920475",
+   "posted_at": "2026-12-11T01:16:11.000Z",
+   "language": "en",
+   "duration_seconds": 158,
+   "views": 17768,
+   "likes": 182,
+   "bookmarks": 195,
+   "views_checked_at": "2026-12-12T01:17:17.002Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131195670681825281/img/wd-_0CbgtdiMPyUx.jpg",
+   "tools_reported": [
+    "Tripo H3.5",
+    "Nano Banana 3",
+    "Claude Code",
+    "GPT-6.2 Astra",
+    "GPT-6.2 Sol",
+    "Gemini 4 Neon",
+    "Mixamo",
+    "Three.js"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/luccacerf/status/2131196313026920475",
+    "length": 135,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2131196313026920475"
+   },
+   "resources": []
+  },
+  {
    "id": "2103433947040415996",
    "models": [
     "opus-5.5"
@@ -77935,6 +78009,36 @@
    "views_checked_at": "2026-12-07T12:48:01.531Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127349213235204096/img/JkapWjhLi37Tw9N2.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131147010770100657",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "果冻物理模拟对比",
+    "en": "Jelly physics simulation comparison"
+   },
+   "creator": {
+    "handle": "vib3coded",
+    "name": "Vib3Coded"
+   },
+   "original_post_url": "https://x.com/vib3coded/status/2131147010770100657",
+   "posted_at": "2026-12-10T22:00:16.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 14206,
+   "likes": 117,
+   "bookmarks": 39,
+   "views_checked_at": "2026-12-12T01:17:17.002Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131146954797088768/img/cjA2Hi50cozBAiC_.jpg",
+   "tools_reported": [
+    "GPT-6.3 Astra"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -86431,6 +86535,38 @@
    "resources": []
   },
   {
+   "id": "2131095462975291865",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "Blender 3D 任务对比",
+    "en": "Blender 3D task comparison"
+   },
+   "creator": {
+    "handle": "maxt3chno",
+    "name": "Max"
+   },
+   "original_post_url": "https://x.com/maxt3chno/status/2131095462975291865",
+   "posted_at": "2026-12-10T18:35:26.000Z",
+   "language": "en",
+   "duration_seconds": 13,
+   "views": 11401,
+   "likes": 113,
+   "bookmarks": 59,
+   "views_checked_at": "2026-12-12T01:17:17.002Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131095039761645568/img/25Oj_AD8qd5EW4es.jpg",
+   "tools_reported": [
+    "Gemini 4 Hydrogen",
+    "Blender",
+    "Blender MCP"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2114084322227503206",
    "models": [
     "opus-5.5"
@@ -87088,6 +87224,36 @@
    "views_checked_at": "2026-12-07T12:48:01.531Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115470154310041601/img/6tEwLQ5Y3j9vVAYN.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131088271446863891",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "AI 健身动作教练演示",
+    "en": "AI gym form coach demo"
+   },
+   "creator": {
+    "handle": "0xJeyx",
+    "name": "Jey"
+   },
+   "original_post_url": "https://x.com/0xJeyx/status/2131088271446863891",
+   "posted_at": "2026-12-10T18:06:52.000Z",
+   "language": "en",
+   "duration_seconds": 11,
+   "views": 11203,
+   "likes": 123,
+   "bookmarks": 163,
+   "views_checked_at": "2026-12-12T01:17:17.002Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131065022512078848/img/J_bCAoPx49YeM3lP.jpg",
+   "tools_reported": [
+    "MediaPipe"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []

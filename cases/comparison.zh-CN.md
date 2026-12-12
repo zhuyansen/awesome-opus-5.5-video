@@ -1,6 +1,6 @@
 # 模型对比
 
-共 698 个作品，其中 221 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 700 个作品，其中 221 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -566,6 +566,7 @@
 | [同一提示词的效果、耗时与成本对比](https://x.com/notjazii/status/2114837324521783564) | Sonnet 5.5 | [@notjazii](https://x.com/notjazii) | 0:34 | — |
 | [三个模型生成的灯塔场景对比](https://x.com/EnvolDev/status/2114037839281508431) | Opus 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
 | [果冻花园3D模型对比](https://x.com/marcthecreatorr/status/2110057849653002459) | Opus 5.5 | [@marcthecreatorr](https://x.com/marcthecreatorr) | 0:42 | — |
+| [果冻物理模拟对比](https://x.com/vib3coded/status/2131147010770100657) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:20 | — |
 | [鹈鹕开跑车动画模型对比](https://x.com/noclipepe/status/2112534811466223703) | Opus 5.5 / Haiku 5.5 | [@noclipepe](https://x.com/noclipepe) | 0:24 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112534811466223703) |
 | [雨夜拉面巷3D高斯泼溅对比](https://x.com/teddyaisi/status/2129454770297688133) | Opus 5.5 | [@teddyaisi](https://x.com/teddyaisi) | 0:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2129454770297688133) |
 | [闹鬼房屋网站对比](https://x.com/keydol123/status/2116556350130163783) | Opus 5.5 | [@keydol123](https://x.com/keydol123) | 0:24 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2116556350130163783) |
@@ -622,6 +623,7 @@
 | [3D像素艺术橱窗对比](https://x.com/AIMind_Ai/status/2119053573526901001) | Opus 5.5 / Fable 5.5 (preview) | [@AIMind_Ai](https://x.com/AIMind_Ai) | 0:20 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2119053573526901001) |
 | [无人机概念重建测试](https://x.com/ruben_kostard/status/2120611187641434527) | Opus 5.5 | [@ruben_kostard](https://x.com/ruben_kostard) | 0:30 | — |
 | [Opus 5.5对比GPT-6 Astra背景生成](https://x.com/EnvolDev/status/2111115013398352298) | Opus 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
+| [Blender 3D 任务对比](https://x.com/maxt3chno/status/2131095462975291865) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:13 | — |
 | [风暴灯塔场景生成对比](https://x.com/EnvolDev/status/2123091774520623462) | Opus 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
 | [日本安宅船水上要塞场景对比](https://x.com/vib3coded/status/2125766986344862095) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:16 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2125766986344862095) |
 | [Devin 中的同题构建对比](https://x.com/Da7_Tech/status/2117033509470839233) | Sonnet 5.5 | [@Da7_Tech](https://x.com/Da7_Tech) | 0:25 | — |

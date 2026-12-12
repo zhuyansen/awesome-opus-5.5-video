@@ -1,6 +1,6 @@
 # 动效设计
 
-共 395 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 396 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -221,6 +221,7 @@
 | [雨林立体书的五种动画风格](https://x.com/pradeepXkapoor/status/2124585991663153497) | Opus 5.5 | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 0:28 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2124585991663153497) |
 | [基于技能构建的动态界面](https://x.com/saluiux/status/2123752991694205295) | Opus 5.5 | [@saluiux](https://x.com/saluiux) | 0:14 | — |
 | [无需关键帧的键盘打字动画](https://x.com/seeconvm/status/2110770664101527568) | Opus 5.5 | [@seeconvm](https://x.com/seeconvm) | 0:12 | — |
+| [五分钟视觉创作演示](https://x.com/Aurelien_Gz/status/2131087490769637502) | Opus 5.5 | [@Aurelien_Gz](https://x.com/Aurelien_Gz) | 0:32 | — |
 | [TypingMind的Logo揭示动效视频](https://x.com/tdinh_me/status/2103704250329301409) | Opus 5.5 | [@tdinh_me](https://x.com/tdinh_me) | 0:21 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103704250329301409) |
 | [古代宫廷庭院剑斗短片](https://x.com/Viniai_/status/2109906127035187408) | Opus 5.5 | [@Viniai_](https://x.com/Viniai_) | 0:30 | — |
 | [代码绘画动画](https://x.com/chetaslua/status/2106833074302710023) | Fable 5.5 (preview) | [@chetaslua](https://x.com/chetaslua) | 0:44 | — |

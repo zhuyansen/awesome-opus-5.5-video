@@ -1,6 +1,6 @@
 # 产品广告
 
-共 300 个作品，其中 53 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 301 个作品，其中 53 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -257,6 +257,7 @@
 | [非官方Theranos广告](https://x.com/kevin_t_ngo/status/2112877982239096988) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 1:04 | — |
 | [电影感三维滚动品牌网站](https://x.com/janm_uiux/status/2116972762514207070) | Opus 5.5 | [@janm_uiux](https://x.com/janm_uiux) | 0:09 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2116972762514207070) |
 | [极简风格网站首屏界面设计](https://x.com/dokaNjs/status/2128452012979126311) | Opus 5.5 | [@dokaNjs](https://x.com/dokaNjs) | 0:19 | — |
+| [AI 健身动作教练演示](https://x.com/0xJeyx/status/2131088271446863891) | Opus 5.5 | [@0xJeyx](https://x.com/0xJeyx) | 0:11 | — |
 | [30分钟搭建的资讯回顾工具](https://x.com/itsrishabh/status/2103885966205124975) | Opus 5.5 | [@itsrishabh](https://x.com/itsrishabh) | 0:45 | — |
 | [审计AI代理商业主张的工具](https://x.com/Argona0x/status/2103589768353526049) | Opus 5.5 | [@Argona0x](https://x.com/Argona0x) | 0:30 | — |
 | [卡车卸货机器人模拟](https://x.com/konstantinsaifo/status/2119996244525543498) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:34 | — |

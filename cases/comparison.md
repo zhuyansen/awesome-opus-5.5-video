@@ -1,6 +1,6 @@
 # Model comparisons
 
-698 works, 221 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+700 works, 221 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -566,6 +566,7 @@
 | [Same-prompt build test with time and cost](https://x.com/notjazii/status/2114837324521783564) | Sonnet 5.5 | [@notjazii](https://x.com/notjazii) | 0:34 | — |
 | [Lighthouse scene built by three models](https://x.com/EnvolDev/status/2114037839281508431) | Opus 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
 | [Jelly Garden 3D model comparison](https://x.com/marcthecreatorr/status/2110057849653002459) | Opus 5.5 | [@marcthecreatorr](https://x.com/marcthecreatorr) | 0:42 | — |
+| [Jelly physics simulation comparison](https://x.com/vib3coded/status/2131147010770100657) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:20 | — |
 | [Pelican driving roadster model comparison](https://x.com/noclipepe/status/2112534811466223703) | Opus 5.5 / Haiku 5.5 | [@noclipepe](https://x.com/noclipepe) | 0:24 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112534811466223703) |
 | [Rainy ramen alley 3D splatting comparison](https://x.com/teddyaisi/status/2129454770297688133) | Opus 5.5 | [@teddyaisi](https://x.com/teddyaisi) | 0:20 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2129454770297688133) |
 | [Haunted house website comparison](https://x.com/keydol123/status/2116556350130163783) | Opus 5.5 | [@keydol123](https://x.com/keydol123) | 0:24 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2116556350130163783) |
@@ -622,6 +623,7 @@
 | [3D pixel art shop window comparison](https://x.com/AIMind_Ai/status/2119053573526901001) | Opus 5.5 / Fable 5.5 (preview) | [@AIMind_Ai](https://x.com/AIMind_Ai) | 0:20 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2119053573526901001) |
 | [UAV concept reconstruction test](https://x.com/ruben_kostard/status/2120611187641434527) | Opus 5.5 | [@ruben_kostard](https://x.com/ruben_kostard) | 0:30 | — |
 | [Opus 5.5 vs GPT-6 Astra background generation](https://x.com/EnvolDev/status/2111115013398352298) | Opus 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
+| [Blender 3D task comparison](https://x.com/maxt3chno/status/2131095462975291865) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:13 | — |
 | [Stormbreak Lighthouse scene comparison](https://x.com/EnvolDev/status/2123091774520623462) | Opus 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
 | [Japanese floating fortress scene comparison](https://x.com/vib3coded/status/2125766986344862095) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:16 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2125766986344862095) |
 | [Side-by-side build test in Devin](https://x.com/Da7_Tech/status/2117033509470839233) | Sonnet 5.5 | [@Da7_Tech](https://x.com/Da7_Tech) | 0:25 | — |

@@ -1,6 +1,6 @@
 # Motion graphics & UI
 
-395 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+396 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -221,6 +221,7 @@
 | [Rainforest pop-up book in five animation styles](https://x.com/pradeepXkapoor/status/2124585991663153497) | Opus 5.5 | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 0:28 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2124585991663153497) |
 | [Live animated UI built with skills](https://x.com/saluiux/status/2123752991694205295) | Opus 5.5 | [@saluiux](https://x.com/saluiux) | 0:14 | — |
 | [Keyboard typing animation without keyframes](https://x.com/seeconvm/status/2110770664101527568) | Opus 5.5 | [@seeconvm](https://x.com/seeconvm) | 0:12 | — |
+| [Five-minute visual creation demo](https://x.com/Aurelien_Gz/status/2131087490769637502) | Opus 5.5 | [@Aurelien_Gz](https://x.com/Aurelien_Gz) | 0:32 | — |
 | [Logo reveal motion design for TypingMind](https://x.com/tdinh_me/status/2103704250329301409) | Opus 5.5 | [@tdinh_me](https://x.com/tdinh_me) | 0:21 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103704250329301409) |
 | [Ancient royal courtyard sword fight](https://x.com/Viniai_/status/2109906127035187408) | Opus 5.5 | [@Viniai_](https://x.com/Viniai_) | 0:30 | — |
 | [Code-painted animation](https://x.com/chetaslua/status/2106833074302710023) | Fable 5.5 (preview) | [@chetaslua](https://x.com/chetaslua) | 0:44 | — |
