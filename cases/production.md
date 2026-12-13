@@ -1,6 +1,6 @@
 # Music, editing & production
 
-221 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+222 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -130,6 +130,7 @@
 | [CAD drafting workflow demo](https://x.com/hAru_mAki_ch/status/2103698137730924839) | Opus 5.5 | [@hAru_mAki_ch](https://x.com/hAru_mAki_ch) | 0:21 | — |
 | [Multi-agent video production workflow](https://x.com/canghe/status/2129623487350521893) | Opus 5.5 | [@canghe](https://x.com/canghe) | 3:11 | — |
 | [Supper Run animated short with color grading](https://x.com/aimikoda/status/2111256122040406443) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:57 | — |
+| [Automated documentary via cinema engine](https://x.com/angelomanalo_/status/2131426284790292891) | Opus 5.5 | [@angelomanalo_](https://x.com/angelomanalo_) | 1:13 | — |
 | [Code-edited video pushed into a Jianying draft](https://x.com/leaf_sanren/status/2116164468015337516) | Opus 5.5 | [@leaf_sanren](https://x.com/leaf_sanren) | 0:16 | — |
 | [FreeCAD making-of video](https://x.com/hAru_mAki_ch/status/2103645693265219838) | Opus 5.5 | [@hAru_mAki_ch](https://x.com/hAru_mAki_ch) | 1:46 | — |
 | [AI-composed Baroque trio sonata](https://x.com/aug5thmusic/status/2103549625076752493) | Opus 5.5 | [@aug5thmusic](https://x.com/aug5thmusic) | 1:46 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103549625076752493) |

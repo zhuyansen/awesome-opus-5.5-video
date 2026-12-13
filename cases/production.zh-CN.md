@@ -1,6 +1,6 @@
 # 制作流程
 
-共 221 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 222 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -130,6 +130,7 @@
 | [CAD制图工作流演示](https://x.com/hAru_mAki_ch/status/2103698137730924839) | Opus 5.5 | [@hAru_mAki_ch](https://x.com/hAru_mAki_ch) | 0:21 | — |
 | [多智能体协作视频制作](https://x.com/canghe/status/2129623487350521893) | Opus 5.5 | [@canghe](https://x.com/canghe) | 3:11 | — |
 | [《晚餐之跑》动画调色与升频处理](https://x.com/aimikoda/status/2111256122040406443) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:57 | — |
+| [电影引擎自动制作纪录片](https://x.com/angelomanalo_/status/2131426284790292891) | Opus 5.5 | [@angelomanalo_](https://x.com/angelomanalo_) | 1:13 | — |
 | [代码剪辑视频导入剪映草稿](https://x.com/leaf_sanren/status/2116164468015337516) | Opus 5.5 | [@leaf_sanren](https://x.com/leaf_sanren) | 0:16 | — |
 | [FreeCAD制作过程视频](https://x.com/hAru_mAki_ch/status/2103645693265219838) | Opus 5.5 | [@hAru_mAki_ch](https://x.com/hAru_mAki_ch) | 1:46 | — |
 | [AI创作的巴洛克风格三重奏奏鸣曲](https://x.com/aug5thmusic/status/2103549625076752493) | Opus 5.5 | [@aug5thmusic](https://x.com/aug5thmusic) | 1:46 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103549625076752493) |

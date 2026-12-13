@@ -1,6 +1,6 @@
 # Product demos & ads
 
-301 works, 53 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+303 works, 53 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -179,6 +179,7 @@
 | [Run&Grow app showcase](https://x.com/utkarshbuilds_/status/2104039850060173761) | Opus 5.5 | [@utkarshbuilds_](https://x.com/utkarshbuilds_) | 0:15 | — |
 | [Promo video for a science-based book](https://x.com/M_Adrian2/status/2103904736160120935) | Opus 5.5 | [@M_Adrian2](https://x.com/M_Adrian2) | 1:00 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103904736160120935) |
 | [Dashboard redesign prototype](https://x.com/PostiauxCharles/status/2117624804664647707) | Opus 5.5 | [@PostiauxCharles](https://x.com/PostiauxCharles) | 0:14 | — |
+| [Basketball jump shot frame analyzer](https://x.com/0xJeyx/status/2131466158809153704) | Opus 5.5 | [@0xJeyx](https://x.com/0xJeyx) | 0:23 | — |
 | [Directed-camera product ad spot](https://x.com/aresotik/status/2105356128129597559) | Opus 5.5 | [@aresotik](https://x.com/aresotik) | 0:49 | — |
 | [Concept browser interface demo](https://x.com/thegenioo/status/2126649684781379645) | Opus 5.5 | [@thegenioo](https://x.com/thegenioo) | 0:50 | — |
 | [Campaign video for preserving an API model](https://x.com/Sophty_/status/2123338829524586994) | Opus 5.5 | [@Sophty_](https://x.com/Sophty_) | 0:38 | — |
@@ -249,6 +250,7 @@
 | [Higgsfield competitor product build](https://x.com/viktoroddy/status/2103533275834896657) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 10:04 | — |
 | [MotionSites AI launch video](https://x.com/viktoroddy/status/2103802280617402509) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:54 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103802280617402509) |
 | [Native macOS coding agent app](https://x.com/chaaai/status/2109563099703660773) | Opus 5.5 | [@chaaai](https://x.com/chaaai) | 0:35 | — |
+| [Prompt-built website design demo](https://x.com/iamtanzil_/status/2131353049277067498) | Opus 5.5 | [@iamtanzil_](https://x.com/iamtanzil_) | 0:23 | — |
 | [Product launch video replicating brand UI](https://x.com/steventey/status/2103843311807349148) | Opus 5.5 | [@steventey](https://x.com/steventey) | 0:15 | — |
 | [Amber glass bottle CGI product ad](https://x.com/Y0urDumble/status/2114084322227503206) | Opus 5.5 | [@Y0urDumble](https://x.com/Y0urDumble) | 0:15 | — |
 | [Yacht owner dashboard](https://x.com/konstantinsaifo/status/2113161829891686767) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:31 | — |

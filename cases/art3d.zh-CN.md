@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 588 个作品，其中 120 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 594 个作品，其中 120 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -171,6 +171,7 @@
 | [代码构建的机械拆解场景](https://x.com/RoundtableSpace/status/2116390960259379560) | Opus 5.5 | [@RoundtableSpace](https://x.com/RoundtableSpace) | 0:24 | — |
 | [AI雕琢的3D帆船场景](https://x.com/MengTo/status/2103122947133309311) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:08 | — |
 | [精细汽车3D场景](https://x.com/klattkev/status/2111189894517375117) | Opus 5.5 | [@klattkev](https://x.com/klattkev) | 0:34 | — |
+| [三维群山飞行短片与网页游戏](https://x.com/DerekNee/status/2131346725185175783) | Opus 5.5 | [@DerekNee](https://x.com/DerekNee) | 0:30 | — |
 | [重制的游戏环境](https://x.com/cicicic66386703/status/2114595597449904465) | Opus 5.5 | [@cicicic66386703](https://x.com/cicicic66386703) | 1:08 | — |
 | [真实感燃烧模拟](https://x.com/LexnLin/status/2114370856810107201) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:20 | — |
 | [滑雪屋三维机电管线仿真](https://x.com/Solvaix/status/2128581214688715224) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:25 | — |
@@ -273,6 +274,7 @@
 | [浏览器池房世界](https://x.com/Ben__Springer/status/2119915615351693483) | Opus 5.5 | [@Ben__Springer](https://x.com/Ben__Springer) | 0:56 | — |
 | [实时光线追踪球体WebGL演示](https://x.com/akiy_8/status/2103434383218872503) | Opus 5.5 | [@akiy_8](https://x.com/akiy_8) | 0:15 | — |
 | [程序化海天场景游艇模拟器](https://x.com/maxt3chno/status/2121296570872107145) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 1:36 | — |
+| [交互式3D房屋建造四阶段演示](https://x.com/0x_kern/status/2131286680506077280) | Opus 5.5 | [@0x_kern](https://x.com/0x_kern) | 0:18 | — |
 | [程序化编织岛屿](https://x.com/krisyangdev/status/2116887799274299512) | Opus 5.5 | [@krisyangdev](https://x.com/krisyangdev) | 0:15 | — |
 | [红斗篷兜帽猎人游戏角色建模与动画](https://x.com/rewind02/status/2115779810932728259) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:04 | — |
 | [机器人拣货前置仓模拟](https://x.com/anxuanng/status/2116911893344383252) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:25 | — |
@@ -308,6 +310,7 @@
 | [Blender拉面店场景](https://x.com/victormustar/status/2109922839671562534) | Opus 5.5 | [@victormustar](https://x.com/victormustar) | 0:15 | — |
 | [黑色星期五仓库2D与3D模拟](https://x.com/konstantinsaifo/status/2112108122126827887) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:45 | — |
 | [土耳其大理石纹模拟引擎](https://x.com/dhruvalgolakiya/status/2105705406958067765) | Opus 5.5 | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | 0:51 | — |
+| [Three.js 3D汽车模型](https://x.com/bebuu_ai/status/2131388129177174182) | Opus 5.5 | [@bebuu_ai](https://x.com/bebuu_ai) | 0:24 | — |
 | [浏览器十亿三角形渲染演示](https://x.com/sara_kumodeck/status/2117062532439671028) | Opus 5.5 | [@sara_kumodeck](https://x.com/sara_kumodeck) | 0:10 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2117062532439671028) |
 | [机械玻璃水母三维模拟](https://x.com/0x_fokki/status/2116968438296150116) | Opus 5.5 | [@0x_fokki](https://x.com/0x_fokki) | 0:16 | — |
 | [浏览器中运行的开放世界岛屿](https://x.com/prasenx/status/2114821178959565267) | Opus 5.5 | [@prasenx](https://x.com/prasenx) | 0:30 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2114821178959565267) |
@@ -397,6 +400,7 @@
 | [纯代码海洋流体与鲸鱼仿真短片](https://x.com/chetaslua/status/2130677755134259355) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:10 | — |
 | [绘画风格三维世界](https://x.com/LexnLin/status/2121634005745635683) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:40 | — |
 | [浏览器水面与天空着色器场景](https://x.com/maxt3chno/status/2112213850682536223) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 1:12 | — |
+| [单网格3D角色拆解与骨骼动画](https://x.com/Lumitri_x/status/2131434808739836356) | Opus 5.5 | [@Lumitri_x](https://x.com/Lumitri_x) | 0:43 | — |
 | [运动员跳远4D重建](https://x.com/higgsfield_ai/status/2102916405314330726) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:08 | — |
 | [悬崖边室内场景](https://x.com/LexnLin/status/2117760169480442201) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:45 | — |
 | [Blender 3D模型迭代优化](https://x.com/evilrabbit_/status/2126976460724564358) | Opus 5.5 | [@evilrabbit_](https://x.com/evilrabbit_) | 0:44 | — |
@@ -520,6 +524,7 @@
 | [批量生成的3D服装角色](https://x.com/andreintg/status/2122348362611486768) | Opus 5.5 | [@andreintg](https://x.com/andreintg) | 0:13 | — |
 | [汉堡市政厅程序化3D重建](https://x.com/rewind02/status/2107843285737738656) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 1:26 | — |
 | [实时动画 PBR 点云](https://x.com/BrittaniNatali/status/2116206474959684042) | Opus 5.5 | [@BrittaniNatali](https://x.com/BrittaniNatali) | 1:04 | — |
+| [日本1:1全境3D建筑与城市漫游](https://x.com/Kaiven_official/status/2131355057287581977) | Opus 5.5 | [@Kaiven_official](https://x.com/Kaiven_official) | 1:54 | — |
 | [耗时30小时搭建的3D高速服务区场景](https://x.com/Kashiko_AIart/status/2112030342240694323) | Opus 5.5 | [@Kashiko_AIart](https://x.com/Kashiko_AIart) | 0:36 | — |
 | [海洋场景中加入的巨兽](https://x.com/KanaWorks_AI/status/2110349862487375873) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:25 | — |
 | [点云生成地形模型](https://x.com/dobokuya77/status/2109456453262266641) | Opus 5.5 | [@dobokuya77](https://x.com/dobokuya77) | 0:31 | — |
@@ -577,6 +582,7 @@
 | [仿生模拟植物合成器](https://x.com/parhelion318/status/2123982460090503626) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 0:23 | — |
 | [训练Opus绘制像素画技能](https://x.com/BeamManP/status/2103555482095149320) | Opus 5.5 | [@BeamManP](https://x.com/BeamManP) | 0:45 | — |
 | [雨中日式庭院鹿威模拟](https://x.com/mizugame_22/status/2103822799580307674) | Opus 5.5 | [@mizugame_22](https://x.com/mizugame_22) | 0:15 | — |
+| [GTA 6风格3D城市](https://x.com/rewind02/status/2131362559538102454) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:14 | — |
 | [Blender制作的JRPG风格体素场景](https://x.com/gunsturn_tw/status/2103089094666686850) | Opus 5.5 | [@gunsturn_tw](https://x.com/gunsturn_tw) | 1:00 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103089094666686850) |
 | [单文件Three.js场景](https://x.com/beyondwudan/status/2109432722250957122) | Opus 5.5 / Fable 5.5 (preview) | [@beyondwudan](https://x.com/beyondwudan) | 0:48 | — |
 | [大规模军团实时路径追踪渲染](https://x.com/wizardbrainz/status/2123935773561094149) | Opus 5.5 | [@wizardbrainz](https://x.com/wizardbrainz) | 1:46 | — |

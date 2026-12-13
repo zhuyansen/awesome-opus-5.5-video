@@ -1,6 +1,6 @@
 # 科普讲解
 
-共 260 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 261 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@
 | [超级智能风险讲解动画](https://x.com/AndrewOnXYZ/status/2103865359988125706) | Opus 5.5 | [@AndrewOnXYZ](https://x.com/AndrewOnXYZ) | 5:16 | — |
 | [人类进步未来动画短片](https://x.com/imjustnewatai/status/2106081142143168580) | Fable 5.5 (preview) | [@imjustnewatai](https://x.com/imjustnewatai) | 3:09 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2106081142143168580) |
 | [新加坡占领巴淡岛逐时推演模拟](https://x.com/hanifproduktif/status/2109572982444265656) | Opus 5.5 | [@hanifproduktif](https://x.com/hanifproduktif) | 4:21 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2109572982444265656) |
+| [高位下拉健身动作视频分析](https://x.com/heshie/status/2131442132250439826) | Opus 5.5 | [@heshie](https://x.com/heshie) | 0:31 | — |
 | [多巴胺激励式数学练习App](https://x.com/grmchn4ai/status/2103807453406388538) | Opus 5.5 | [@grmchn4ai](https://x.com/grmchn4ai) | 0:53 | — |
 | [代码制作的科学科普片](https://x.com/WaterrrMiao/status/2114585876160455057) | Opus 5.5 | [@WaterrrMiao](https://x.com/WaterrrMiao) | 11:32 | — |
 | [互动式喷气发动机原理课](https://x.com/techartist_/status/2106064200535859685) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:24 | — |

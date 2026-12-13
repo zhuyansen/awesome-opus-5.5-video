@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-588 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+594 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -171,6 +171,7 @@
 | [Code-built mechanical teardown scene](https://x.com/RoundtableSpace/status/2116390960259379560) | Opus 5.5 | [@RoundtableSpace](https://x.com/RoundtableSpace) | 0:24 | — |
 | [AI-sculpted 3D ship scene](https://x.com/MengTo/status/2103122947133309311) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:08 | — |
 | [Detailed 3D car scene](https://x.com/klattkev/status/2111189894517375117) | Opus 5.5 | [@klattkev](https://x.com/klattkev) | 0:34 | — |
+| [3D mountain flight film and web game](https://x.com/DerekNee/status/2131346725185175783) | Opus 5.5 | [@DerekNee](https://x.com/DerekNee) | 0:30 | — |
 | [Re-rendered game environment](https://x.com/cicicic66386703/status/2114595597449904465) | Opus 5.5 | [@cicicic66386703](https://x.com/cicicic66386703) | 1:08 | — |
 | [Realistic combustion simulation](https://x.com/LexnLin/status/2114370856810107201) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:20 | — |
 | [3D ski house MEP plan simulation](https://x.com/Solvaix/status/2128581214688715224) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:25 | — |
@@ -273,6 +274,7 @@
 | [Browser-based poolrooms world](https://x.com/Ben__Springer/status/2119915615351693483) | Opus 5.5 | [@Ben__Springer](https://x.com/Ben__Springer) | 0:56 | — |
 | [Real-time ray-traced spheres WebGL demo](https://x.com/akiy_8/status/2103434383218872503) | Opus 5.5 | [@akiy_8](https://x.com/akiy_8) | 0:15 | — |
 | [Yacht simulator with procedural water and sky](https://x.com/maxt3chno/status/2121296570872107145) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 1:36 | — |
+| [Interactive 3D house construction stages](https://x.com/0x_kern/status/2131286680506077280) | Opus 5.5 | [@0x_kern](https://x.com/0x_kern) | 0:18 | — |
 | [Procedural knitted island](https://x.com/krisyangdev/status/2116887799274299512) | Opus 5.5 | [@krisyangdev](https://x.com/krisyangdev) | 0:15 | — |
 | [Rigged and animated hooded hunter game character](https://x.com/rewind02/status/2115779810932728259) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:04 | — |
 | [Robotic dark store order-picking simulation](https://x.com/anxuanng/status/2116911893344383252) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:25 | — |
@@ -308,6 +310,7 @@
 | [Blender ramen shop scene](https://x.com/victormustar/status/2109922839671562534) | Opus 5.5 | [@victormustar](https://x.com/victormustar) | 0:15 | — |
 | [Black Friday warehouse 2D and 3D simulation](https://x.com/konstantinsaifo/status/2112108122126827887) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:45 | — |
 | [Turkish marbling simulation engine](https://x.com/dhruvalgolakiya/status/2105705406958067765) | Opus 5.5 | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | 0:51 | — |
+| [Three.js 3D car model](https://x.com/bebuu_ai/status/2131388129177174182) | Opus 5.5 | [@bebuu_ai](https://x.com/bebuu_ai) | 0:24 | — |
 | [Billion-triangle browser rendering demo](https://x.com/sara_kumodeck/status/2117062532439671028) | Opus 5.5 | [@sara_kumodeck](https://x.com/sara_kumodeck) | 0:10 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117062532439671028) |
 | [Mechanical glass jellyfish simulator](https://x.com/0x_fokki/status/2116968438296150116) | Opus 5.5 | [@0x_fokki](https://x.com/0x_fokki) | 0:16 | — |
 | [Open world island running in the browser](https://x.com/prasenx/status/2114821178959565267) | Opus 5.5 | [@prasenx](https://x.com/prasenx) | 0:30 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2114821178959565267) |
@@ -397,6 +400,7 @@
 | [Procedural ocean and whale simulation film](https://x.com/chetaslua/status/2130677755134259355) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:10 | — |
 | [Painted 3D world](https://x.com/LexnLin/status/2121634005745635683) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:40 | — |
 | [Browser water and sky shader scene](https://x.com/maxt3chno/status/2112213850682536223) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 1:12 | — |
+| [Fused 3D character mesh split and animated](https://x.com/Lumitri_x/status/2131434808739836356) | Opus 5.5 | [@Lumitri_x](https://x.com/Lumitri_x) | 0:43 | — |
 | [Athlete long jump reconstructed in 4D](https://x.com/higgsfield_ai/status/2102916405314330726) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:08 | — |
 | [Cliffside room scene](https://x.com/LexnLin/status/2117760169480442201) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:45 | — |
 | [Iterative 3D modeling in Blender](https://x.com/evilrabbit_/status/2126976460724564358) | Opus 5.5 | [@evilrabbit_](https://x.com/evilrabbit_) | 0:44 | — |
@@ -520,6 +524,7 @@
 | [Mass-produced 3D clothed characters](https://x.com/andreintg/status/2122348362611486768) | Opus 5.5 | [@andreintg](https://x.com/andreintg) | 0:13 | — |
 | [Hamburg City Hall procedural 3D recreation](https://x.com/rewind02/status/2107843285737738656) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 1:26 | — |
 | [Real-time animated PBR splats](https://x.com/BrittaniNatali/status/2116206474959684042) | Opus 5.5 | [@BrittaniNatali](https://x.com/BrittaniNatali) | 1:04 | — |
+| [1:1 3D map and flythrough of Japan](https://x.com/Kaiven_official/status/2131355057287581977) | Opus 5.5 | [@Kaiven_official](https://x.com/Kaiven_official) | 1:54 | — |
 | [30-hour build of a 3D highway service area](https://x.com/Kashiko_AIart/status/2112030342240694323) | Opus 5.5 | [@Kashiko_AIart](https://x.com/Kashiko_AIart) | 0:36 | — |
 | [Kaiju creature added to ocean scene](https://x.com/KanaWorks_AI/status/2110349862487375873) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:25 | — |
 | [Point cloud to terrain model](https://x.com/dobokuya77/status/2109456453262266641) | Opus 5.5 | [@dobokuya77](https://x.com/dobokuya77) | 0:31 | — |
@@ -577,6 +582,7 @@
 | [Bio-inspired generative plant synth](https://x.com/parhelion318/status/2123982460090503626) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 0:23 | — |
 | [Teaching Opus pixel art skills](https://x.com/BeamManP/status/2103555482095149320) | Opus 5.5 | [@BeamManP](https://x.com/BeamManP) | 0:45 | — |
 | [Rainy Japanese garden deer scarer simulation](https://x.com/mizugame_22/status/2103822799580307674) | Opus 5.5 | [@mizugame_22](https://x.com/mizugame_22) | 0:15 | — |
+| [GTA 6 style 3D city](https://x.com/rewind02/status/2131362559538102454) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:14 | — |
 | [JRPG-style voxel scene made in Blender](https://x.com/gunsturn_tw/status/2103089094666686850) | Opus 5.5 | [@gunsturn_tw](https://x.com/gunsturn_tw) | 1:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103089094666686850) |
 | [Single-file Three.js scene](https://x.com/beyondwudan/status/2109432722250957122) | Opus 5.5 / Fable 5.5 (preview) | [@beyondwudan](https://x.com/beyondwudan) | 0:48 | — |
 | [Realtime path tracing of massive 3D armies](https://x.com/wizardbrainz/status/2123935773561094149) | Opus 5.5 | [@wizardbrainz](https://x.com/wizardbrainz) | 1:46 | — |

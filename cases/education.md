@@ -1,6 +1,6 @@
 # Explainers & education
 
-260 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+261 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@
 | [Superintelligence risk explainer animation](https://x.com/AndrewOnXYZ/status/2103865359988125706) | Opus 5.5 | [@AndrewOnXYZ](https://x.com/AndrewOnXYZ) | 5:16 | — |
 | [Human progress to future animated film](https://x.com/imjustnewatai/status/2106081142143168580) | Fable 5.5 (preview) | [@imjustnewatai](https://x.com/imjustnewatai) | 3:09 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106081142143168580) |
 | [Hour-by-hour simulation of Singapore occupying Batam](https://x.com/hanifproduktif/status/2109572982444265656) | Opus 5.5 | [@hanifproduktif](https://x.com/hanifproduktif) | 4:21 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109572982444265656) |
+| [Lateral pulldown workout form analysis](https://x.com/heshie/status/2131442132250439826) | Opus 5.5 | [@heshie](https://x.com/heshie) | 0:31 | — |
 | [Dopamine-driven math drill app](https://x.com/grmchn4ai/status/2103807453406388538) | Opus 5.5 | [@grmchn4ai](https://x.com/grmchn4ai) | 0:53 | — |
 | [Code-built science explainer](https://x.com/WaterrrMiao/status/2114585876160455057) | Opus 5.5 | [@WaterrrMiao](https://x.com/WaterrrMiao) | 11:32 | — |
 | [Interactive jet engine lesson](https://x.com/techartist_/status/2106064200535859685) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:24 | — |

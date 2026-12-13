@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-12T01:17:17.002Z",
- "updated_at": "2026-12-12T01:17:17.002Z",
+ "stats_checked_at": "2026-12-13T01:17:17.426Z",
+ "updated_at": "2026-12-13T01:17:17.426Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -4693,6 +4693,34 @@
    "resources": []
   },
   {
+   "id": "2131442132250439826",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "高位下拉健身动作视频分析",
+    "en": "Lateral pulldown workout form analysis"
+   },
+   "creator": {
+    "handle": "heshie",
+    "name": "Heshie Brody"
+   },
+   "original_post_url": "https://x.com/heshie/status/2131442132250439826",
+   "posted_at": "2026-12-11T17:32:59.000Z",
+   "language": "en",
+   "duration_seconds": 31,
+   "views": 397693,
+   "likes": 114,
+   "bookmarks": 140,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131442064118235137/img/ngjbwTlawy1ILAaq.jpg",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2104211036534718882",
    "models": [
     "opus-5.5"
@@ -7639,6 +7667,36 @@
     "Three.js"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131313056668172453",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "模型裸玉将棋对局测试",
+    "en": "Naked-king shogi match between models"
+   },
+   "creator": {
+    "handle": "evima0",
+    "name": "えびま"
+   },
+   "original_post_url": "https://x.com/evima0/status/2131313056668172453",
+   "posted_at": "2026-12-11T09:00:05.000Z",
+   "language": "ja",
+   "duration_seconds": 34,
+   "views": 252853,
+   "likes": 615,
+   "bookmarks": 72,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131306482058833920/img/kpoTyOlLkW8I8Nua.jpg",
+   "tools_reported": [
+    "Opus 3"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -13842,6 +13900,38 @@
     "length": 31,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128262127496659153"
    },
+   "resources": []
+  },
+  {
+   "id": "2131491238235025830",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "AI视频剪辑模型效果对比",
+    "en": "AI video editing model comparison"
+   },
+   "creator": {
+    "handle": "motion_so",
+    "name": "Motion"
+   },
+   "original_post_url": "https://x.com/motion_so/status/2131491238235025830",
+   "posted_at": "2026-12-11T20:48:07.000Z",
+   "language": "en",
+   "duration_seconds": 78,
+   "views": 143752,
+   "likes": 1465,
+   "bookmarks": 857,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131491206672842752/img/YMDZxofVKY9ipvUr.jpg",
+   "tools_reported": [
+    "GPT 6.3 Astra",
+    "GPT 6.2",
+    "Motion"
+   ],
+   "reference_assets": true,
+   "prompt": null,
    "resources": []
   },
   {
@@ -32809,6 +32899,42 @@
    "resources": []
   },
   {
+   "id": "2131346725185175783",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "三维群山飞行短片与网页游戏",
+    "en": "3D mountain flight film and web game"
+   },
+   "creator": {
+    "handle": "DerekNee",
+    "name": "Derek Nee"
+   },
+   "original_post_url": "https://x.com/DerekNee/status/2131346725185175783",
+   "posted_at": "2026-12-11T11:13:52.000Z",
+   "language": "en",
+   "duration_seconds": 30,
+   "views": 57104,
+   "likes": 590,
+   "bookmarks": 412,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131334357331972096/img/yQlHhgNUkP7xpqKK.jpg",
+   "tools_reported": [
+    "GPT 6.3 Astra",
+    "Nano Banana 3",
+    "Blender",
+    "Flowith Agentbox",
+    "Codex",
+    "Claude Code",
+    "Flowith"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2105288003543564590",
    "models": [
     "opus-5.5"
@@ -34852,6 +34978,39 @@
    "resources": []
   },
   {
+   "id": "2131326969803354206",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "黑龙飞行动画多模型对比",
+    "en": "Black dragon flying animation comparison"
+   },
+   "creator": {
+    "handle": "Sumus_Os",
+    "name": "Sumus Os"
+   },
+   "original_post_url": "https://x.com/Sumus_Os/status/2131326969803354206",
+   "posted_at": "2026-12-11T09:55:22.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 53140,
+   "likes": 199,
+   "bookmarks": 36,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131326866636296192/img/H0d6fsBw6hYuoTyj.jpg",
+   "tools_reported": [
+    "MiniMax M4",
+    "GPT-6.2",
+    "DeepSeek V4.1 Flash",
+    "Sumus"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2120122000727220618",
    "models": [
     "opus-5.5"
@@ -36490,6 +36649,36 @@
     "Python"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131452733442170898",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "任务耗时与成本模型对比",
+    "en": "Task speed and cost model comparison"
+   },
+   "creator": {
+    "handle": "vib3coded",
+    "name": "Vib3Coded"
+   },
+   "original_post_url": "https://x.com/vib3coded/status/2131452733442170898",
+   "posted_at": "2026-12-11T18:15:06.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 50108,
+   "likes": 161,
+   "bookmarks": 63,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131452102501117952/img/AMMutOEyrf7jWIvb.jpg",
+   "tools_reported": [
+    "GPT-6.3 Astra"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -52273,6 +52462,38 @@
    "resources": []
   },
   {
+   "id": "2131286680506077280",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "交互式3D房屋建造四阶段演示",
+    "en": "Interactive 3D house construction stages"
+   },
+   "creator": {
+    "handle": "0x_kern",
+    "name": "Kern"
+   },
+   "original_post_url": "https://x.com/0x_kern/status/2131286680506077280",
+   "posted_at": "2026-12-11T07:15:16.000Z",
+   "language": "en",
+   "duration_seconds": 18,
+   "views": 29245,
+   "likes": 345,
+   "bookmarks": 598,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131278381735931904/img/e304pMLf6wRMFHQ1.jpg",
+   "tools_reported": [
+    "Three.js",
+    "TSL",
+    "Claude Code"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2127963830340698481",
    "models": [
     "opus-5.5"
@@ -55430,6 +55651,36 @@
    "resources": []
   },
   {
+   "id": "2131494501633892454",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "同一照片提示词的并排生成对比",
+    "en": "Side-by-side outputs from one photo prompt"
+   },
+   "creator": {
+    "handle": "jacobwillemsma",
+    "name": "Jacob Willemsma"
+   },
+   "original_post_url": "https://x.com/jacobwillemsma/status/2131494501633892454",
+   "posted_at": "2026-12-11T21:01:05.000Z",
+   "language": "en",
+   "duration_seconds": 16,
+   "views": 26675,
+   "likes": 563,
+   "bookmarks": 99,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131494424056102912/img/t1ZchFx-9fJk7vVZ.jpg",
+   "tools_reported": [
+    "Astra 6.3"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2108199183983497433",
    "models": [
     "opus-5.5"
@@ -58210,6 +58461,39 @@
    "resources": []
   },
   {
+   "id": "2131388129177174182",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "Three.js 3D汽车模型",
+    "en": "Three.js 3D car model"
+   },
+   "creator": {
+    "handle": "bebuu_ai",
+    "name": "bebu"
+   },
+   "original_post_url": "https://x.com/bebuu_ai/status/2131388129177174182",
+   "posted_at": "2026-12-11T13:58:23.000Z",
+   "language": "en",
+   "duration_seconds": 24,
+   "views": 24629,
+   "likes": 279,
+   "bookmarks": 411,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131380294079123456/img/45UoDwto4Nh-VtdI.jpg",
+   "tools_reported": [
+    "Qwen 4 35B",
+    "Three.js",
+    "Claude Code",
+    "oMLX"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103500583948952019",
    "models": [
     "opus-5.5"
@@ -60156,6 +60440,38 @@
    "resources": []
   },
   {
+   "id": "2131466158809153704",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "篮球跳投逐帧动作分析工具",
+    "en": "Basketball jump shot frame analyzer"
+   },
+   "creator": {
+    "handle": "0xJeyx",
+    "name": "Jey"
+   },
+   "original_post_url": "https://x.com/0xJeyx/status/2131466158809153704",
+   "posted_at": "2026-12-11T19:08:27.000Z",
+   "language": "en",
+   "duration_seconds": 23,
+   "views": 23191,
+   "likes": 190,
+   "bookmarks": 276,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131116389981167616/img/l4DrA-ewXt-kjsgM.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "MediaPipe Pose Landmarker Heavy",
+    "OpenCV"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2127518566668714143",
    "models": [
     "opus-5.5"
@@ -60349,6 +60665,40 @@
     "Blender",
     "Substance",
     "Codex"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131274262564761957",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "圣诞天使快节奏MV",
+    "en": "Christmas angel music video"
+   },
+   "creator": {
+    "handle": "RatteSub",
+    "name": "Ratte*【らて☕】🎬AI動画クリエイター"
+   },
+   "original_post_url": "https://x.com/RatteSub/status/2131274262564761957",
+   "posted_at": "2026-12-11T06:25:56.000Z",
+   "language": "ja",
+   "duration_seconds": 28,
+   "views": 23090,
+   "likes": 239,
+   "bookmarks": 10,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131273657020473344/img/1QhqHc_ILEQ2AJ3s.jpg",
+   "tools_reported": [
+    "Newtake",
+    "Seedance 2.5",
+    "Suno",
+    "Claude Code",
+    "Fable 5.2"
    ],
    "reference_assets": true,
    "prompt": null,
@@ -63228,6 +63578,38 @@
    "resources": []
   },
   {
+   "id": "2131517659976261993",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "高山湖泊场景生成效果对比",
+    "en": "Alpine lake scene generation comparison"
+   },
+   "creator": {
+    "handle": "EnvolDev",
+    "name": "Tony"
+   },
+   "original_post_url": "https://x.com/EnvolDev/status/2131517659976261993",
+   "posted_at": "2026-12-11T22:33:06.000Z",
+   "language": "en",
+   "duration_seconds": 25,
+   "views": 21530,
+   "likes": 163,
+   "bookmarks": 34,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131516017176412161/img/6nHK6psyf9Hywn0G.jpg",
+   "tools_reported": [
+    "GPT-6.3 Astra",
+    "Fable 5.2",
+    "GPT-6.2 Astra"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2118685753299349699",
    "models": [
     "opus-5.5"
@@ -65601,6 +65983,37 @@
     "length": 6710,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2120124748159996152"
    },
+   "resources": []
+  },
+  {
+   "id": "2131426284790292891",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "电影引擎自动制作纪录片",
+    "en": "Automated documentary via cinema engine"
+   },
+   "creator": {
+    "handle": "angelomanalo_",
+    "name": "Angelo Manalo"
+   },
+   "original_post_url": "https://x.com/angelomanalo_/status/2131426284790292891",
+   "posted_at": "2026-12-11T16:30:00.000Z",
+   "language": "en",
+   "duration_seconds": 73,
+   "views": 20204,
+   "likes": 368,
+   "bookmarks": 627,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131356566960107520/img/KaugvqX_fX48UJPo.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Rust"
+   ],
+   "reference_assets": true,
+   "prompt": null,
    "resources": []
   },
   {
@@ -71500,6 +71913,36 @@
    "resources": []
   },
   {
+   "id": "2131434808739836356",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "单网格3D角色拆解与骨骼动画",
+    "en": "Fused 3D character mesh split and animated"
+   },
+   "creator": {
+    "handle": "Lumitri_x",
+    "name": "Lumitrix"
+   },
+   "original_post_url": "https://x.com/Lumitri_x/status/2131434808739836356",
+   "posted_at": "2026-12-11T17:03:53.000Z",
+   "language": "en",
+   "duration_seconds": 43,
+   "views": 17345,
+   "likes": 226,
+   "bookmarks": 230,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131434600949841920/img/IvyK6-KjCbNKB_I2.jpg",
+   "tools_reported": [
+    "Blender"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2120156294099452402",
    "models": [
     "opus-5.5"
@@ -71554,6 +71997,36 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129409998665166848/img/KbKP1u0jHu3j_Hgu.jpg",
    "tools_reported": [],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131498365745783110",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "MW2狙击机器人编程1v1对战",
+    "en": "1v1 MW2 sniper bot coding match"
+   },
+   "creator": {
+    "handle": "vtroc7",
+    "name": "vtroc7"
+   },
+   "original_post_url": "https://x.com/vtroc7/status/2131498365745783110",
+   "posted_at": "2026-12-11T21:16:26.000Z",
+   "language": "en",
+   "duration_seconds": 312,
+   "views": 17221,
+   "likes": 119,
+   "bookmarks": 38,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131498093409337344/img/Bpvg4OZr5aitxUro.jpg",
+   "tools_reported": [
+    "Astra 6.3"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -81930,6 +82403,36 @@
    "resources": []
   },
   {
+   "id": "2131478128111354271",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "狂欢节场景双模型生成对比",
+    "en": "Carnival scene comparison across two models"
+   },
+   "creator": {
+    "handle": "RezAIT00",
+    "name": "Rez"
+   },
+   "original_post_url": "https://x.com/RezAIT00/status/2131478128111354271",
+   "posted_at": "2026-12-11T19:56:01.000Z",
+   "language": "en",
+   "duration_seconds": 12,
+   "views": 12871,
+   "likes": 219,
+   "bookmarks": 37,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131477849756340224/img/G6gs6T6fzJK2vzB8.jpg",
+   "tools_reported": [
+    "GPT 6.3 Astra"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2121097161589039470",
    "models": [
     "opus-5.5"
@@ -86350,6 +86853,36 @@
     "Live2D"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131353049277067498",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "提示词生成网页设计展示",
+    "en": "Prompt-built website design demo"
+   },
+   "creator": {
+    "handle": "iamtanzil_",
+    "name": "Tanzil Chowdhury"
+   },
+   "original_post_url": "https://x.com/iamtanzil_/status/2131353049277067498",
+   "posted_at": "2026-12-11T11:39:00.000Z",
+   "language": "en",
+   "duration_seconds": 23,
+   "views": 11478,
+   "likes": 184,
+   "bookmarks": 132,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131317485945409536/img/imC5wYhYlaM1kTq4.jpg",
+   "tools_reported": [
+    "Nano Banana 3"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -92879,6 +93412,34 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2105928008557375488/img/Sw-fCUePEEbbrplh.jpg",
    "tools_reported": [],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131355057287581977",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "日本1:1全境3D建筑与城市漫游",
+    "en": "1:1 3D map and flythrough of Japan"
+   },
+   "creator": {
+    "handle": "Kaiven_official",
+    "name": "Kaiven"
+   },
+   "original_post_url": "https://x.com/Kaiven_official/status/2131355057287581977",
+   "posted_at": "2026-12-11T11:46:58.000Z",
+   "language": "en",
+   "duration_seconds": 114,
+   "views": 9204,
+   "likes": 118,
+   "bookmarks": 178,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131354241600262144/img/3Z32S7t5ErEb6gN_.jpg",
+   "tools_reported": [],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -100347,6 +100908,35 @@
    "resources": []
   },
   {
+   "id": "2131418726230548799",
+   "models": [
+    "opus-5.5",
+    "sonnet-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "海盗梦境故事生成对比",
+    "en": "Pirate dream 3D story comparison"
+   },
+   "creator": {
+    "handle": "0xpeepai",
+    "name": "PEEP"
+   },
+   "original_post_url": "https://x.com/0xpeepai/status/2131418726230548799",
+   "posted_at": "2026-12-11T15:59:58.000Z",
+   "language": "en",
+   "duration_seconds": 30,
+   "views": 6725,
+   "likes": 103,
+   "bookmarks": 69,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131418516381143040/img/lf2LIogAdbxOFB5N.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103730428901498972",
    "models": [
     "opus-5.5"
@@ -101118,6 +101708,37 @@
    "resources": []
   },
   {
+   "id": "2131362559538102454",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "GTA 6风格3D城市",
+    "en": "GTA 6 style 3D city"
+   },
+   "creator": {
+    "handle": "rewind02",
+    "name": "rewind"
+   },
+   "original_post_url": "https://x.com/rewind02/status/2131362559538102454",
+   "posted_at": "2026-12-11T12:16:47.000Z",
+   "language": "en",
+   "duration_seconds": 14,
+   "views": 6315,
+   "likes": 103,
+   "bookmarks": 91,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131362482320982017/img/6XTP-ybbzJsFgALH.jpg",
+   "tools_reported": [
+    "Blender",
+    "Unreal Engine"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103089094666686850",
    "models": [
     "opus-5.5"
@@ -101734,6 +102355,39 @@
    "views_checked_at": "2026-12-07T12:48:01.531Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113680992867061760/img/bTReUK04EwdBLMFv.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131381825859674524",
+   "models": [
+    "opus-5.5",
+    "sonnet-5.5",
+    "haiku-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "可漫游岛屿城堡小镇生成对比",
+    "en": "Walkable island castle town comparison"
+   },
+   "creator": {
+    "handle": "0X_Vetra",
+    "name": "VETRA"
+   },
+   "original_post_url": "https://x.com/0X_Vetra/status/2131381825859674524",
+   "posted_at": "2026-12-11T13:33:21.000Z",
+   "language": "en",
+   "duration_seconds": 13,
+   "views": 6011,
+   "likes": 227,
+   "bookmarks": 86,
+   "views_checked_at": "2026-12-13T01:17:17.426Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131381684796792832/img/EwZOmRLCPI1f4hDr.jpg",
+   "tools_reported": [
+    "Astra 6.2",
+    "Astra 6"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
