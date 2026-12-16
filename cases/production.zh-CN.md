@@ -1,6 +1,6 @@
 # 制作流程
 
-共 223 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 224 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -174,6 +174,7 @@
 | [GTA 6主题视频剪辑](https://x.com/facetagramai/status/2122281778140557707) | Opus 5.5 | [@facetagramai](https://x.com/facetagramai) | 1:01 | — |
 | [AI视频剪辑演示](https://x.com/shupeiman/status/2105272288769978634) | Opus 5.5 | [@shupeiman](https://x.com/shupeiman) | 0:23 | — |
 | [用代码制作的比特币主题剪辑](https://x.com/skwp/status/2103093628230873415) | Opus 5.5 | [@skwp](https://x.com/skwp) | 0:41 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103093628230873415) |
+| [通过MCP制作AI网红风格视频](https://x.com/nakazakifam/status/2132292714079101351) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:15 | — |
 | [AI图像细节修复技能演示](https://x.com/higgsfield_ai/status/2103518041908908250) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:05 | — |
 | [程序化3D球雨动态制作流程](https://x.com/plusxbt/status/2129576048408903885) | Opus 5.5 | [@plusxbt](https://x.com/plusxbt) | 0:20 | — |
 | [由一张图和一首mp3生成的音乐视频](https://x.com/cgnot996/status/2110982632854966766) | Opus 5.5 | [@cgnot996](https://x.com/cgnot996) | 2:34 | — |

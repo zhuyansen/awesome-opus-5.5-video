@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-595 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+597 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -303,6 +303,7 @@
 | [Ocean scene built from a single HTML file](https://x.com/AHSeslami/status/2112130638124138759) | Opus 5.5 | [@AHSeslami](https://x.com/AHSeslami) | 0:32 | — |
 | [Photorealistic 3D Shibuya Scramble Crossing](https://x.com/Nkondo_funtech/status/2126241762511577116) | Opus 5.5 | [@Nkondo_funtech](https://x.com/Nkondo_funtech) | 0:30 | — |
 | [Low-poly chibi 3D character from reference image](https://x.com/gamemangaanime/status/2126811990962434185) | Sonnet 5.5 | [@gamemangaanime](https://x.com/gamemangaanime) | 0:21 | — |
+| [3D New York City flythrough in snow](https://x.com/Kaiven_official/status/2132110542798234059) | Opus 5.5 | [@Kaiven_official](https://x.com/Kaiven_official) | 0:38 | — |
 | [Painted 3D world in the browser](https://x.com/rewind02/status/2122298720955830563) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 1:54 | — |
 | [City built from personal tweets](https://x.com/paularambles/status/2107125351784886642) | Opus 5.5 | [@paularambles](https://x.com/paularambles) | 0:46 | — |
 | [Toward the Beyond, a 3D journey scene](https://x.com/scottstts/status/2115883707072385445) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 1:17 | — |
@@ -498,6 +499,7 @@
 | [Mannequin forging on an anvil, 3D animation](https://x.com/maxt3chno/status/2119384176793153579) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:14 | — |
 | [Self-iterated second version of an Opus 5.5 demo](https://x.com/dashiAIxz/status/2103781641613439104) | Opus 5.5 | [@dashiAIxz](https://x.com/dashiAIxz) | 0:30 | — |
 | [Construction site 4D model visualization](https://x.com/dobokuya77/status/2102579218953765071) | Opus 5.5 | [@dobokuya77](https://x.com/dobokuya77) | 0:38 | — |
+| [3D villa MEP engineering plan](https://x.com/yurshevv/status/2132235628272042250) | Opus 5.5 | [@yurshevv](https://x.com/yurshevv) | 0:17 | — |
 | [Custom WebGPU Japanese tea garden 3D scene](https://x.com/KanaWorks_AI/status/2129914500610761079) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:15 | — |
 | [Blender pumpkin carving](https://x.com/MrTacticalX/status/2116471578812952836) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:16 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2116471578812952836) |
 | [VR glasses 3D model and promo video](https://x.com/3DVR3/status/2103756080480387096) | Opus 5.5 | [@3DVR3](https://x.com/3DVR3) | 1:33 | — |

@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 595 个作品，其中 120 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 597 个作品，其中 120 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -303,6 +303,7 @@
 | [仅用一个HTML文件制作的海洋场景](https://x.com/AHSeslami/status/2112130638124138759) | Opus 5.5 | [@AHSeslami](https://x.com/AHSeslami) | 0:32 | — |
 | [逼真3D涩谷十字路口场景](https://x.com/Nkondo_funtech/status/2126241762511577116) | Opus 5.5 | [@Nkondo_funtech](https://x.com/Nkondo_funtech) | 0:30 | — |
 | [基于参考图的低多边形Q版3D角色建模](https://x.com/gamemangaanime/status/2126811990962434185) | Sonnet 5.5 | [@gamemangaanime](https://x.com/gamemangaanime) | 0:21 | — |
+| [纽约全城3D雪景建筑群飞越动画](https://x.com/Kaiven_official/status/2132110542798234059) | Opus 5.5 | [@Kaiven_official](https://x.com/Kaiven_official) | 0:38 | — |
 | [浏览器中的绘画风三维世界](https://x.com/rewind02/status/2122298720955830563) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 1:54 | — |
 | [由个人推文构建的城市可视化](https://x.com/paularambles/status/2107125351784886642) | Opus 5.5 | [@paularambles](https://x.com/paularambles) | 0:46 | — |
 | [《彼方へ》三维意境短片](https://x.com/scottstts/status/2115883707072385445) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 1:17 | — |
@@ -498,6 +499,7 @@
 | [人体模型铁砧锻打三维动画](https://x.com/maxt3chno/status/2119384176793153579) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:14 | — |
 | [Opus 5.5自我迭代的第二版演示](https://x.com/dashiAIxz/status/2103781641613439104) | Opus 5.5 | [@dashiAIxz](https://x.com/dashiAIxz) | 0:30 | — |
 | [施工现场4D模型可视化演示](https://x.com/dobokuya77/status/2102579218953765071) | Opus 5.5 | [@dobokuya77](https://x.com/dobokuya77) | 0:38 | — |
+| [三层别墅机电管线3D工程设计](https://x.com/yurshevv/status/2132235628272042250) | Opus 5.5 | [@yurshevv](https://x.com/yurshevv) | 0:17 | — |
 | [手写WebGPU日式茶庭三维渲染场景](https://x.com/KanaWorks_AI/status/2129914500610761079) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:15 | — |
 | [Blender 南瓜雕刻](https://x.com/MrTacticalX/status/2116471578812952836) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:16 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2116471578812952836) |
 | [VR眼镜3D模型与宣传片](https://x.com/3DVR3/status/2103756080480387096) | Opus 5.5 | [@3DVR3](https://x.com/3DVR3) | 1:33 | — |

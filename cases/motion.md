@@ -1,6 +1,6 @@
 # Motion graphics & UI
 
-396 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+398 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -371,6 +371,7 @@
 | [PUNCTUM dot font interactive site](https://x.com/sundyme/status/2107108673407627533) | Opus 5.5 | [@sundyme](https://x.com/sundyme) | 1:06 | — |
 | [Animated dark factory with 146 robot workers](https://x.com/0xwhrrari/status/2114703675264291003) | Opus 5.5 | [@0xwhrrari](https://x.com/0xwhrrari) | 0:21 | — |
 | [After Effects-style animation effects showcase](https://x.com/nakazakifam/status/2114202745636852063) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:24 | — |
+| [One-prompt generated website design](https://x.com/alexroyhe/status/2131953541573149106) | Opus 5.5 | [@alexroyhe](https://x.com/alexroyhe) | 0:06 | — |
 | [Scroll-reactive isometric portfolio UI](https://x.com/viktoroddy/status/2126867738228645962) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:07 | — |
 | [Designer-developer toggle animation](https://x.com/hamzeh_ux/status/2120404657541615887) | Opus 5.5 | [@hamzeh_ux](https://x.com/hamzeh_ux) | 0:16 | — |
 | [Launch motion video for mounis.app](https://x.com/MustaphaFenzar/status/2103708363074973906) | Opus 5.5 | [@MustaphaFenzar](https://x.com/MustaphaFenzar) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103708363074973906) |
@@ -394,6 +395,7 @@
 | [Watercolor fall animation](https://x.com/ishuagra02/status/2106000055706784118) | Fable 5.5 (preview) | [@ishuagra02](https://x.com/ishuagra02) | 0:25 | — |
 | [Audio-reactive risograph code animation](https://x.com/yoshi_yurutsuri/status/2124503876456038461) | Opus 5.5 | [@yoshi_yurutsuri](https://x.com/yoshi_yurutsuri) | 1:03 | — |
 | [AR soccer passing lane analysis](https://x.com/virtual_amir/status/2106387068070826373) | Opus 5.5 | [@virtual_amir](https://x.com/virtual_amir) | 0:31 | — |
+| [Code-generated motion graphics piece](https://x.com/ZAKEditing/status/2132236501039677621) | Opus 5.5 | [@ZAKEditing](https://x.com/ZAKEditing) | 0:19 | — |
 | [Short animation](https://x.com/fakharkamario/status/2110218646689599861) | Opus 5.5 | [@fakharkamario](https://x.com/fakharkamario) | 0:10 | — |
 | [Impressive AI demo reaction video](https://x.com/dcbruck/status/2103549268321783859) | Opus 5.5 | [@dcbruck](https://x.com/dcbruck) | 0:15 | — |
 | [Opus 5.5 animation quality demo](https://x.com/makisuo/status/2103613318497997215) | Opus 5.5 | [@makisuo](https://x.com/makisuo) | 0:15 | — |

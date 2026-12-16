@@ -1,6 +1,6 @@
 # Games
 
-530 works, 67 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+533 works, 67 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -201,6 +201,7 @@
 | [Minecraft and Slime Rancher crossover](https://x.com/Angaisb_/status/2105952417980592248) | Opus 5.5 | [@Angaisb_](https://x.com/Angaisb_) | 1:47 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105952417980592248) |
 | [Vibe-coded game with process notes](https://x.com/sonia_code/status/2103441886488990016) | Opus 5.5 | [@sonia_code](https://x.com/sonia_code) | 0:08 | — |
 | [Dragonscrest third-person MOBA](https://x.com/Izkimar/status/2110524729589219802) | Opus 5.5 | [@Izkimar](https://x.com/Izkimar) | 1:40 | — |
+| [Console 3D platformer game Mak Universe](https://x.com/Stefan_3D_AI/status/2132089194835238995) | Opus 5.5 | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) | 0:20 | — |
 | [Childhood MMORPG ported to run in the browser](https://x.com/egebese/status/2108125261849866541) | Opus 5.5 | [@egebese](https://x.com/egebese) | 1:35 | — |
 | [Pixel art tennis game](https://x.com/vib3coded/status/2117018336605172040) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117018336605172040) |
 | [Open-world survival game with procedural island](https://x.com/aipulseda1ly/status/2103352533657719230) | Opus 5.5 | [@aipulseda1ly](https://x.com/aipulseda1ly) | 1:03 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103352533657719230) |
@@ -347,6 +348,7 @@
 | [Side-scrolling siege game with intro video](https://x.com/KanaWorks_AI/status/2102684116525437206) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 1:00 | — |
 | [Post-apocalyptic open-world game](https://x.com/badboyfoxy/status/2112818987084161227) | Opus 5.5 / Fable 5.5 (preview) | [@badboyfoxy](https://x.com/badboyfoxy) | 2:07 | — |
 | [Pizza making simulator game](https://x.com/MrTacticalX/status/2113987724260872333) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:56 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2113987724260872333) |
+| [Browser F1 racing game with story and multiplayer](https://x.com/daizu10804_htm/status/2131993544613150986) | Opus 5.5 | [@daizu10804_htm](https://x.com/daizu10804_htm) | 0:58 | — |
 | [Business tycoon management game](https://x.com/alexcooldev/status/2110742093404729651) | Opus 5.5 / Sonnet 5.5 | [@alexcooldev](https://x.com/alexcooldev) | 2:42 | — |
 | [Hand-drawn style chess game with move analysis](https://x.com/higgsfield_ai/status/2102534514228822197) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:20 | — |
 | [Zen Garden puzzle game](https://x.com/jipvandervelde/status/2113335762850615298) | Opus 5.5 | [@jipvandervelde](https://x.com/jipvandervelde) | 0:25 | — |
@@ -371,6 +373,7 @@
 | [HarbourLine port simulation game](https://x.com/BenjaminDEKR/status/2117042700872802448) | Opus 5.5 | [@BenjaminDEKR](https://x.com/BenjaminDEKR) | 0:30 | — |
 | [Classic game recreation by multiple AI models](https://x.com/ChrisGPT/status/2103561098930880952) | Opus 5.5 | [@ChrisGPT](https://x.com/ChrisGPT) | 0:36 | — |
 | [Original game built in 24 hours](https://x.com/violettaseki/status/2119240856981107074) | Opus 5.5 | [@violettaseki](https://x.com/violettaseki) | 0:55 | — |
+| [Procedural 3D open-world city game in HTML](https://x.com/RezAIT00/status/2132096974149104007) | Opus 5.5 | [@RezAIT00](https://x.com/RezAIT00) | 1:30 | — |
 | [Kong Royale multiplayer battle royale](https://x.com/_MaxBlade/status/2111164202891059422) | Opus 5.5 | [@_MaxBlade](https://x.com/_MaxBlade) | 1:12 | — |
 | [Battle royale game prototype](https://x.com/ruku_practice/status/2103099638517813292) | Opus 5.5 | [@ruku_practice](https://x.com/ruku_practice) | 0:49 | — |
 | [Transformer combat browser game](https://x.com/scottstts/status/2103848386910683142) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 4:51 | — |

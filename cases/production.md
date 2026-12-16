@@ -1,6 +1,6 @@
 # Music, editing & production
 
-223 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+224 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -174,6 +174,7 @@
 | [GTA 6 themed video edit](https://x.com/facetagramai/status/2122281778140557707) | Opus 5.5 | [@facetagramai](https://x.com/facetagramai) | 1:01 | — |
 | [AI video editing demo](https://x.com/shupeiman/status/2105272288769978634) | Opus 5.5 | [@shupeiman](https://x.com/shupeiman) | 0:23 | — |
 | [Bitcoin-themed video edit made in code](https://x.com/skwp/status/2103093628230873415) | Opus 5.5 | [@skwp](https://x.com/skwp) | 0:41 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103093628230873415) |
+| [AI influencer video via MCP](https://x.com/nakazakifam/status/2132292714079101351) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:15 | — |
 | [AI image detail-fixing skill demo](https://x.com/higgsfield_ai/status/2103518041908908250) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:05 | — |
 | [Procedural 3D ball rain motion workflow](https://x.com/plusxbt/status/2129576048408903885) | Opus 5.5 | [@plusxbt](https://x.com/plusxbt) | 0:20 | — |
 | [Music video cut from one image and one mp3](https://x.com/cgnot996/status/2110982632854966766) | Opus 5.5 | [@cgnot996](https://x.com/cgnot996) | 2:34 | — |
