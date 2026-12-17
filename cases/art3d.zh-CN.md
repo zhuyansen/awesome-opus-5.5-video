@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 597 个作品，其中 120 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 598 个作品，其中 120 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -269,6 +269,7 @@
 | [可变形收割机器人概念](https://x.com/DilumSanjaya/status/2111138912349626801) | Opus 5.5 | [@DilumSanjaya](https://x.com/DilumSanjaya) | 1:10 | — |
 | [守时者动画3D游戏角色](https://x.com/M__Houser/status/2124585579430224024) | Opus 5.5 | [@M__Houser](https://x.com/M__Houser) | 0:29 | — |
 | [浏览器池房世界](https://x.com/Ben__Springer/status/2119915615351693483) | Opus 5.5 | [@Ben__Springer](https://x.com/Ben__Springer) | 0:56 | — |
+| [多智能体住宅机电系统工程可视化](https://x.com/Solvaix/status/2132923586759557486) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:00 | — |
 | [珍稀鸟类繁育季像素风庆祝视频](https://x.com/simonw/status/2104002636513206422) | Opus 5.5 | [@simonw](https://x.com/simonw) | 0:15 | — |
 | [交互式3D房屋建造四阶段演示](https://x.com/0x_kern/status/2131286680506077280) | Opus 5.5 | [@0x_kern](https://x.com/0x_kern) | 0:18 | — |
 | [代码生成的海滩场景与音效](https://x.com/LexnLin/status/2108694114476650840) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:18 | — |

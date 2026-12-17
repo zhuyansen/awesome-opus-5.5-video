@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-15T20:19:10.511Z",
- "updated_at": "2026-12-15T20:19:10.511Z",
+ "stats_checked_at": "2026-12-17T01:17:20.287Z",
+ "updated_at": "2026-12-17T01:17:20.287Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -50968,6 +50968,34 @@
    "resources": []
   },
   {
+   "id": "2132923586759557486",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "多智能体住宅机电系统工程可视化",
+    "en": "Multi-agent house MEP engineering visualization"
+   },
+   "creator": {
+    "handle": "Solvaix",
+    "name": "Solvaix"
+   },
+   "original_post_url": "https://x.com/Solvaix/status/2132923586759557486",
+   "posted_at": "2026-12-15T19:39:45.000Z",
+   "language": "en",
+   "duration_seconds": 0,
+   "views": 31150,
+   "likes": 289,
+   "bookmarks": 368,
+   "views_checked_at": "2026-12-17T01:17:20.287Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132923456358350848/img/KkJCWDIprIF0_CCB.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2102610348427911592",
    "models": [
     "opus-5.5"
@@ -75587,6 +75615,36 @@
    "resources": []
   },
   {
+   "id": "2132961819249840145",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "日漫风格名人格斗动画",
+    "en": "Anime-style celebrity fight animation"
+   },
+   "creator": {
+    "handle": "MatinSenPai",
+    "name": "Matin SenPai"
+   },
+   "original_post_url": "https://x.com/MatinSenPai/status/2132961819249840145",
+   "posted_at": "2026-12-15T22:11:40.000Z",
+   "language": "fa",
+   "duration_seconds": 0,
+   "views": 16026,
+   "likes": 356,
+   "bookmarks": 74,
+   "views_checked_at": "2026-12-17T01:17:20.287Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132956898135613440/img/oIRsiZfsgqKjmxRE.jpg",
+   "tools_reported": [
+    "Kling 4.5"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2102533729746882985",
    "models": [
     "opus-5.5"
@@ -92821,6 +92879,43 @@
    "reference_assets": false,
    "prompt": null,
    "resources": []
+  },
+  {
+   "id": "2132757758940209460",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "《奶奶的线》AI动画短片",
+    "en": "Grandma's Line AI short film"
+   },
+   "creator": {
+    "handle": "Toshi_nyaruo_AI",
+    "name": "Toshi🎬AI動画💫MV制作🎧"
+   },
+   "original_post_url": "https://x.com/Toshi_nyaruo_AI/status/2132757758940209460",
+   "posted_at": "2026-12-15T08:40:49.000Z",
+   "language": "ja",
+   "duration_seconds": 0,
+   "views": 9751,
+   "likes": 103,
+   "bookmarks": 16,
+   "views_checked_at": "2026-12-17T01:17:20.287Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132756178157633536/img/-uo7yXJqmKYjPwQd.jpg",
+   "tools_reported": [
+    "Seedance 2.5",
+    "Blender",
+    "Suno",
+    "ElevenLabs",
+    "CapCut",
+    "Atlas"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": [
+    "https://app.tapnow.ai/tapflow/view/f8472867?tap_referral=dmToshi"
+   ]
   },
   {
    "id": "2106155815707021549",

@@ -1,6 +1,6 @@
 # Characters & stories
 
-292 works, 65 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+294 works, 65 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -221,6 +221,7 @@
 | [AI travel journal animation](https://x.com/arni0x9053/status/2103143902723096848) | Opus 5.5 | [@arni0x9053](https://x.com/arni0x9053) | 1:34 | — |
 | [Anime character animation drawn in JavaScript](https://x.com/doerstokyo342/status/2105794894383968649) | Opus 5.5 | [@doerstokyo342](https://x.com/doerstokyo342) | 0:30 | — |
 | [Low-poly car fries-sharing skit](https://x.com/Classifiedv4/status/2117660101322698868) | Opus 5.5 | [@Classifiedv4](https://x.com/Classifiedv4) | 0:30 | — |
+| [Anime-style celebrity fight animation](https://x.com/MatinSenPai/status/2132961819249840145) | Opus 5.5 | [@MatinSenPai](https://x.com/MatinSenPai) | 0:00 | — |
 | [War Is the World short film](https://x.com/papadupapadu/status/2121701481204326632) | Opus 5.5 | [@papadupapadu](https://x.com/papadupapadu) | 1:40 | — |
 | [Human-centered documentary on the US-Iran war](https://x.com/sarpstar/status/2112592903809683527) | Opus 5.5 | [@sarpstar](https://x.com/sarpstar) | 9:52 | — |
 | [Ryu Street Fighter animation in Roblox Studio](https://x.com/JohnKlerAI/status/2127888722372784405) | Sonnet 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:12 | — |
@@ -266,6 +267,7 @@
 | [Coded animated music video with puppets](https://x.com/vinceflibustier/status/2103567196882399606) | Opus 5.5 | [@vinceflibustier](https://x.com/vinceflibustier) | 3:01 | — |
 | [AI-made short film with original music](https://x.com/notargs/status/2103790246102188069) | Opus 5.5 | [@notargs](https://x.com/notargs) | 2:00 | — |
 | [Day in the life of Clawd (Claude mascot)](https://x.com/vikktorrrre/status/2102702170986463421) | Opus 5.5 | [@vikktorrrre](https://x.com/vikktorrrre) | 1:04 | — |
+| [Grandma's Line AI short film](https://x.com/Toshi_nyaruo_AI/status/2132757758940209460) | Opus 5.5 | [@Toshi_nyaruo_AI](https://x.com/Toshi_nyaruo_AI) | 0:00 | — |
 | [Cinematic battle scene](https://x.com/HeyAbhishek/status/2118316693105909875) | Opus 5.5 | [@HeyAbhishek](https://x.com/HeyAbhishek) | 0:29 | — |
 | [Animated short about a beaver in the rain](https://x.com/HeyAbhishek/status/2111428786914984092) | Opus 5.5 | [@HeyAbhishek](https://x.com/HeyAbhishek) | 0:30 | — |
 | [Voxel bot explains a bug to a rubber duck](https://x.com/Asteri_eth/status/2113614074990743991) | Opus 5.5 | [@Asteri_eth](https://x.com/Asteri_eth) | 0:15 | — |

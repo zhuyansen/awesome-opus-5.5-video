@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-597 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+598 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -269,6 +269,7 @@
 | [Shape-shifting harvester robot concept](https://x.com/DilumSanjaya/status/2111138912349626801) | Opus 5.5 | [@DilumSanjaya](https://x.com/DilumSanjaya) | 1:10 | — |
 | [The Time Keeper animated 3D game character](https://x.com/M__Houser/status/2124585579430224024) | Opus 5.5 | [@M__Houser](https://x.com/M__Houser) | 0:29 | — |
 | [Browser-based poolrooms world](https://x.com/Ben__Springer/status/2119915615351693483) | Opus 5.5 | [@Ben__Springer](https://x.com/Ben__Springer) | 0:56 | — |
+| [Multi-agent house MEP engineering visualization](https://x.com/Solvaix/status/2132923586759557486) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:00 | — |
 | [Pixel art celebration video about a bird species](https://x.com/simonw/status/2104002636513206422) | Opus 5.5 | [@simonw](https://x.com/simonw) | 0:15 | — |
 | [Interactive 3D house construction stages](https://x.com/0x_kern/status/2131286680506077280) | Opus 5.5 | [@0x_kern](https://x.com/0x_kern) | 0:18 | — |
 | [Code-generated beach scene with sound](https://x.com/LexnLin/status/2108694114476650840) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:18 | — |
