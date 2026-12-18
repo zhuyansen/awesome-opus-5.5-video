@@ -1,6 +1,6 @@
 # 模型对比
 
-共 725 个作品，其中 223 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 729 个作品，其中 224 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -280,6 +280,7 @@
 | [免费额度滑雪游戏制作对比](https://x.com/kis/status/2104697370181263415) | Sonnet 5.5 | [@kis](https://x.com/kis) | 0:26 | — |
 | [Three.js牛顿摆：Opus对比Astra 6](https://x.com/ivanainai/status/2108625335122026542) | Opus 5.5 | [@ivanainai](https://x.com/ivanainai) | 0:24 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2108625335122026542) |
 | [三款模型构建耗时与成本对比](https://x.com/rubenssoto_ai/status/2114796689563304192) | Opus 5.5 | [@rubenssoto_ai](https://x.com/rubenssoto_ai) | 0:40 | — |
+| [五阶魔方求解模型对比](https://x.com/low_perplexity/status/2133274127985258816) | Opus 5.5 | [@low_perplexity](https://x.com/low_perplexity) | 0:25 | — |
 | [医疗产品动画广告对比](https://x.com/maxxmalist/status/2122415600802627683) | Opus 5.5 | [@maxxmalist](https://x.com/maxxmalist) | 0:59 | — |
 | [两款AI模型视觉效果对比](https://x.com/HarshithLucky3/status/2103821120009048245) | Opus 5.5 | [@HarshithLucky3](https://x.com/HarshithLucky3) | 0:45 | — |
 | [两个模型输出并排对比](https://x.com/Da7_Tech/status/2108156546056433826) | Haiku 5.5 | [@Da7_Tech](https://x.com/Da7_Tech) | 0:20 | — |
@@ -367,6 +368,7 @@
 | [北极探险场景比较](https://x.com/Marlenuii/status/2120938455115116754) | Opus 5.5 | [@Marlenuii](https://x.com/Marlenuii) | 0:10 | — |
 | [中世纪投石机攻城场景对比](https://x.com/Lummox_eth/status/2120875907476783361) | Opus 5.5 | [@Lummox_eth](https://x.com/Lummox_eth) | 0:10 | — |
 | [两款模型分别制作的后室恐怖游戏对比](https://x.com/kepochnik/status/2113296124576764239) | Opus 5.5 | [@kepochnik](https://x.com/kepochnik) | 2:55 | — |
+| [四款大模型效果对比测试](https://x.com/jony_palino/status/2133314735604953096) | Opus 5.5 | [@jony_palino](https://x.com/jony_palino) | 0:14 | — |
 | [灯光效果对比：Gemini 4 Argon对比Claude Haiku 5.5](https://x.com/Da7_Tech/status/2110073840424358377) | Haiku 5.5 | [@Da7_Tech](https://x.com/Da7_Tech) | 0:13 | — |
 | [西西弗斯鲨鱼渲染对比](https://x.com/HeathIsidr64707/status/2120031344701128927) | Opus 5.5 | [@HeathIsidr64707](https://x.com/HeathIsidr64707) | 0:10 | — |
 | [体素宝塔：Gemini 4 Argon 与 Opus 5.5 对比](https://x.com/LuminaBench/status/2106156060163620924) | Opus 5.5 | [@LuminaBench](https://x.com/LuminaBench) | 0:21 | — |
@@ -520,6 +522,7 @@
 | [品牌机构落地页对比](https://x.com/viktoroddy/status/2115039597436825962) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:07 | — |
 | [果冻世界北极岛屿：Opus对比Astra](https://x.com/vib3coded/status/2107455583129313304) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2107455583129313304) |
 | [冬日王冠多模型生成对比](https://x.com/EnvolDev/status/2125633183161139699) | Opus 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
+| [果冻岛上的东京模型对比](https://x.com/vib3coded/status/2133164968040440050) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2133164968040440050) |
 | [四个模型生成灯塔场景对比](https://x.com/EnvolDev/status/2112995029337936362) | Opus 5.5 / Sonnet 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
 | [鹈鹕骑车基准测试历代对比](https://x.com/leo114119/status/2103807463292367248) | Opus 5.5 | [@leo114119](https://x.com/leo114119) | 1:05 | — |
 | [果冻魔方模型对比](https://x.com/0xRhinoX/status/2116950986661171337) | Opus 5.5 | [@0xRhinoX](https://x.com/0xRhinoX) | 0:30 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2116950986661171337) |
@@ -675,6 +678,7 @@
 | [两款模型视频生成效果对比](https://x.com/itsluneri/status/2124598468669034696) | Opus 5.5 | [@itsluneri](https://x.com/itsluneri) | 0:48 | — |
 | [低多边形3D马动画对比](https://x.com/aGim_asf/status/2112103012638277944) | Opus 5.5 | [@aGim_asf](https://x.com/aGim_asf) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112103012638277944) |
 | [日式神社场景对比](https://x.com/vib3coded/status/2110014604524896392) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2110014604524896392) |
+| [3D狐娘模型拆分与绑定对比](https://x.com/Lumitri_x/status/2133247103035982115) | Opus 5.5 | [@Lumitri_x](https://x.com/Lumitri_x) | 0:33 | — |
 | [PS5 手柄 SVG 模型对比](https://x.com/marcthecreatorr/status/2116148349791346698) | Opus 5.5 | [@marcthecreatorr](https://x.com/marcthecreatorr) | 0:23 | — |
 | [港口果冻交互立体模型对比](https://x.com/N1njaCodex/status/2112476644757639411) | Opus 5.5 | [@N1njaCodex](https://x.com/N1njaCodex) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112476644757639411) |
 | [不同模型同场景渲染效果对比](https://x.com/theaidesk_/status/2126289355954426274) | Opus 5.5 | [@theaidesk_](https://x.com/theaidesk_) | 0:10 | — |

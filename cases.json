@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-17T01:17:20.287Z",
- "updated_at": "2026-12-17T01:17:20.287Z",
+ "stats_checked_at": "2026-12-18T01:17:21.597Z",
+ "updated_at": "2026-12-18T01:17:21.597Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -1011,6 +1011,34 @@
     "length": 20,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2107435499686154557"
    },
+   "resources": []
+  },
+  {
+   "id": "2133031964299125133",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "快速绘画延时动画",
+    "en": "Speed painting animation"
+   },
+   "creator": {
+    "handle": "promptprxncess",
+    "name": "emily ʚଓ"
+   },
+   "original_post_url": "https://x.com/promptprxncess/status/2133031964299125133",
+   "posted_at": "2026-12-16T02:50:24.000Z",
+   "language": "en",
+   "duration_seconds": 47,
+   "views": 1385827,
+   "likes": 405,
+   "bookmarks": 181,
+   "views_checked_at": "2026-12-18T01:17:21.597Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133030419666702336/img/JJIngB0lCwnd0LyB.jpg",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": null,
    "resources": []
   },
   {
@@ -5688,6 +5716,39 @@
     "Kimi K3.1",
     "GPT-6 Astra",
     "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133232180314669119",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "本地语音控制手机智能体",
+    "en": "Local voice-controlled phone agent"
+   },
+   "creator": {
+    "handle": "redp314",
+    "name": "Paolo Rosson"
+   },
+   "original_post_url": "https://x.com/redp314/status/2133232180314669119",
+   "posted_at": "2026-12-16T16:05:59.000Z",
+   "language": "en",
+   "duration_seconds": 91,
+   "views": 362524,
+   "likes": 3812,
+   "bookmarks": 2904,
+   "views_checked_at": "2026-12-18T01:17:21.597Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133232076316966913/img/Hx0yZpP-unk7wKaG.jpg",
+   "tools_reported": [
+    "Sico-GUI-4B",
+    "llama.cpp",
+    "FluidVoice",
+    "Fluid Pro"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -12152,6 +12213,36 @@
    ]
   },
   {
+   "id": "2133009819011334172",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "AI测谎仪对决伊丽莎白·霍姆斯",
+    "en": "AI lie detector vs Elizabeth Holmes"
+   },
+   "creator": {
+    "handle": "toonnnyyyyl",
+    "name": "Tony"
+   },
+   "original_post_url": "https://x.com/toonnnyyyyl/status/2133009819011334172",
+   "posted_at": "2026-12-16T01:22:24.000Z",
+   "language": "ro",
+   "duration_seconds": 51,
+   "views": 164736,
+   "likes": 669,
+   "bookmarks": 597,
+   "views_checked_at": "2026-12-18T01:17:21.597Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133009775239606272/img/e14kTrpr-c8V3kxd.jpg",
+   "tools_reported": [
+    "Astra 6.3"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2130384145708720362",
    "models": [
     "opus-5.5"
@@ -12632,6 +12723,43 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2105808491835273216/img/GJcfjJnywKX82Cin.jpg",
    "tools_reported": [],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133273146861953312",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "年末AI短片作品",
+    "en": "Year-end AI short film"
+   },
+   "creator": {
+    "handle": "Wytsekoetse",
+    "name": "Wytse Koetse 🎬"
+   },
+   "original_post_url": "https://x.com/Wytsekoetse/status/2133273146861953312",
+   "posted_at": "2026-12-16T18:48:47.000Z",
+   "language": "en",
+   "duration_seconds": 326,
+   "views": 159643,
+   "likes": 1332,
+   "bookmarks": 998,
+   "views_checked_at": "2026-12-18T01:17:21.597Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133271629446647808/img/cwXFeR0b_42RvoBj.jpg",
+   "tools_reported": [
+    "GPT-6.2 Sol",
+    "Seedream 5.5",
+    "GPT Image 2.6",
+    "Seedance 2.5",
+    "Suno",
+    "ChatGPT",
+    "ElevenLabs",
+    "Adobe Creative Cloud"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -39579,6 +39707,37 @@
    "resources": []
   },
   {
+   "id": "2133274127985258816",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "五阶魔方求解模型对比",
+    "en": "5x5 Rubik's cube solving comparison"
+   },
+   "creator": {
+    "handle": "low_perplexity",
+    "name": "Arthur"
+   },
+   "original_post_url": "https://x.com/low_perplexity/status/2133274127985258816",
+   "posted_at": "2026-12-16T18:52:41.000Z",
+   "language": "en",
+   "duration_seconds": 25,
+   "views": 46306,
+   "likes": 291,
+   "bookmarks": 55,
+   "views_checked_at": "2026-12-18T01:17:21.597Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133274088286146560/img/FZLA-Vdv5FLgIJEK.jpg",
+   "tools_reported": [
+    "GPT-6.3 Astra",
+    "DeepSeek V4.1 Flash"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103441866717073637",
    "models": [
     "opus-5.5"
@@ -51169,6 +51328,38 @@
    "views_checked_at": "2026-12-14T18:40:03.686Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2104002605764718592/img/noO-mt0Fhs-rEggi.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133314735604953096",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "四款大模型效果对比测试",
+    "en": "Four-model output comparison"
+   },
+   "creator": {
+    "handle": "jony_palino",
+    "name": "Jony Palino"
+   },
+   "original_post_url": "https://x.com/jony_palino/status/2133314735604953096",
+   "posted_at": "2026-12-16T21:34:02.000Z",
+   "language": "en",
+   "duration_seconds": 14,
+   "views": 30993,
+   "likes": 220,
+   "bookmarks": 40,
+   "views_checked_at": "2026-12-18T01:17:21.597Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133312840656154624/img/OLYNuSLDo6YWeGWm.jpg",
+   "tools_reported": [
+    "DeepSeek V4.1 Flash 1214",
+    "DeepSeek V4.1 Flash",
+    "MiniMax M4"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -70559,6 +70750,42 @@
    "resources": []
   },
   {
+   "id": "2133164968040440050",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "果冻岛上的东京模型对比",
+    "en": "Tokyo on a jelly island model comparison"
+   },
+   "creator": {
+    "handle": "vib3coded",
+    "name": "Vib3Coded"
+   },
+   "original_post_url": "https://x.com/vib3coded/status/2133164968040440050",
+   "posted_at": "2026-12-16T11:38:55.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 18441,
+   "likes": 120,
+   "bookmarks": 46,
+   "views_checked_at": "2026-12-18T01:17:21.597Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133163944390889472/img/SxtW2ZaCVjcbl-dJ.jpg",
+   "tools_reported": [
+    "GPT-6.3 Astra"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/vib3coded/status/2133165690072780813",
+    "length": 3089,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2133164968040440050"
+   },
+   "resources": []
+  },
+  {
    "id": "2112995029337936362",
    "models": [
     "opus-5.5",
@@ -76495,6 +76722,34 @@
     "ElevenLabs",
     "Premiere Pro"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133025485601026403",
+   "models": [
+    "fable-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "鹈鹕进化学说与宇宙本质动画",
+    "en": "Pelican evolution from single cell to cosmos"
+   },
+   "creator": {
+    "handle": "aura_uniiiii",
+    "name": "Mimo🍀"
+   },
+   "original_post_url": "https://x.com/aura_uniiiii/status/2133025485601026403",
+   "posted_at": "2026-12-16T02:24:40.000Z",
+   "language": "zh",
+   "duration_seconds": 30,
+   "views": 15649,
+   "likes": 116,
+   "bookmarks": 22,
+   "views_checked_at": "2026-12-18T01:17:21.597Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133025253886746624/img/IlTge2-2kwOqfShl.jpg",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -92353,6 +92608,37 @@
    "resources": []
   },
   {
+   "id": "2133247103035982115",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "3D狐娘模型拆分与绑定对比",
+    "en": "3D fox girl mesh splitting and rigging comparison"
+   },
+   "creator": {
+    "handle": "Lumitri_x",
+    "name": "Lumitrix"
+   },
+   "original_post_url": "https://x.com/Lumitri_x/status/2133247103035982115",
+   "posted_at": "2026-12-16T17:05:17.000Z",
+   "language": "en",
+   "duration_seconds": 33,
+   "views": 9997,
+   "likes": 154,
+   "bookmarks": 155,
+   "views_checked_at": "2026-12-18T01:17:21.597Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133246896659415040/img/d-yaGw9PWFork65S.jpg",
+   "tools_reported": [
+    "GPT-6.3 Astra",
+    "Blender"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2102781807179735211",
    "models": [
     "opus-5.5"
@@ -94884,6 +95170,34 @@
     "Rork",
     "GPT Images 2.0"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133132892461203555",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "交互式孔版印刷字体海报",
+    "en": "Interactive risograph typography poster"
+   },
+   "creator": {
+    "handle": "nono_ai_archive",
+    "name": "노노아카이브"
+   },
+   "original_post_url": "https://x.com/nono_ai_archive/status/2133132892461203555",
+   "posted_at": "2026-12-16T09:31:27.000Z",
+   "language": "ko",
+   "duration_seconds": 95,
+   "views": 9142,
+   "likes": 229,
+   "bookmarks": 144,
+   "views_checked_at": "2026-12-18T01:17:21.597Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133131222209724416/img/FXe5A-dKOD4uKm7-.jpg",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -97991,6 +98305,42 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133277779592712656",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "宿傩对战斑动画短片",
+    "en": "Sukuna vs Madara anime fight animation"
+   },
+   "creator": {
+    "handle": "if1ndretard",
+    "name": "Bungki"
+   },
+   "original_post_url": "https://x.com/if1ndretard/status/2133277779592712656",
+   "posted_at": "2026-12-16T19:07:11.000Z",
+   "language": "en",
+   "duration_seconds": 45,
+   "views": 8122,
+   "likes": 215,
+   "bookmarks": 123,
+   "views_checked_at": "2026-12-18T01:17:21.597Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133277636545912832/img/MjPwgcNxK_SwnMb8.jpg",
+   "tools_reported": [
+    "Kling 4.5"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/if1ndretard/status/2133596987778117862",
+    "length": 4571,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2133277779592712656"
+   },
    "resources": []
   },
   {

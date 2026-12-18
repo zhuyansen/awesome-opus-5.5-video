@@ -1,6 +1,6 @@
 # Product demos & ads
 
-303 works, 53 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+304 works, 53 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@
 | [Intro video for Bend 2 programming language](https://x.com/VictorTaelin/status/2104568082169749982) | Opus 5.5 | [@VictorTaelin](https://x.com/VictorTaelin) | 1:30 | — |
 | [Mac app demo for auto HEIC conversion](https://x.com/okota_tsu_/status/2104211036534718882) | Opus 5.5 | [@okota_tsu_](https://x.com/okota_tsu_) | 0:37 | — |
 | [UI generation quality demo](https://x.com/fayazara/status/2104915749206896758) | Opus 5.5 | [@fayazara](https://x.com/fayazara) | 0:28 | — |
+| [Local voice-controlled phone agent](https://x.com/redp314/status/2133232180314669119) | Opus 5.5 | [@redp314](https://x.com/redp314) | 1:31 | — |
 | [AI inference startup launch video](https://x.com/deedydas/status/2102787937482252537) | Opus 5.5 | [@deedydas](https://x.com/deedydas) | 0:26 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102787937482252537) |
 | [ToDopa task-starting app demo](https://x.com/eta1ia/status/2103779108438077923) | Opus 5.5 | [@eta1ia](https://x.com/eta1ia) | 0:59 | — |
 | [AI-produced faceless YouTube video service demo](https://x.com/drecamz/status/2103184506329170373) | Opus 5.5 | [@drecamz](https://x.com/drecamz) | 0:54 | — |

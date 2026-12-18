@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 598 个作品，其中 120 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 599 个作品，其中 120 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@
 | [八层办公楼机电系统三维可视化](https://x.com/Solvaix/status/2129303871105208514) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:32 | — |
 | [曼哈顿真实比例超级工厂3D场景](https://x.com/konstantinsaifo/status/2128031229119443229) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:36 | — |
 | [AI生成的奔跑奶牛动画](https://x.com/AIMind_Ai/status/2107435499686154557) | Opus 5.5 | [@AIMind_Ai](https://x.com/AIMind_Ai) | 0:17 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2107435499686154557) |
+| [快速绘画延时动画](https://x.com/promptprxncess/status/2133031964299125133) | Opus 5.5 | [@promptprxncess](https://x.com/promptprxncess) | 0:47 | — |
 | [将视频重建为GLSL着色器](https://x.com/gokayfem/status/2111907592129671505) | Opus 5.5 | [@gokayfem](https://x.com/gokayfem) | 0:53 | — |
 | [视频转4D高斯点云重建](https://x.com/bilawalsidhu/status/2102598907817587141) | Opus 5.5 | [@bilawalsidhu](https://x.com/bilawalsidhu) | 0:22 | — |
 | [程序化生成的海岛模拟场景](https://x.com/dangreenheck/status/2102878170089169235) | Opus 5.5 | [@dangreenheck](https://x.com/dangreenheck) | 3:47 | — |

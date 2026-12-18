@@ -1,6 +1,6 @@
 # Characters & stories
 
-294 works, 65 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+297 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -40,7 +40,9 @@
 | [Clawd character animation](https://x.com/LexnLin/status/2110389810258968965) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 1:00 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110389810258968965) |
 | [30-second AI-made short drama](https://x.com/AI_DVD6/status/2103444180861178199) | Opus 5.5 | [@AI_DVD6](https://x.com/AI_DVD6) | 1:47 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103444180861178199) |
 | [Sweet Tooth animated short](https://x.com/cherry_mx_reds/status/2102472218269900876) | Opus 5.5 | [@cherry_mx_reds](https://x.com/cherry_mx_reds) | 0:30 | — |
+| [AI lie detector vs Elizabeth Holmes](https://x.com/toonnnyyyyl/status/2133009819011334172) | Opus 5.5 | [@toonnnyyyyl](https://x.com/toonnnyyyyl) | 0:51 | — |
 | [Film about everything it finds beautiful](https://x.com/prasenx/status/2124137226452013553) | Opus 5.5 | [@prasenx](https://x.com/prasenx) | 1:08 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2124137226452013553) |
+| [Year-end AI short film](https://x.com/Wytsekoetse/status/2133273146861953312) | Opus 5.5 | [@Wytsekoetse](https://x.com/Wytsekoetse) | 5:26 | — |
 | [Combat animation](https://x.com/notjazii/status/2117261864904351848) | Fable 5.5 (preview) | [@notjazii](https://x.com/notjazii) | 0:30 | — |
 | [The Draconia Affair episode](https://x.com/viperstudios4/status/2117734324271300832) | Opus 5.5 | [@viperstudios4](https://x.com/viperstudios4) | 2:54 | — |
 | [Wolverine interactive demo](https://x.com/The_Alex/status/2104633977831301231) | Sonnet 5.5 | [@The_Alex](https://x.com/The_Alex) | 3:00 | — |
@@ -281,6 +283,7 @@
 | [One-shot music video from song and lyrics](https://x.com/ParanoidAmerica/status/2103570879619686717) | Opus 5.5 | [@ParanoidAmerica](https://x.com/ParanoidAmerica) | 2:21 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103570879619686717) |
 | [Scripted and narrated animated video](https://x.com/NVTDanh/status/2127960953769848955) | Opus 5.5 | [@NVTDanh](https://x.com/NVTDanh) | 3:15 | — |
 | [Lord of the Rings opening scene recreation](https://x.com/devteamdrew/status/2110433119731945964) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 1:33 | — |
+| [Sukuna vs Madara anime fight animation](https://x.com/if1ndretard/status/2133277779592712656) | Opus 5.5 | [@if1ndretard](https://x.com/if1ndretard) | 0:45 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2133277779592712656) |
 | [Short animated video](https://x.com/BubbleBrain/status/2117629531733332057) | Fable 5.5 (preview) | [@BubbleBrain](https://x.com/BubbleBrain) | 2:15 | — |
 | [Agent on a film set short animation](https://x.com/devteamdrew/status/2114890266192515520) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:47 | — |
 | [Narrative video generated from a market report](https://x.com/dfolloni/status/2110413422458241228) | Opus 5.5 | [@dfolloni](https://x.com/dfolloni) | 1:21 | — |

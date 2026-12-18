@@ -1,6 +1,6 @@
 # 角色故事
 
-共 294 个作品，其中 65 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 297 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -40,7 +40,9 @@
 | [Clawd角色动画](https://x.com/LexnLin/status/2110389810258968965) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 1:00 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2110389810258968965) |
 | [30秒AI短剧作品](https://x.com/AI_DVD6/status/2103444180861178199) | Opus 5.5 | [@AI_DVD6](https://x.com/AI_DVD6) | 1:47 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103444180861178199) |
 | [《甜牙》动画短片](https://x.com/cherry_mx_reds/status/2102472218269900876) | Opus 5.5 | [@cherry_mx_reds](https://x.com/cherry_mx_reds) | 0:30 | — |
+| [AI测谎仪对决伊丽莎白·霍姆斯](https://x.com/toonnnyyyyl/status/2133009819011334172) | Opus 5.5 | [@toonnnyyyyl](https://x.com/toonnnyyyyl) | 0:51 | — |
 | [关于万物之美的短片](https://x.com/prasenx/status/2124137226452013553) | Opus 5.5 | [@prasenx](https://x.com/prasenx) | 1:08 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2124137226452013553) |
+| [年末AI短片作品](https://x.com/Wytsekoetse/status/2133273146861953312) | Opus 5.5 | [@Wytsekoetse](https://x.com/Wytsekoetse) | 5:26 | — |
 | [战斗动画](https://x.com/notjazii/status/2117261864904351848) | Fable 5.5 (preview) | [@notjazii](https://x.com/notjazii) | 0:30 | — |
 | [《德拉科妮娅事件》第一集](https://x.com/viperstudios4/status/2117734324271300832) | Opus 5.5 | [@viperstudios4](https://x.com/viperstudios4) | 2:54 | — |
 | [金刚狼互动演示](https://x.com/The_Alex/status/2104633977831301231) | Sonnet 5.5 | [@The_Alex](https://x.com/The_Alex) | 3:00 | — |
@@ -281,6 +283,7 @@
 | [根据歌曲歌词一次生成的音乐视频](https://x.com/ParanoidAmerica/status/2103570879619686717) | Opus 5.5 | [@ParanoidAmerica](https://x.com/ParanoidAmerica) | 2:21 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103570879619686717) |
 | [编剧配音动画短片](https://x.com/NVTDanh/status/2127960953769848955) | Opus 5.5 | [@NVTDanh](https://x.com/NVTDanh) | 3:15 | — |
 | [指环王开场场景重现](https://x.com/devteamdrew/status/2110433119731945964) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 1:33 | — |
+| [宿傩对战斑动画短片](https://x.com/if1ndretard/status/2133277779592712656) | Opus 5.5 | [@if1ndretard](https://x.com/if1ndretard) | 0:45 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2133277779592712656) |
 | [短篇动画视频](https://x.com/BubbleBrain/status/2117629531733332057) | Fable 5.5 (preview) | [@BubbleBrain](https://x.com/BubbleBrain) | 2:15 | — |
 | [片场上的智能体短动画](https://x.com/devteamdrew/status/2114890266192515520) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:47 | — |
 | [根据市场报告一次生成的叙事视频](https://x.com/dfolloni/status/2110413422458241228) | Opus 5.5 | [@dfolloni](https://x.com/dfolloni) | 1:21 | — |

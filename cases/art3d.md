@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-598 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+599 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@
 | [3D eight-story office MEP visualization](https://x.com/Solvaix/status/2129303871105208514) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:32 | — |
 | [True-scale Terafab 3D placement on Manhattan](https://x.com/konstantinsaifo/status/2128031229119443229) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:36 | — |
 | [AI-generated running cow animation](https://x.com/AIMind_Ai/status/2107435499686154557) | Opus 5.5 | [@AIMind_Ai](https://x.com/AIMind_Ai) | 0:17 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2107435499686154557) |
+| [Speed painting animation](https://x.com/promptprxncess/status/2133031964299125133) | Opus 5.5 | [@promptprxncess](https://x.com/promptprxncess) | 0:47 | — |
 | [Video recreated as a GLSL shader](https://x.com/gokayfem/status/2111907592129671505) | Opus 5.5 | [@gokayfem](https://x.com/gokayfem) | 0:53 | — |
 | [4D gaussian splat reconstruction from video](https://x.com/bilawalsidhu/status/2102598907817587141) | Opus 5.5 | [@bilawalsidhu](https://x.com/bilawalsidhu) | 0:22 | — |
 | [Procedural ocean island simulation](https://x.com/dangreenheck/status/2102878170089169235) | Opus 5.5 | [@dangreenheck](https://x.com/dangreenheck) | 3:47 | — |

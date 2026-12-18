@@ -1,6 +1,6 @@
 # Motion graphics & UI
 
-398 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+399 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -358,6 +358,7 @@
 | [Exploded robot squid animation](https://x.com/elvar_official/status/2119085076939948251) | Opus 5.5 | [@elvar_official](https://x.com/elvar_official) | 0:24 | — |
 | [Trendy animation clip](https://x.com/drinami/status/2103727881818189989) | Opus 5.5 | [@drinami](https://x.com/drinami) | 0:15 | — |
 | [DeFi 3.0 protocol showreel](https://x.com/vvarrdi/status/2106674469658108379) | Opus 5.5 | [@vvarrdi](https://x.com/vvarrdi) | 0:13 | — |
+| [Interactive risograph typography poster](https://x.com/nono_ai_archive/status/2133132892461203555) | Opus 5.5 | [@nono_ai_archive](https://x.com/nono_ai_archive) | 1:35 | — |
 | [Smile benefits motion graphics video](https://x.com/ai4everyday/status/2106385179006685254) | Opus 5.5 | [@ai4everyday](https://x.com/ai4everyday) | 0:57 | — |
 | [Short generated animation](https://x.com/kevserctk/status/2121219834637627527) | Opus 5.5 | [@kevserctk](https://x.com/kevserctk) | 0:07 | — |
 | [Motion designer showreel with custom brand kit](https://x.com/lukasersil/status/2103742861971726495) | Opus 5.5 | [@lukasersil](https://x.com/lukasersil) | 0:15 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103742861971726495) |
