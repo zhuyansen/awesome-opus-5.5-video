@@ -1,6 +1,6 @@
 # 科普讲解
 
-共 262 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 261 个作品，其中 64 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -30,14 +30,14 @@
 | [四万年艺术史动画](https://x.com/cherry_mx_reds/status/2106095190285144331) | Fable 5.5 (preview) | [@cherry_mx_reds](https://x.com/cherry_mx_reds) | 0:15 | — |
 | [本能寺之变历史讲解视频](https://x.com/AIPlus_AISchool/status/2102960034431070563) | Opus 5.5 | [@AIPlus_AISchool](https://x.com/AIPlus_AISchool) | 1:00 | — |
 | [Claude努力等级可视化](https://x.com/devteamdrew/status/2105353836638744578) | Opus 5.5 / Sonnet 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:59 | — |
-| [浏览器工作原理动画](https://x.com/addyosmani/status/2103009037164110327) | Opus 5.5 | [@addyosmani](https://x.com/addyosmani) | 0:40 | — |
 | [一分钟动画科普短片](https://x.com/Aygramm_/status/2115166136212111369) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:55 | — |
+| [浏览器工作原理动画](https://x.com/addyosmani/status/2103009037164110327) | Opus 5.5 | [@addyosmani](https://x.com/addyosmani) | 0:40 | — |
 | [AI发展史纪录短片](https://x.com/kimmonismus/status/2102844654169575547) | Opus 5.5 | [@kimmonismus](https://x.com/kimmonismus) | 3:00 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102844654169575547) |
 | [自动化花园床3D教学动画](https://x.com/Skylartkitchen/status/2103522230957420843) | Opus 5.5 | [@Skylartkitchen](https://x.com/Skylartkitchen) | 0:41 | — |
 | [《什么是 Transformer》讲解视频](https://x.com/dotey/status/2103683057689522564) | Opus 5.5 | [@dotey](https://x.com/dotey) | 12:12 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103683057689522564) |
 | [可缩放的应用架构可视化画布](https://x.com/robinebers/status/2105309987983745060) | Opus 5.5 | [@robinebers](https://x.com/robinebers) | 0:12 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105309987983745060) |
-| [重现南北战争叛军呐喊声](https://x.com/JaneCazneau/status/2103594794651992264) | Opus 5.5 | [@JaneCazneau](https://x.com/JaneCazneau) | 0:41 | — |
 | [能量储存主题的 3D 互动教材](https://x.com/techartist_/status/2113310927093436587) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:28 | — |
+| [重现南北战争叛军呐喊声](https://x.com/JaneCazneau/status/2103594794651992264) | Opus 5.5 | [@JaneCazneau](https://x.com/JaneCazneau) | 0:41 | — |
 | [机场车流对比可视化](https://x.com/ConorNeu/status/2103528147220349271) | Opus 5.5 | [@ConorNeu](https://x.com/ConorNeu) | 1:07 | — |
 | [互动电学课程](https://x.com/techartist_/status/2116950641356705928) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:14 | — |
 | [中华上下五千年回顾视频](https://x.com/akokoi1/status/2102583898865873225) | Opus 5.5 | [@akokoi1](https://x.com/akokoi1) | 2:38 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102583898865873225) |
@@ -71,8 +71,8 @@
 | [《学习如何学习》方法总结视频](https://x.com/momoflilbit/status/2105276821214532096) | Opus 5.5 | [@momoflilbit](https://x.com/momoflilbit) | 10:40 | — |
 | [手指肌腱解剖动画](https://x.com/thegreatest_sv/status/2127031529847095450) | Opus 5.5 | [@thegreatest_sv](https://x.com/thegreatest_sv) | 0:30 | — |
 | [四维真空量子引力研究科普](https://x.com/AmirMakir/status/2125882381185986754) | Opus 5.5 | [@AmirMakir](https://x.com/AmirMakir) | 2:51 | — |
-| [轨道六要素互动学习工具](https://x.com/getBack_1969_/status/2105200070446751750) | Opus 5.5 | [@getBack_1969_](https://x.com/getBack_1969_) | 1:00 | — |
 | [腰椎生物力学运动动画](https://x.com/thegreatest_sv/status/2126385819086729300) | Opus 5.5 | [@thegreatest_sv](https://x.com/thegreatest_sv) | 0:25 | — |
+| [轨道六要素互动学习工具](https://x.com/getBack_1969_/status/2105200070446751750) | Opus 5.5 | [@getBack_1969_](https://x.com/getBack_1969_) | 1:00 | — |
 | [印度文明历史视频](https://x.com/rashem48/status/2103850664007028964) | Opus 5.5 | [@rashem48](https://x.com/rashem48) | 1:16 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103850664007028964) |
 | [摆线原理动画课](https://x.com/AIMevzulari/status/2106052083040256293) | Opus 5.5 | [@AIMevzulari](https://x.com/AIMevzulari) | 2:08 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2106052083040256293) |
 | [解释莱顿弗罗斯特效应的手绘动画](https://x.com/realYunfanYe/status/2103496245343916158) | Opus 5.5 | [@realYunfanYe](https://x.com/realYunfanYe) | 1:00 | — |
@@ -80,8 +80,8 @@
 | [Scion源代码控制系统可视化](https://x.com/devteamdrew/status/2111864203753492513) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 1:39 | — |
 | [汽车发动机工作原理互动3D讲解](https://x.com/exploraX_/status/2125210946209558620) | Opus 5.5 | [@exploraX_](https://x.com/exploraX_) | 0:43 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2125210946209558620) |
 | [小学数学进位加法讲解视频](https://x.com/akira_papa_IT/status/2102899599501668561) | Opus 5.5 | [@akira_papa_IT](https://x.com/akira_papa_IT) | 2:40 | — |
-| [聚焦美国的文明纪录片](https://x.com/frontierism/status/2103738204411379949) | Opus 5.5 | [@frontierism](https://x.com/frontierism) | 1:59 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103738204411379949) |
 | [儿童英语启蒙动画](https://x.com/linxiaobei888/status/2120050837347258451) | Opus 5.5 | [@linxiaobei888](https://x.com/linxiaobei888) | 2:19 | — |
+| [聚焦美国的文明纪录片](https://x.com/frontierism/status/2103738204411379949) | Opus 5.5 | [@frontierism](https://x.com/frontierism) | 1:59 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103738204411379949) |
 | [从细胞到量子场的缩放动画之旅](https://x.com/paraschopra/status/2103099756167991347) | Opus 5.5 | [@paraschopra](https://x.com/paraschopra) | 1:47 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103099756167991347) |
 | [自由电子激光讲解视频](https://x.com/Frenchie_/status/2103731959918948730) | Opus 5.5 | [@Frenchie_](https://x.com/Frenchie_) | 3:21 | — |
 | [风格多变的递归讲解视频](https://x.com/emollick/status/2103688362960019567) | Opus 5.5 | [@emollick](https://x.com/emollick) | 1:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103688362960019567) |
@@ -155,13 +155,12 @@
 | [医疗体系演讲内容总结视频](https://x.com/agaviriau/status/2105769916288930215) | Opus 5.5 | [@agaviriau](https://x.com/agaviriau) | 2:06 | — |
 | [IDOR漏洞讲解视频](https://x.com/BourAbdelhadi/status/2105236146246586434) | Sonnet 5.5 | [@BourAbdelhadi](https://x.com/BourAbdelhadi) | 0:35 | — |
 | [氧气从空气到细胞的生物互动课](https://x.com/slashui/status/2115632086707225085) | Opus 5.5 | [@slashui](https://x.com/slashui) | 0:30 | — |
-| [子代理工作原理可视化](https://x.com/devteamdrew/status/2115581339357286477) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:46 | — |
+| [加密货币套利入门科普短片](https://x.com/ApriloneHS/status/2125817462583353452) | Opus 5.5 | [@ApriloneHS](https://x.com/ApriloneHS) | 8:30 | — |
 | [工业材料问题物理模拟](https://x.com/kooshiar/status/2109001847792890082) | Opus 5.5 | [@kooshiar](https://x.com/kooshiar) | 0:53 | — |
+| [子代理工作原理可视化](https://x.com/devteamdrew/status/2115581339357286477) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:46 | — |
 | [马桶冲水机制互动演示](https://x.com/elliscrosby/status/2109570204556824624) | Opus 5.5 | [@elliscrosby](https://x.com/elliscrosby) | 0:18 | — |
 | [旋转轴主题工程历史动画](https://x.com/ootamato/status/2103099960069873856) | Opus 5.5 | [@ootamato](https://x.com/ootamato) | 0:31 | — |
 | [ChatGPT 插件安装说明网站](https://x.com/mmmiyama_D/status/2115203917277716899) | Opus 5.5 | [@mmmiyama_D](https://x.com/mmmiyama_D) | 0:06 | — |
-| [大语言模型内部运作可视化](https://x.com/KimizLlm/status/2106089511411409081) | Opus 5.5 | [@KimizLlm](https://x.com/KimizLlm) | 4:44 | — |
-| [加密货币套利入门科普短片](https://x.com/ApriloneHS/status/2125817462583353452) | Opus 5.5 | [@ApriloneHS](https://x.com/ApriloneHS) | 8:30 | — |
 | [用代码生成的数学趣题Instagram短视频](https://x.com/shivangi_sriv/status/2112173194031587405) | Opus 5.5 | [@shivangi_sriv](https://x.com/shivangi_sriv) | 0:15 | — |
 | [榫卯结构科普视频](https://x.com/op7418/status/2105675440409174160) | Opus 5.5 | [@op7418](https://x.com/op7418) | 0:48 | — |
 | [关于三种物理理论风格的讲解视频](https://x.com/bukuro8810/status/2103739912591929851) | Opus 5.5 | [@bukuro8810](https://x.com/bukuro8810) | 5:04 | — |
@@ -170,15 +169,15 @@
 | [Manim制作的导数概念教学视频](https://x.com/LinearUncle/status/2103128559174971663) | Opus 5.5 | [@LinearUncle](https://x.com/LinearUncle) | 7:37 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103128559174971663) |
 | [个人风格讲解詹森不等式](https://x.com/prathoshap/status/2103843937735888898) | Opus 5.5 | [@prathoshap](https://x.com/prathoshap) | 0:30 | — |
 | [AI知识科普动画演示](https://x.com/HaileyAILabs/status/2111353123646427556) | Opus 5.5 | [@HaileyAILabs](https://x.com/HaileyAILabs) | 1:11 | — |
-| [Menara Ijazah AI研究解说视频](https://x.com/ainunnajib/status/2108582046151180791) | Opus 5.5 | [@ainunnajib](https://x.com/ainunnajib) | 2:19 | — |
 | [《蒙娜丽莎》失窃事件纪录片](https://x.com/sarpstar/status/2123069314177613977) | Opus 5.5 | [@sarpstar](https://x.com/sarpstar) | 5:32 | — |
+| [Menara Ijazah AI研究解说视频](https://x.com/ainunnajib/status/2108582046151180791) | Opus 5.5 | [@ainunnajib](https://x.com/ainunnajib) | 2:19 | — |
 | [讲解嵌入向量的动画幻灯片](https://x.com/antonioleivag/status/2107833536669532671) | Opus 5.5 | [@antonioleivag](https://x.com/antonioleivag) | 0:42 | — |
 | [可暂停的十字曲轴V8发动机交互演示](https://x.com/elvar_official/status/2115882221319958984) | Opus 5.5 | [@elvar_official](https://x.com/elvar_official) | 0:26 | — |
 | [印度尼西亚历史动画纪录片](https://x.com/sonnylazuardi/status/2103511590884815282) | Opus 5.5 | [@sonnylazuardi](https://x.com/sonnylazuardi) | 0:53 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103511590884815282) |
 | [达喀尔战役二战纪录短片](https://x.com/PapeDudu_ndoye/status/2111869029623157109) | Opus 5.5 | [@PapeDudu_ndoye](https://x.com/PapeDudu_ndoye) | 3:15 | — |
+| [大学学院导论课交互式网页演示文稿](https://x.com/Rainandust/status/2126569439873454500) | Opus 5.5 | [@Rainandust](https://x.com/Rainandust) | 2:31 | — |
 | [Gmail实用功能讲解短视频](https://x.com/ClaudeCode_UT/status/2106958663525314769) | Opus 5.5 | [@ClaudeCode_UT](https://x.com/ClaudeCode_UT) | 0:32 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2106958663525314769) |
 | [二十四节气动画与八卦图](https://x.com/threeaus/status/2103518455404396927) | Opus 5.5 | [@threeaus](https://x.com/threeaus) | 1:03 | — |
-| [大学学院导论课交互式网页演示文稿](https://x.com/Rainandust/status/2126569439873454500) | Opus 5.5 | [@Rainandust](https://x.com/Rainandust) | 2:31 | — |
 | [美国大选互动课程](https://x.com/GabLattanzio/status/2117891574587908310) | Opus 5.5 | [@GabLattanzio](https://x.com/GabLattanzio) | 0:31 | — |
 | [Anthropic上市招股书要点解读视频](https://x.com/tunguz/status/2114756330997055501) | Opus 5.5 | [@tunguz](https://x.com/tunguz) | 4:46 | — |
 | [自行车刹车原理3D讲解](https://x.com/RyanSael/status/2107111191210520608) | Opus 5.5 | [@RyanSael](https://x.com/RyanSael) | 0:40 | — |
@@ -190,19 +189,19 @@
 | [意识测试情境重现](https://x.com/VoidStateKate/status/2106848736609808531) | Opus 5.5 | [@VoidStateKate](https://x.com/VoidStateKate) | 1:27 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2106848736609808531) |
 | [个人基准测试重要性讲解视频](https://x.com/danshipper/status/2103678798827020298) | Opus 5.5 | [@danshipper](https://x.com/danshipper) | 2:52 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103678798827020298) |
 | [3Blue1Brown 风格的注意力机制讲解](https://x.com/Michaelzsguo/status/2103433947040415996) | Opus 5.5 | [@Michaelzsguo](https://x.com/Michaelzsguo) | 4:40 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103433947040415996) |
+| [扁平矢量风小狗逐周成长科普动画](https://x.com/TAYL7N/status/2127811870211887612) | Opus 5.5 | [@TAYL7N](https://x.com/TAYL7N) | 2:47 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2127811870211887612) |
 | [鸟类是现存恐龙的3D互动课本](https://x.com/techartist_/status/2115846417873039593) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:22 | — |
 | [Gemini语音合成选项讲解视频](https://x.com/seiiiiiiiiiiru/status/2103590369816375359) | Opus 5.5 | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) | 0:30 | — |
 | [挡风玻璃雨滴运动分析](https://x.com/kagakusuru_sora/status/2129410043653296611) | Opus 5.5 | [@kagakusuru_sora](https://x.com/kagakusuru_sora) | 1:01 | — |
-| [扁平矢量风小狗逐周成长科普动画](https://x.com/TAYL7N/status/2127811870211887612) | Opus 5.5 | [@TAYL7N](https://x.com/TAYL7N) | 2:47 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2127811870211887612) |
 | [基于3D心脏的十二导联心电图互动图谱](https://x.com/therealRYC/status/2115898852704456739) | Opus 5.5 | [@therealRYC](https://x.com/therealRYC) | 0:49 | — |
 | [罗马帝国纪录片](https://x.com/tkz_aiart/status/2105983802367688910) | Opus 5.5 | [@tkz_aiart](https://x.com/tkz_aiart) | 2:16 | — |
 | [以太坊抗量子路线图讲解视频](https://x.com/0xmamedai/status/2102715649185423426) | Opus 5.5 | [@0xmamedai](https://x.com/0xmamedai) | 2:17 | — |
+| [鹈鹕进化学说与宇宙本质动画](https://x.com/aura_uniiiii/status/2133025485601026403) | Fable 5.5 (preview) | [@aura_uniiiii](https://x.com/aura_uniiiii) | 0:30 | — |
 | [官渡之战历史纪录片](https://x.com/Cryptoxorz/status/2110274762060837004) | Opus 5.5 | [@Cryptoxorz](https://x.com/Cryptoxorz) | 10:36 | — |
 | [键盘结构动画演示](https://x.com/quantapar/status/2109748221459546529) | Opus 5.5 | [@quantapar](https://x.com/quantapar) | 0:17 | — |
-| [鹈鹕进化学说与宇宙本质动画](https://x.com/aura_uniiiii/status/2133025485601026403) | Fable 5.5 (preview) | [@aura_uniiiii](https://x.com/aura_uniiiii) | 0:30 | — |
+| [卡通动物冷知识竖屏短片](https://x.com/finnardley/status/2118149077842133334) | Opus 5.5 | [@finnardley](https://x.com/finnardley) | 0:34 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2118149077842133334) |
 | [一分钟看懂股票投资讲解](https://x.com/RtSubPozrT8wmsN/status/2102763227629375648) | Opus 5.5 | [@RtSubPozrT8wmsN](https://x.com/RtSubPozrT8wmsN) | 0:59 | — |
 | [将文章核心思想可视化的视频](https://x.com/Lonely__MH/status/2103637675609870374) | Opus 5.5 | [@Lonely__MH](https://x.com/Lonely__MH) | 1:01 | — |
-| [卡通动物冷知识竖屏短片](https://x.com/finnardley/status/2118149077842133334) | Opus 5.5 | [@finnardley](https://x.com/finnardley) | 0:34 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2118149077842133334) |
 | [Grok Bot模板视频指南](https://x.com/yaohongan2025/status/2114335185915269293) | Opus 5.5 | [@yaohongan2025](https://x.com/yaohongan2025) | 2:56 | — |
 | [光合作用艺术讲解动画](https://x.com/devteamdrew/status/2111172786286690324) | Opus 5.5 / Sonnet 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:47 | — |
 | [植物生理3D水族箱式可视化](https://x.com/sonia_code/status/2103774074505949448) | Opus 5.5 | [@sonia_code](https://x.com/sonia_code) | 0:21 | — |
@@ -219,13 +218,13 @@
 | [家庭网络设备交互式图解](https://x.com/0xCodila/status/2113693154130215237) | Opus 5.5 | [@0xCodila](https://x.com/0xCodila) | 0:28 | — |
 | [明亮风格地形地图解说](https://x.com/lemomo_ai/status/2120084499736457604) | Opus 5.5 | [@lemomo_ai](https://x.com/lemomo_ai) | 0:52 | — |
 | [人体解剖科普视频](https://x.com/zeuuss_01/status/2115889104617431257) | Opus 5.5 | [@zeuuss_01](https://x.com/zeuuss_01) | 0:54 | — |
-| [关于蜜蜂的纯代码科普动画视频](https://x.com/Jimosax/status/2126506975605428238) | Sonnet 5.5 | [@Jimosax](https://x.com/Jimosax) | 0:15 | — |
 | [ESP32 交互式 3D 电子实验课](https://x.com/0xKapri/status/2128204313457561749) | Opus 5.5 | [@0xKapri](https://x.com/0xKapri) | 1:29 | — |
+| [关于蜜蜂的纯代码科普动画视频](https://x.com/Jimosax/status/2126506975605428238) | Sonnet 5.5 | [@Jimosax](https://x.com/Jimosax) | 0:15 | — |
 | [细菌科学可视化](https://x.com/thegreatest_sv/status/2116967509735747833) | Opus 5.5 | [@thegreatest_sv](https://x.com/thegreatest_sv) | 0:25 | — |
 | [越南筒子楼防台风互动模拟](https://x.com/anxuanng/status/2115175640198783107) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
 | [Gemini套餐对比图表视频](https://x.com/ksa8Turky/status/2111508035482825171) | Opus 5.5 | [@ksa8Turky](https://x.com/ksa8Turky) | 0:30 | — |
-| [查询扇出讲解视频](https://x.com/harpreetchatha_/status/2103591810253914585) | Opus 5.5 | [@harpreetchatha_](https://x.com/harpreetchatha_) | 0:20 | — |
 | [25倍慢放人类心脏跳动可视化](https://x.com/averix_official/status/2128129598718091716) | Opus 5.5 | [@averix_official](https://x.com/averix_official) | 0:30 | — |
+| [查询扇出讲解视频](https://x.com/harpreetchatha_/status/2103591810253914585) | Opus 5.5 | [@harpreetchatha_](https://x.com/harpreetchatha_) | 0:20 | — |
 | [原子弹历史三维短片](https://x.com/imjustnewatai/status/2106238699872956427) | Fable 5.5 (preview) | [@imjustnewatai](https://x.com/imjustnewatai) | 3:00 | — |
 | [AI发展史动画时间线视频](https://x.com/kloss_xyz/status/2103652674336067876) | Opus 5.5 | [@kloss_xyz](https://x.com/kloss_xyz) | 2:52 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103652674336067876) |
 | [专注力指南动画讲解](https://x.com/chetaslua/status/2113229122596163955) | Opus 5.5 / Fable 5.5 (preview) | [@chetaslua](https://x.com/chetaslua) | 2:12 | — |
@@ -233,8 +232,8 @@
 | [牛顿定律3D全息互动书](https://x.com/techartist_/status/2115122099161559140) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:26 | — |
 | [3Blue1Brown风格论文讲解动画](https://x.com/BrianCChao/status/2103553398738219450) | Opus 5.5 | [@BrianCChao](https://x.com/BrianCChao) | 0:59 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103553398738219450) |
 | [AMD股票分析报告视频](https://x.com/AIStockSavvy/status/2103538925004628355) | Opus 5.5 | [@AIStockSavvy](https://x.com/AIStockSavvy) | 0:50 | — |
-| [水循环无缝循环动画](https://x.com/higgsfield_ai/status/2102781807179735211) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:32 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102781807179735211) |
 | [WebXR相机对焦镜头实验室](https://x.com/RyanSael/status/2122324810223304734) | Opus 5.5 | [@RyanSael](https://x.com/RyanSael) | 0:35 | — |
+| [水循环无缝循环动画](https://x.com/higgsfield_ai/status/2102781807179735211) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:32 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102781807179735211) |
 | [互动式人工智能服务器讲解](https://x.com/0xbobaaa/status/2113557631025455294) | Opus 5.5 | [@0xbobaaa](https://x.com/0xbobaaa) | 0:29 | — |
 | [地球恐龙时代到绳纹时代科普动画](https://x.com/mellow_neet2000/status/2103487198758834408) | Opus 5.5 | [@mellow_neet2000](https://x.com/mellow_neet2000) | 2:20 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103487198758834408) |
 | [倒立摆手写权重强化学习演示](https://x.com/KotechaNiki/status/2128164792099918213) | Opus 5.5 | [@KotechaNiki](https://x.com/KotechaNiki) | 0:11 | — |

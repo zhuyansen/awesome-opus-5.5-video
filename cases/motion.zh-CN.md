@@ -30,8 +30,8 @@
 | [像素角色在太空彩虹跑道上躲避陨石](https://x.com/riku720720/status/2102515055116063144) | Opus 5.5 | [@riku720720](https://x.com/riku720720) | 0:19 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102515055116063144) |
 | [Rick Astley 经典舞步的 HTML 色块动画](https://x.com/petergostev/status/2103033635397898433) | Opus 5.5 | [@petergostev](https://x.com/petergostev) | 0:58 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103033635397898433) |
 | [节拍同步动效与技术解析](https://x.com/aiehon_aya/status/2103403361022419005) | Opus 5.5 | [@aiehon_aya](https://x.com/aiehon_aya) | 0:15 | — |
-| [纯代码生成的视听动画作品](https://x.com/pradeepXkapoor/status/2127874867366449265) | Opus 5.5 | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 0:40 | — |
 | [UX决策讲解动画](https://x.com/moguzbulbul/status/2104206095313215591) | Opus 5.5 | [@moguzbulbul](https://x.com/moguzbulbul) | 0:42 | — |
+| [纯代码生成的视听动画作品](https://x.com/pradeepXkapoor/status/2127874867366449265) | Opus 5.5 | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 0:40 | — |
 | [测试清理技能宣传视频](https://x.com/mazeincoding/status/2122718134679298058) | Opus 5.5 | [@mazeincoding](https://x.com/mazeincoding) | 0:11 | — |
 | [配音与动效](https://x.com/tu_u_k/status/2104629219607114206) | Opus 5.5 | [@tu_u_k](https://x.com/tu_u_k) | 0:34 | — |
 | [TypingMind 产品介绍动效片](https://x.com/tdinh_me/status/2103703135902740699) | Opus 5.5 | [@tdinh_me](https://x.com/tdinh_me) | 0:15 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103703135902740699) |
@@ -62,12 +62,12 @@
 | [代码生成的视听动画](https://x.com/AndyL5cc/status/2104060535415476361) | Opus 5.5 | [@AndyL5cc](https://x.com/AndyL5cc) | 2:48 | — |
 | [带背景音乐的星期提示动效](https://x.com/nokonoko_1203/status/2105922366190784915) | Opus 5.5 | [@nokonoko_1203](https://x.com/nokonoko_1203) | 0:30 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105922366190784915) |
 | [CoAnimator 应用动画演示](https://x.com/rege_dev/status/2102498682931441977) | Opus 5.5 | [@rege_dev](https://x.com/rege_dev) | 0:50 | — |
-| [金箔玻璃马赛克墙 80 秒动画短片](https://x.com/LCSlates/status/2102503027340988559) | Opus 5.5 | [@LCSlates](https://x.com/LCSlates) | 1:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102503027340988559) |
 | [代码构建的视觉特效短片](https://x.com/Ssr360535694/status/2122934850407510386) | Opus 5.5 | [@Ssr360535694](https://x.com/Ssr360535694) | 0:15 | — |
+| [金箔玻璃马赛克墙 80 秒动画短片](https://x.com/LCSlates/status/2102503027340988559) | Opus 5.5 | [@LCSlates](https://x.com/LCSlates) | 1:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102503027340988559) |
 | [20种动画风格合集](https://x.com/yasinozmeen/status/2104086740600254919) | Opus 5.5 | [@yasinozmeen](https://x.com/yasinozmeen) | 3:46 | — |
-| [点阵对战动态实验](https://x.com/aicreataro/status/2106236856979607569) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:20 | — |
 | [万圣节动态像素艺术场景](https://x.com/zer0point_eth/status/2116832762912973220) | Opus 5.5 | [@zer0point_eth](https://x.com/zer0point_eth) | 0:13 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2116832762912973220) |
 | [线稿动画](https://x.com/dhruvtwt_/status/2119845363058426066) | Opus 5.5 | [@dhruvtwt_](https://x.com/dhruvtwt_) | 0:30 | — |
+| [点阵对战动态实验](https://x.com/aicreataro/status/2106236856979607569) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:20 | — |
 | [一句提示词做出的图文与动画](https://x.com/nazmijavierl/status/2102712897701097828) | Opus 5.5 | [@nazmijavierl](https://x.com/nazmijavierl) | 0:16 | — |
 | [音乐同步动效](https://x.com/posi_posi8/status/2116102597572755766) | Opus 5.5 | [@posi_posi8](https://x.com/posi_posi8) | 1:39 | — |
 | [小提琴配乐动画](https://x.com/Hesamation/status/2103535326325055843) | Opus 5.5 | [@Hesamation](https://x.com/Hesamation) | 1:02 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103535326325055843) |
@@ -88,8 +88,8 @@
 | [301个还原全网热门特效的视频](https://x.com/yihui_indie/status/2104122905961595267) | Opus 5.5 | [@yihui_indie](https://x.com/yihui_indie) | 13:39 | — |
 | [动效短片](https://x.com/pratyushrungta/status/2104525735713206557) | Opus 5.5 | [@pratyushrungta](https://x.com/pratyushrungta) | 3:30 | — |
 | [人体解剖动态揭示技能演示](https://x.com/0xMovez/status/2110735931401457935) | Opus 5.5 | [@0xMovez](https://x.com/0xMovez) | 0:12 | — |
-| [让人感受到 AGI 的动画](https://x.com/notjazii/status/2117221957104239010) | Fable 5.5 (preview) | [@notjazii](https://x.com/notjazii) | 4:23 | — |
 | [一条提示生成的3D互动网站](https://x.com/viktoroddy/status/2112514570078372079) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:25 | — |
+| [让人感受到 AGI 的动画](https://x.com/notjazii/status/2117221957104239010) | Fable 5.5 (preview) | [@notjazii](https://x.com/notjazii) | 4:23 | — |
 | [动态设计动画展示](https://x.com/charliejhills/status/2105580875299836388) | Opus 5.5 | [@charliejhills](https://x.com/charliejhills) | 0:57 | — |
 | [一句提示词生成的动效演示](https://x.com/Saccc_c/status/2105985484472377531) | Opus 5.5 / Fable 5.5 (preview) | [@Saccc_c](https://x.com/Saccc_c) | 0:15 | — |
 | [书签UI微动效动画](https://x.com/kippe07/status/2103036199774585026) | Opus 5.5 | [@kippe07](https://x.com/kippe07) | 0:15 | — |
@@ -105,17 +105,17 @@
 | [HyperFrames制作的Cosmos动效短片](https://x.com/kaolti/status/2103481296018092204) | Opus 5.5 | [@kaolti](https://x.com/kaolti) | 0:40 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103481296018092204) |
 | [单图生成动态视觉](https://x.com/ponzponz15/status/2106307178579857797) | Opus 5.5 | [@ponzponz15](https://x.com/ponzponz15) | 0:36 | — |
 | [Opus5.5制作的视频](https://x.com/adipandaio/status/2103541815660228657) | Opus 5.5 | [@adipandaio](https://x.com/adipandaio) | 0:42 | — |
-| [Opus 5.5一次生成的作品](https://x.com/nateherk/status/2103611727661482117) | Opus 5.5 | [@nateherk](https://x.com/nateherk) | 0:15 | — |
 | [直播弹幕3D空间展示效果](https://x.com/balaena01/status/2103636165907956131) | Opus 5.5 | [@balaena01](https://x.com/balaena01) | 0:56 | — |
+| [Opus 5.5一次生成的作品](https://x.com/nateherk/status/2103611727661482117) | Opus 5.5 | [@nateherk](https://x.com/nateherk) | 0:15 | — |
 | [滚动触发的生成式网页重设计工具](https://x.com/0xCarnagee/status/2103616720007032874) | Opus 5.5 | [@0xCarnagee](https://x.com/0xCarnagee) | 0:40 | — |
 | [为朋友制作的动效视频](https://x.com/Saeiid/status/2103823130057757180) | Opus 5.5 | [@Saeiid](https://x.com/Saeiid) | 1:05 | — |
-| [随意指令一次生成的视频](https://x.com/Suzacque/status/2102677738066956688) | Opus 5.5 | [@Suzacque](https://x.com/Suzacque) | 0:31 | — |
-| [风景无限缩放循环动画](https://x.com/koldo2k/status/2103129343253778767) | Opus 5.5 | [@koldo2k](https://x.com/koldo2k) | 0:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103129343253778767) |
 | [另一段Opus 5.5展示片风格视频](https://x.com/americanhodl8/status/2103959107862663337) | Opus 5.5 | [@americanhodl8](https://x.com/americanhodl8) | 2:59 | — |
+| [风景无限缩放循环动画](https://x.com/koldo2k/status/2103129343253778767) | Opus 5.5 | [@koldo2k](https://x.com/koldo2k) | 0:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103129343253778767) |
+| [随意指令一次生成的视频](https://x.com/Suzacque/status/2102677738066956688) | Opus 5.5 | [@Suzacque](https://x.com/Suzacque) | 0:31 | — |
 | [用slop cannon MCP制作的视频](https://x.com/boneGPT/status/2102484877941911734) | Opus 5.5 | [@boneGPT](https://x.com/boneGPT) | 1:20 | — |
 | [用 brag skill 做的苹果风发布视频](https://x.com/0xhrushi/status/2103392921559126157) | Opus 5.5 | [@0xhrushi](https://x.com/0xhrushi) | 0:25 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103392921559126157) |
-| [无需无人机的悬崖运镜效果](https://x.com/socialwithaayan/status/2111448458079133856) | Opus 5.5 | [@socialwithaayan](https://x.com/socialwithaayan) | 0:25 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2111448458079133856) |
 | [银喉长尾山雀动画与代码合成音效](https://x.com/aburacadabra_/status/2124912566266925411) | Opus 5.5 | [@aburacadabra_](https://x.com/aburacadabra_) | 0:20 | — |
+| [无需无人机的悬崖运镜效果](https://x.com/socialwithaayan/status/2111448458079133856) | Opus 5.5 | [@socialwithaayan](https://x.com/socialwithaayan) | 0:25 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2111448458079133856) |
 | [详细提示词生成的15秒设计作品集](https://x.com/darel023/status/2103424524297420829) | Opus 5.5 | [@darel023](https://x.com/darel023) | 0:15 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103424524297420829) |
 | [代码生成动效视频的幕后过程](https://x.com/shneural/status/2103472385563459833) | Opus 5.5 | [@shneural](https://x.com/shneural) | 0:56 | — |
 | [用GrokBot和Opus5.5搭建的动态设计工作室](https://x.com/0xRafy/status/2108673427590590971) | Opus 5.5 | [@0xRafy](https://x.com/0xRafy) | 0:44 | — |
@@ -125,13 +125,13 @@
 | [Replit Animation结合Opus的JS动画](https://x.com/samuel_spitz/status/2103293794594816100) | Opus 5.5 | [@samuel_spitz](https://x.com/samuel_spitz) | 0:28 | — |
 | [用Opus5.5制作的营销视频](https://x.com/cocona_ailab/status/2102752076107497980) | Opus 5.5 | [@cocona_ailab](https://x.com/cocona_ailab) | 0:10 | — |
 | [提示词驱动的视频制作](https://x.com/seeconvm/status/2114337298422931627) | Opus 5.5 | [@seeconvm](https://x.com/seeconvm) | 0:14 | — |
+| [额度内完成的动效设计视频](https://x.com/YarHmm/status/2103505435802341449) | Opus 5.5 | [@YarHmm](https://x.com/YarHmm) | 0:56 | — |
 | [关于创作者账号的定制动效视频](https://x.com/superalesha/status/2103578446056321426) | Opus 5.5 | [@superalesha](https://x.com/superalesha) | 0:25 | — |
 | [用JavaScript重绘的埃米纳姆哥斯拉视频](https://x.com/abhinavflac/status/2106638839666373114) | Fable 5.5 (preview) | [@abhinavflac](https://x.com/abhinavflac) | 0:45 | — |
-| [额度内完成的动效设计视频](https://x.com/YarHmm/status/2103505435802341449) | Opus 5.5 | [@YarHmm](https://x.com/YarHmm) | 0:56 | — |
 | [短篇动态视频](https://x.com/Aygramm_/status/2116663090364465534) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:28 | — |
 | [用After Effects复刻的舞蹈动效视频](https://x.com/sankakuten91256/status/2103672459392319995) | Opus 5.5 | [@sankakuten91256](https://x.com/sankakuten91256) | 0:15 | — |
-| [仿手写笔顺动画](https://x.com/ivy432hz/status/2103812196270805155) | Opus 5.5 | [@ivy432hz](https://x.com/ivy432hz) | 0:48 | — |
 | [基于PDF说明的动态设计作品](https://x.com/0xnicc0/status/2115785376292102495) | Opus 5.5 | [@0xnicc0](https://x.com/0xnicc0) | 0:14 | — |
+| [仿手写笔顺动画](https://x.com/ivy432hz/status/2103812196270805155) | Opus 5.5 | [@ivy432hz](https://x.com/ivy432hz) | 0:48 | — |
 | [从单张插画生成的Live2D风格建模](https://x.com/manaimovie/status/2102797971570196520) | Opus 5.5 | [@manaimovie](https://x.com/manaimovie) | 0:25 | — |
 | [可交互任意风格视频生成器](https://x.com/chetaslua/status/2102501773705670994) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:10 | — |
 | [可撕页互动日历应用](https://x.com/FiachraRM/status/2112188946809749658) | Opus 5.5 | [@FiachraRM](https://x.com/FiachraRM) | 0:38 | — |
@@ -148,9 +148,9 @@
 | [用Opus 5.5制作的短视频](https://x.com/javiiarchive/status/2105283486487896448) | Opus 5.5 | [@javiiarchive](https://x.com/javiiarchive) | 0:23 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105283486487896448) |
 | [展示近期更新的15秒动效视频](https://x.com/SebastianRoehl/status/2103912457836323096) | Opus 5.5 | [@SebastianRoehl](https://x.com/SebastianRoehl) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103912457836323096) |
 | [专业级30秒产品展示片](https://x.com/HO_BA/status/2103845264649761062) | Opus 5.5 | [@HO_BA](https://x.com/HO_BA) | 0:30 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103845264649761062) |
+| [实验性视觉界面](https://x.com/DilumSanjaya/status/2116212311170142568) | Opus 5.5 | [@DilumSanjaya](https://x.com/DilumSanjaya) | 1:05 | — |
 | [代理机构介绍动态设计视频](https://x.com/baptistelcx/status/2103437700783038710) | Opus 5.5 | [@baptistelcx](https://x.com/baptistelcx) | 1:18 | — |
 | [15分钟完成的动效设计作品](https://x.com/vikktorrrre/status/2103829638799618407) | Opus 5.5 | [@vikktorrrre](https://x.com/vikktorrrre) | 0:26 | — |
-| [实验性视觉界面](https://x.com/DilumSanjaya/status/2116212311170142568) | Opus 5.5 | [@DilumSanjaya](https://x.com/DilumSanjaya) | 1:05 | — |
 | [动态设计与音效工程演示](https://x.com/kloss_xyz/status/2103557735086428547) | Opus 5.5 | [@kloss_xyz](https://x.com/kloss_xyz) | 1:30 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103557735086428547) |
 | [纯代码制作的AI加速主义剪辑](https://x.com/holytrinity/status/2102894936316420109) | Opus 5.5 | [@holytrinity](https://x.com/holytrinity) | 0:32 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102894936316420109) |
 | [明暗模式切换界面动画](https://x.com/chetaslua/status/2119499941185986722) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:24 | — |
@@ -165,13 +165,13 @@
 | [波斯语动效设计展示片](https://x.com/MatinSenPai/status/2103562127474819150) | Opus 5.5 | [@MatinSenPai](https://x.com/MatinSenPai) | 0:15 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103562127474819150) |
 | [吉祥物宣传动效视频](https://x.com/patchy_dog/status/2103862188624785635) | Opus 5.5 | [@patchy_dog](https://x.com/patchy_dog) | 0:18 | — |
 | [公司宣传动效广告](https://x.com/showheyohtaki/status/2104095944686051492) | Opus 5.5 | [@showheyohtaki](https://x.com/showheyohtaki) | 0:30 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2104095944686051492) |
-| [90秒动态设计与配乐演示](https://x.com/kloss_xyz/status/2103624187017572421) | Opus 5.5 | [@kloss_xyz](https://x.com/kloss_xyz) | 0:26 | — |
 | [模拟智能手表动态广告](https://x.com/Toarukanshiin/status/2119898654609920095) | Opus 5.5 | [@Toarukanshiin](https://x.com/Toarukanshiin) | 0:20 | — |
+| [90秒动态设计与配乐演示](https://x.com/kloss_xyz/status/2103624187017572421) | Opus 5.5 | [@kloss_xyz](https://x.com/kloss_xyz) | 0:26 | — |
 | [现代界面动效](https://x.com/csaba_kissi/status/2120855435230187993) | Opus 5.5 | [@csaba_kissi](https://x.com/csaba_kissi) | 0:25 | — |
 | [形状折叠动效短片](https://x.com/Toarukanshiin/status/2120415920761999378) | Opus 5.5 | [@Toarukanshiin](https://x.com/Toarukanshiin) | 0:37 | — |
 | [动态设计转为SVG动画HTML文件](https://x.com/OdinLovis/status/2112536814393454735) | Opus 5.5 | [@OdinLovis](https://x.com/OdinLovis) | 0:35 | — |
-| [武术短片改制的动画片头](https://x.com/aimikoda/status/2110119492076404869) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:32 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2110119492076404869) |
 | [基于图形母题的茶品牌动态设计](https://x.com/nono_ai_archive/status/2124450317836407098) | Opus 5.5 | [@nono_ai_archive](https://x.com/nono_ai_archive) | 0:12 | — |
+| [武术短片改制的动画片头](https://x.com/aimikoda/status/2110119492076404869) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:32 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2110119492076404869) |
 | [动态照片风格演出第9个](https://x.com/shironagasu_ai/status/2112119058422288468) | Opus 5.5 | [@shironagasu_ai](https://x.com/shironagasu_ai) | 0:10 | — |
 | [生成的动画片段](https://x.com/driftauz/status/2111109055955763570) | Opus 5.5 | [@driftauz](https://x.com/driftauz) | 0:12 | — |
 | [基于PDF指南生成的动态设计视频](https://x.com/0xwhrrari/status/2114001528562602485) | Opus 5.5 | [@0xwhrrari](https://x.com/0xwhrrari) | 0:18 | — |
@@ -188,39 +188,39 @@
 | [单HTML文件实现的复杂2D着色器动画](https://x.com/xikhar/status/2117325961578614798) | Fable 5.5 (preview) | [@xikhar](https://x.com/xikhar) | 0:30 | — |
 | [媒体分析品牌的动效展示片](https://x.com/ismailfahmi/status/2103557833153466403) | Opus 5.5 | [@ismailfahmi](https://x.com/ismailfahmi) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103557833153466403) |
 | [TechHalla 20 秒动态品牌片头](https://x.com/techhalla/status/2103411244468498547) | Opus 5.5 | [@techhalla](https://x.com/techhalla) | 0:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103411244468498547) |
-| [三种海报网格音乐视频效果](https://x.com/aimikoda/status/2114167098284839305) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:39 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2114167098284839305) |
 | [绘画纸张纹理动画](https://x.com/kevin_t_ngo/status/2119436039488156158) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 0:38 | — |
+| [三种海报网格音乐视频效果](https://x.com/aimikoda/status/2114167098284839305) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:39 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2114167098284839305) |
 | [宣传片动效镜头组件库（开源）](https://x.com/VincentWei93/status/2115797250689679394) | Opus 5.5 | [@VincentWei93](https://x.com/VincentWei93) | 2:17 | — |
 | [15秒动效展示](https://x.com/Saccc_c/status/2106376222309761094) | Opus 5.5 / Fable 5.5 (preview) | [@Saccc_c](https://x.com/Saccc_c) | 0:15 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2106376222309761094) |
 | [合作短视频](https://x.com/AiwithSaif7/status/2106268181413429416) | Opus 5.5 | [@AiwithSaif7](https://x.com/AiwithSaif7) | 0:46 | — |
 | [单条提示词生成的纯代码动画](https://x.com/PawelJLisowski/status/2117254471566622824) | Opus 5.5 / Fable 5.5 (preview) | [@PawelJLisowski](https://x.com/PawelJLisowski) | 1:17 | — |
 | [加长版动感设计师展示视频](https://x.com/himanshutwtxs/status/2103620708601639016) | Opus 5.5 | [@himanshutwtxs](https://x.com/himanshutwtxs) | 0:30 | — |
-| [代码生成的个人风格视频](https://x.com/sarpstar/status/2110741762159288825) | Opus 5.5 | [@sarpstar](https://x.com/sarpstar) | 0:35 | — |
 | [代码生成的短视频](https://x.com/youtubepriest01/status/2116533760938152111) | Sonnet 5.5 | [@youtubepriest01](https://x.com/youtubepriest01) | 0:16 | — |
+| [代码生成的个人风格视频](https://x.com/sarpstar/status/2110741762159288825) | Opus 5.5 | [@sarpstar](https://x.com/sarpstar) | 0:35 | — |
 | [用PDF指南生成的动态设计动画](https://x.com/0xnicc0/status/2115109842641998134) | Opus 5.5 | [@0xnicc0](https://x.com/0xnicc0) | 0:21 | — |
 | [节拍同步的K-pop动效音乐视频](https://x.com/minchoi/status/2110001964402831512) | Opus 5.5 | [@minchoi](https://x.com/minchoi) | 3:51 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2110001964402831512) |
-| [基于热门话题生成的病毒视频](https://x.com/DrClownPhD/status/2103510971046096906) | Opus 5.5 | [@DrClownPhD](https://x.com/DrClownPhD) | 0:34 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103510971046096906) |
 | [网站15秒动效展示视频](https://x.com/melvynx/status/2103714680577638493) | Opus 5.5 | [@melvynx](https://x.com/melvynx) | 0:45 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103714680577638493) |
+| [基于热门话题生成的病毒视频](https://x.com/DrClownPhD/status/2103510971046096906) | Opus 5.5 | [@DrClownPhD](https://x.com/DrClownPhD) | 0:34 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103510971046096906) |
 | [基于生成视频搭建的直播界面](https://x.com/aimikoda/status/2109915723074097287) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:30 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2109915723074097287) |
 | [根据 PDF 制作的动效](https://x.com/seeconvm/status/2114063937109131638) | Opus 5.5 | [@seeconvm](https://x.com/seeconvm) | 0:14 | — |
 | [UI动画演示](https://x.com/kevin_t_ngo/status/2111974919353544757) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 0:25 | — |
+| [基于生成素材剪辑的动效视频](https://x.com/noel_ai_lab/status/2127747713014063208) | Opus 5.5 | [@noel_ai_lab](https://x.com/noel_ai_lab) | 0:15 | — |
+| [蝴蝶花朵像素风互动作品集](https://x.com/ann_nnng/status/2114717745443127698) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:24 | — |
 | [Claude 生成的视觉作品](https://x.com/GazvodaMatjaz/status/2121755214977875978) | Opus 5.5 | [@GazvodaMatjaz](https://x.com/GazvodaMatjaz) | 0:10 | — |
 | [用Opus 5.5和Codex一次生成的视频](https://x.com/yuno_miyako2/status/2110016393886445964) | Opus 5.5 | [@yuno_miyako2](https://x.com/yuno_miyako2) | 1:00 | — |
-| [蝴蝶花朵像素风互动作品集](https://x.com/ann_nnng/status/2114717745443127698) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:24 | — |
-| [基于生成素材剪辑的动效视频](https://x.com/noel_ai_lab/status/2127747713014063208) | Opus 5.5 | [@noel_ai_lab](https://x.com/noel_ai_lab) | 0:15 | — |
 | [点元素主题动态视频](https://x.com/seiiiiiiiiiiru/status/2107018580265201724) | Opus 5.5 | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) | 0:15 | — |
 | [一句提示词生成的广告视频](https://x.com/Nour_Sofanati/status/2103653780327641130) | Opus 5.5 | [@Nour_Sofanati](https://x.com/Nour_Sofanati) | 0:35 | — |
 | [Claude制作的作品集视频](https://x.com/kloss_xyz/status/2116296321313521795) | Opus 5.5 | [@kloss_xyz](https://x.com/kloss_xyz) | 1:30 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2116296321313521795) |
+| [五分钟视觉创作演示](https://x.com/Aurelien_Gz/status/2131087490769637502) | Opus 5.5 | [@Aurelien_Gz](https://x.com/Aurelien_Gz) | 0:32 | — |
 | [任务分派主题动态短片](https://x.com/kelanoo/status/2108199183983497433) | Opus 5.5 | [@kelanoo](https://x.com/kelanoo) | 0:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2108199183983497433) |
 | [复古游戏卡片揭示UX实验](https://x.com/nickfromlater/status/2102504454721347822) | Opus 5.5 | [@nickfromlater](https://x.com/nickfromlater) | 0:16 | — |
 | [风格化节奏舞蹈动画](https://x.com/grmchn4ai/status/2119544045064356134) | Opus 5.5 | [@grmchn4ai](https://x.com/grmchn4ai) | 0:08 | — |
-| [五分钟视觉创作演示](https://x.com/Aurelien_Gz/status/2131087490769637502) | Opus 5.5 | [@Aurelien_Gz](https://x.com/Aurelien_Gz) | 0:32 | — |
-| [令人惊艳的动效设计作品](https://x.com/rjrazzle/status/2103413999421509764) | Opus 5.5 | [@rjrazzle](https://x.com/rjrazzle) | 0:15 | — |
-| [几分钟做出的自我介绍视频](https://x.com/shinjiko9/status/2103643458913304872) | Opus 5.5 | [@shinjiko9](https://x.com/shinjiko9) | 0:15 | — |
-| [Obsidian模板的动效宣传视频](https://x.com/eryidebiji/status/2103596524018221133) | Opus 5.5 | [@eryidebiji](https://x.com/eryidebiji) | 1:12 | — |
-| [单条提示词生成的专业级作品](https://x.com/ailker/status/2103523453810921944) | Opus 5.5 | [@ailker](https://x.com/ailker) | 0:24 | — |
-| [雨林立体书的五种动画风格](https://x.com/pradeepXkapoor/status/2124585991663153497) | Opus 5.5 | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 0:28 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2124585991663153497) |
 | [基于技能构建的动态界面](https://x.com/saluiux/status/2123752991694205295) | Opus 5.5 | [@saluiux](https://x.com/saluiux) | 0:14 | — |
+| [令人惊艳的动效设计作品](https://x.com/rjrazzle/status/2103413999421509764) | Opus 5.5 | [@rjrazzle](https://x.com/rjrazzle) | 0:15 | — |
+| [Obsidian模板的动效宣传视频](https://x.com/eryidebiji/status/2103596524018221133) | Opus 5.5 | [@eryidebiji](https://x.com/eryidebiji) | 1:12 | — |
+| [几分钟做出的自我介绍视频](https://x.com/shinjiko9/status/2103643458913304872) | Opus 5.5 | [@shinjiko9](https://x.com/shinjiko9) | 0:15 | — |
+| [雨林立体书的五种动画风格](https://x.com/pradeepXkapoor/status/2124585991663153497) | Opus 5.5 | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 0:28 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2124585991663153497) |
+| [单条提示词生成的专业级作品](https://x.com/ailker/status/2103523453810921944) | Opus 5.5 | [@ailker](https://x.com/ailker) | 0:24 | — |
 | [无需关键帧的键盘打字动画](https://x.com/seeconvm/status/2110770664101527568) | Opus 5.5 | [@seeconvm](https://x.com/seeconvm) | 0:12 | — |
 | [TypingMind的Logo揭示动效视频](https://x.com/tdinh_me/status/2103704250329301409) | Opus 5.5 | [@tdinh_me](https://x.com/tdinh_me) | 0:21 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103704250329301409) |
 | [古代宫廷庭院剑斗短片](https://x.com/Viniai_/status/2109906127035187408) | Opus 5.5 | [@Viniai_](https://x.com/Viniai_) | 0:30 | — |
@@ -241,13 +241,13 @@
 | [含自制3D模型的动态设计作品](https://x.com/MengTo/status/2103825139964227999) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 0:41 | — |
 | [把想法变成动效](https://x.com/0xnicc0/status/2117231169301369311) | Opus 5.5 | [@0xnicc0](https://x.com/0xnicc0) | 0:14 | — |
 | [Lesmana模板预加载动画](https://x.com/RalconStudio/status/2122302314476343667) | Opus 5.5 | [@RalconStudio](https://x.com/RalconStudio) | 0:09 | — |
+| [动效设计作品](https://x.com/ZAKEditing/status/2128256082925556106) | Opus 5.5 | [@ZAKEditing](https://x.com/ZAKEditing) | 0:17 | — |
 | [动态设计动画复刻](https://x.com/kaif9998/status/2109923678607876522) | Opus 5.5 | [@kaif9998](https://x.com/kaif9998) | 0:29 | — |
 | [10秒版动感设计展示视频](https://x.com/mattiapomelli/status/2103757371357229129) | Opus 5.5 | [@mattiapomelli](https://x.com/mattiapomelli) | 0:10 | — |
-| [动效设计作品](https://x.com/ZAKEditing/status/2128256082925556106) | Opus 5.5 | [@ZAKEditing](https://x.com/ZAKEditing) | 0:17 | — |
 | [GrokBot动态动画](https://x.com/0xMovez/status/2106078367833591915) | Opus 5.5 | [@0xMovez](https://x.com/0xMovez) | 2:12 | — |
 | [钢琴乐曲与螺旋线自画像的自述网站](https://x.com/chetaslua/status/2108902793797091808) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:53 | — |
-| [单句提示词生成的视频](https://x.com/akshaymarch7/status/2103546306849644678) | Opus 5.5 | [@akshaymarch7](https://x.com/akshaymarch7) | 0:52 | — |
 | [多种视觉风格实验合集](https://x.com/pradeepXkapoor/status/2129881933605908673) | Opus 5.5 | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 0:02 | — |
+| [单句提示词生成的视频](https://x.com/akshaymarch7/status/2103546306849644678) | Opus 5.5 | [@akshaymarch7](https://x.com/akshaymarch7) | 0:52 | — |
 | [弹弓式拖放删除文件交互动效](https://x.com/gabriell_lab/status/2126321083116925366) | Opus 5.5 | [@gabriell_lab](https://x.com/gabriell_lab) | 0:20 | — |
 | [以品牌代理公司为设定的 30 秒自荐片](https://x.com/jacksonfall/status/2103925420211229164) | Opus 5.5 | [@jacksonfall](https://x.com/jacksonfall) | 0:36 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103925420211229164) |
 | [用Grot Bot图标集制作的动效视频](https://x.com/Multi_Serio_Ai/status/2105722219892789560) | Opus 5.5 | [@Multi_Serio_Ai](https://x.com/Multi_Serio_Ai) | 3:04 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105722219892789560) |
@@ -256,24 +256,24 @@
 | [AI仿制参考视频（对比呈现）](https://x.com/ailker/status/2103843841442730275) | Opus 5.5 | [@ailker](https://x.com/ailker) | 0:11 | — |
 | [Roblox视觉特效展示](https://x.com/JohnKlerAI/status/2114534898237362335) | Opus 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:08 | — |
 | [根据PDF指南制作的动效动画](https://x.com/seeconvm/status/2114715384310046928) | Opus 5.5 | [@seeconvm](https://x.com/seeconvm) | 0:14 | — |
-| [单提示词生成的代码库动效](https://x.com/FloWritesCode/status/2105268326381625845) | Opus 5.5 | [@FloWritesCode](https://x.com/FloWritesCode) | 0:30 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105268326381625845) |
 | [Stewdio 发布动效视频](https://x.com/blak3shao/status/2120939694984675409) | Opus 5.5 | [@blak3shao](https://x.com/blak3shao) | 0:51 | — |
+| [单提示词生成的代码库动效](https://x.com/FloWritesCode/status/2105268326381625845) | Opus 5.5 | [@FloWritesCode](https://x.com/FloWritesCode) | 0:30 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105268326381625845) |
 | [个性化风格展示动画](https://x.com/promptowy/status/2103555455700336882) | Opus 5.5 | [@promptowy](https://x.com/promptowy) | 1:00 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103555455700336882) |
-| [复刻苹果Wonderful Tools动画](https://x.com/DavidKPiano/status/2103555549929566323) | Opus 5.5 | [@DavidKPiano](https://x.com/DavidKPiano) | 1:37 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103555549929566323) |
 | [Cinetic 动画场景短片](https://x.com/LexnLin/status/2118327859282612400) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:45 | — |
+| [复刻苹果Wonderful Tools动画](https://x.com/DavidKPiano/status/2103555549929566323) | Opus 5.5 | [@DavidKPiano](https://x.com/DavidKPiano) | 1:37 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103555549929566323) |
 | [液态铬金属动效作品集](https://x.com/kloss_xyz/status/2116612471880610054) | Opus 5.5 | [@kloss_xyz](https://x.com/kloss_xyz) | 1:30 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2116612471880610054) |
 | [四十分钟内做出的动效宣传视频](https://x.com/ElitzaVasileva/status/2103856583667052674) | Opus 5.5 | [@ElitzaVasileva](https://x.com/ElitzaVasileva) | 0:30 | — |
+| [动态SVG演示视频](https://x.com/manju_summoner/status/2128801312058020129) | Opus 5.5 | [@manju_summoner](https://x.com/manju_summoner) | 9:43 | — |
 | [15分钟完成的客户品牌动态图](https://x.com/achxvi/status/2105310327886029275) | Opus 5.5 | [@achxvi](https://x.com/achxvi) | 0:38 | — |
 | [小柴犬打盹配蝴蝶的动画](https://x.com/higgsfield_ai/status/2103871484385284123) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:10 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103871484385284123) |
-| [动态SVG演示视频](https://x.com/manju_summoner/status/2128801312058020129) | Opus 5.5 | [@manju_summoner](https://x.com/manju_summoner) | 9:43 | — |
 | [工程草图动画化为机械装置](https://x.com/higgsfield_ai/status/2102831492024172840) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:29 | — |
 | [60 帧动效短片](https://x.com/Aygramm_/status/2117294773081882838) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:48 | — |
 | [动态设计作品展示](https://x.com/2irl4u/status/2103650989849055268) | Opus 5.5 | [@2irl4u](https://x.com/2irl4u) | 0:45 | — |
 | [Higgsfield风格帧动画](https://x.com/higgsfield_ai/status/2104742106015449428) | Sonnet 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:10 | — |
-| [竖版AI生成视频](https://x.com/akshaymarch7/status/2103549144606572886) | Opus 5.5 | [@akshaymarch7](https://x.com/akshaymarch7) | 0:52 | — |
 | [模型生成视频展示](https://x.com/yungsiege_/status/2127020835286528041) | Opus 5.5 | [@yungsiege_](https://x.com/yungsiege_) | 1:49 | — |
-| [一句提示词惊艳演示视频](https://x.com/viktoroddy/status/2102986525185343563) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:06 | — |
+| [竖版AI生成视频](https://x.com/akshaymarch7/status/2103549144606572886) | Opus 5.5 | [@akshaymarch7](https://x.com/akshaymarch7) | 0:52 | — |
 | [应用付费墙动效设计](https://x.com/BreejeAnadkat/status/2115749240823583179) | Opus 5.5 | [@BreejeAnadkat](https://x.com/BreejeAnadkat) | 0:10 | — |
+| [一句提示词惊艳演示视频](https://x.com/viktoroddy/status/2102986525185343563) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:06 | — |
 | [宝可梦主题界面动效](https://x.com/chetaslua/status/2114027737149288714) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:40 | — |
 | [绳索动画多通道工程分析面板](https://x.com/thegreatest_sv/status/2126657610216800344) | Opus 5.5 | [@thegreatest_sv](https://x.com/thegreatest_sv) | 0:30 | — |
 | [复刻爆款视频风格](https://x.com/servasyy_ai/status/2103830430189486358) | Opus 5.5 | [@servasyy_ai](https://x.com/servasyy_ai) | 1:00 | — |
@@ -291,23 +291,23 @@
 | [SuperX MCP回复整理视频](https://x.com/robj3d3/status/2103949734520279060) | Opus 5.5 | [@robj3d3](https://x.com/robj3d3) | 0:20 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103949734520279060) |
 | [使用Sonnet 5.5制作的UI动画序列](https://x.com/higgsfield_ai/status/2104655851529392363) | Sonnet 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:10 | — |
 | [用Remotion与Three.js制作的视频](https://x.com/lnkiai/status/2103759350330544254) | Opus 5.5 | [@lnkiai](https://x.com/lnkiai) | 0:32 | — |
-| [迷你动画场景集](https://x.com/nusretuzman/status/2106125405602123850) | Opus 5.5 | [@nusretuzman](https://x.com/nusretuzman) | 0:11 | — |
 | [动态设计片段](https://x.com/flxrnc/status/2113703025239818247) | Opus 5.5 | [@flxrnc](https://x.com/flxrnc) | 0:19 | — |
+| [迷你动画场景集](https://x.com/nusretuzman/status/2106125405602123850) | Opus 5.5 | [@nusretuzman](https://x.com/nusretuzman) | 0:11 | — |
 | [纯代码UI动效循环动画](https://x.com/0xAiky/status/2111814234090693110) | Opus 5.5 | [@0xAiky](https://x.com/0xAiky) | 0:14 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2111814234090693110) |
 | [参考视频风格的品牌动态展示片](https://x.com/ajith_io/status/2103541149709615243) | Opus 5.5 | [@ajith_io](https://x.com/ajith_io) | 0:32 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103541149709615243) |
 | [用Opus 5.5制作旧插画的电影图效果](https://x.com/shironagasu_ai/status/2105688303655632974) | Opus 5.5 | [@shironagasu_ai](https://x.com/shironagasu_ai) | 0:10 | — |
 | [基于应用源码的动效设计实验](https://x.com/alex_barashkov/status/2103854352372793514) | Opus 5.5 | [@alex_barashkov](https://x.com/alex_barashkov) | 0:30 | — |
 | [短提示词设计创意测试合集](https://x.com/LexnLin/status/2115485798216687944) | Opus 5.5 / Sonnet 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:09 | — |
-| [西尾泰和个人成就 15 秒介绍片](https://x.com/nishio/status/2103467539485671862) | Opus 5.5 | [@nishio](https://x.com/nishio) | 0:15 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103467539485671862) |
 | [代码生成的像素艺术人生故事短片](https://x.com/twoclipping/status/2107822293653041659) | Opus 5.5 | [@twoclipping](https://x.com/twoclipping) | 0:20 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2107822293653041659) |
+| [西尾泰和个人成就 15 秒介绍片](https://x.com/nishio/status/2103467539485671862) | Opus 5.5 | [@nishio](https://x.com/nishio) | 0:15 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103467539485671862) |
 | [动效网站设计](https://x.com/viktoroddy/status/2113819964536951243) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:07 | — |
 | [动效作品合集](https://x.com/CallMeDiegoJr/status/2113911787565236646) | Opus 5.5 | [@CallMeDiegoJr](https://x.com/CallMeDiegoJr) | 1:10 | — |
 | [基于设计技能生成的动画短片](https://x.com/elayadesigns/status/2109921298889785836) | Opus 5.5 | [@elayadesigns](https://x.com/elayadesigns) | 0:10 | — |
 | [咖啡历史动态信息图](https://x.com/ai4everyday/status/2106130713439256844) | Opus 5.5 | [@ai4everyday](https://x.com/ai4everyday) | 1:00 | — |
 | [基于 PDF 指南的动态设计作品](https://x.com/flxrnc/status/2114020631507550557) | Opus 5.5 | [@flxrnc](https://x.com/flxrnc) | 0:21 | — |
 | [基于PDF说明生成的动态设计短片](https://x.com/flxrnc/status/2112973736244588940) | Opus 5.5 | [@flxrnc](https://x.com/flxrnc) | 0:18 | — |
-| [AI生成动画视频演示](https://x.com/vibecodingth/status/2105279421435572498) | Opus 5.5 | [@vibecodingth](https://x.com/vibecodingth) | 2:21 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105279421435572498) |
 | [移动应用动效广告](https://x.com/Aygramm_/status/2120112310505353379) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:40 | — |
+| [AI生成动画视频演示](https://x.com/vibecodingth/status/2105279421435572498) | Opus 5.5 | [@vibecodingth](https://x.com/vibecodingth) | 2:21 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2105279421435572498) |
 | [动态设计视频演示](https://x.com/code_kartik/status/2108276280328331748) | Opus 5.5 | [@code_kartik](https://x.com/code_kartik) | 1:26 | — |
 | [数据驱动动态设计](https://x.com/thismacapital/status/2107006703489159314) | Opus 5.5 | [@thismacapital](https://x.com/thismacapital) | 1:01 | — |
 | [Netlify AI Gateway结合Opus的动效视频](https://x.com/thisiskp_/status/2103540805575278645) | Opus 5.5 | [@thisiskp_](https://x.com/thisiskp_) | 0:30 | — |
@@ -317,8 +317,8 @@
 | [无参考素材一次生成的AI视频](https://x.com/Charles_SEO/status/2103703459782660599) | Opus 5.5 | [@Charles_SEO](https://x.com/Charles_SEO) | 2:00 | — |
 | [动效模板应用](https://x.com/techhalla/status/2103923805098070477) | Opus 5.5 | [@techhalla](https://x.com/techhalla) | 0:24 | — |
 | [令人惊叹的AI输出反应视频](https://x.com/antonioleivag/status/2103484611531866467) | Opus 5.5 | [@antonioleivag](https://x.com/antonioleivag) | 0:15 | — |
-| [冲击帧动画](https://x.com/aimikoda/status/2113459522257989724) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:58 | — |
 | [令人上瘾的动效](https://x.com/nono_ai_archive/status/2119361788810875016) | Opus 5.5 | [@nono_ai_archive](https://x.com/nono_ai_archive) | 0:15 | — |
+| [冲击帧动画](https://x.com/aimikoda/status/2113459522257989724) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:58 | — |
 | [用Opus 5.5打造的AITuber虚拟形象系统](https://x.com/lnkiai/status/2105607195224354898) | Opus 5.5 | [@lnkiai](https://x.com/lnkiai) | 0:09 | — |
 | [视觉作品展示](https://x.com/kevserctk/status/2124075827017273804) | Opus 5.5 | [@kevserctk](https://x.com/kevserctk) | 0:10 | — |
 | [两句提示词生成的动画](https://x.com/tomcupr/status/2103776902960042359) | Opus 5.5 | [@tomcupr](https://x.com/tomcupr) | 0:30 | — |
@@ -327,52 +327,52 @@
 | [15 秒动效设计师自荐片 · @tequilafunks 版](https://x.com/tequilafunks/status/2103528644828127728) | Opus 5.5 | [@tequilafunks](https://x.com/tequilafunks) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103528644828127728) |
 | [动画练习作业](https://x.com/NEXUS_TO_NOVA/status/2113564231065124894) | Opus 5.5 | [@NEXUS_TO_NOVA](https://x.com/NEXUS_TO_NOVA) | 0:24 | — |
 | [代码生成的动态视频合集](https://x.com/0xbobaaa/status/2113316452954517801) | Opus 5.5 | [@0xbobaaa](https://x.com/0xbobaaa) | 0:30 | — |
-| [比特币纪录片开场片头](https://x.com/cyrilXBT/status/2103677214135124053) | Opus 5.5 | [@cyrilXBT](https://x.com/cyrilXBT) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103677214135124053) |
 | [用 3D 姿态驱动的矢量角色动画](https://x.com/grmchn4ai/status/2123309958557278704) | Opus 5.5 | [@grmchn4ai](https://x.com/grmchn4ai) | 0:06 | — |
+| [比特币纪录片开场片头](https://x.com/cyrilXBT/status/2103677214135124053) | Opus 5.5 | [@cyrilXBT](https://x.com/cyrilXBT) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103677214135124053) |
 | [快速生成的视觉特效演示](https://x.com/shironagasu_ai/status/2103542106841075992) | Opus 5.5 | [@shironagasu_ai](https://x.com/shironagasu_ai) | 0:05 | — |
 | [特斯拉 Roadster 动态设计](https://x.com/chetaslua/status/2115145163542790170) | Opus 5.5 / Fable 5.5 (preview) | [@chetaslua](https://x.com/chetaslua) | 0:19 | — |
 | [插画电影感动态场景](https://x.com/shironagasu_ai/status/2106299981875347740) | Opus 5.5 | [@shironagasu_ai](https://x.com/shironagasu_ai) | 0:10 | — |
 | [以"过度思考"为主题的动效展示片](https://x.com/gizakdag/status/2103566030916239768) | Opus 5.5 | [@gizakdag](https://x.com/gizakdag) | 0:15 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103566030916239768) |
-| [代码生成的动态设计短片](https://x.com/0xwhrrari/status/2115473687466201208) | Opus 5.5 | [@0xwhrrari](https://x.com/0xwhrrari) | 0:10 | — |
 | [代码驱动的拼贴解说动画](https://x.com/Aygramm_/status/2130260887172763664) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:31 | — |
-| [极限缩放动效设计动画](https://x.com/0xkerazcity/status/2111456178173583792) | Opus 5.5 | [@0xkerazcity](https://x.com/0xkerazcity) | 0:27 | — |
+| [代码生成的动态设计短片](https://x.com/0xwhrrari/status/2115473687466201208) | Opus 5.5 | [@0xwhrrari](https://x.com/0xwhrrari) | 0:10 | — |
 | [动画视觉作品](https://x.com/devteamdrew/status/2110156508097110075) | Opus 5.5 / Fable 5.5 (preview) | [@devteamdrew](https://x.com/devteamdrew) | 1:05 | — |
+| [极限缩放动效设计动画](https://x.com/0xkerazcity/status/2111456178173583792) | Opus 5.5 | [@0xkerazcity](https://x.com/0xkerazcity) | 0:27 | — |
 | [游戏像素艺术特效](https://x.com/theMikaro/status/2116566344283898276) | Opus 5.5 | [@theMikaro](https://x.com/theMikaro) | 0:48 | — |
 | [AI辅助制作的动效视频](https://x.com/ai4everyday/status/2105715960220983304) | Opus 5.5 | [@ai4everyday](https://x.com/ai4everyday) | 0:10 | — |
 | [手机上制作的首个动态设计](https://x.com/jessica_moon04/status/2112440320386314407) | Sonnet 5.5 | [@jessica_moon04](https://x.com/jessica_moon04) | 0:26 | — |
 | [诗歌主题动效实验](https://x.com/julianleiss/status/2118406663434879113) | Opus 5.5 | [@julianleiss](https://x.com/julianleiss) | 0:54 | — |
-| [无需 After Effects 的动效](https://x.com/seeconvm/status/2113685606022742308) | Opus 5.5 | [@seeconvm](https://x.com/seeconvm) | 0:14 | — |
 | [互动像素骷髅](https://x.com/ann_nnng/status/2116174452522435044) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:28 | — |
+| [无需 After Effects 的动效](https://x.com/seeconvm/status/2113685606022742308) | Opus 5.5 | [@seeconvm](https://x.com/seeconvm) | 0:14 | — |
 | [基于简历生成的动效展示视频](https://x.com/vedolos/status/2103520155640938565) | Opus 5.5 | [@vedolos](https://x.com/vedolos) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103520155640938565) |
 | [时尚海报动态设计](https://x.com/ponzponz15/status/2106266004515172366) | Opus 5.5 | [@ponzponz15](https://x.com/ponzponz15) | 0:46 | — |
 | [融入歌词字幕的三维视频](https://x.com/aicreataro/status/2113549902084997427) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:25 | — |
-| [面食品牌视觉与动画广告](https://x.com/magnific/status/2110053239425294804) | Opus 5.5 | [@magnific](https://x.com/magnific) | 0:20 | — |
 | [用 Blender 重制 Figma 教程](https://x.com/alex_barashkov/status/2106055084421353954) | Opus 5.5 | [@alex_barashkov](https://x.com/alex_barashkov) | 0:05 | — |
+| [面食品牌视觉与动画广告](https://x.com/magnific/status/2110053239425294804) | Opus 5.5 | [@magnific](https://x.com/magnific) | 0:20 | — |
+| [交互式孔版印刷字体海报](https://x.com/nono_ai_archive/status/2133132892461203555) | Opus 5.5 | [@nono_ai_archive](https://x.com/nono_ai_archive) | 1:35 | — |
 | [重制的运动图形效果](https://x.com/trymirage/status/2110845066747007314) | Opus 5.5 | [@trymirage](https://x.com/trymirage) | 0:08 | — |
 | [动态图表与时间线](https://x.com/csaba_kissi/status/2122006586268745841) | Opus 5.5 | [@csaba_kissi](https://x.com/csaba_kissi) | 0:25 | — |
 | [互动式 Habbo 视频墙](https://x.com/xTeslaHabbo/status/2114434592702919082) | Opus 5.5 | [@xTeslaHabbo](https://x.com/xTeslaHabbo) | 0:48 | — |
 | [Roblox实时视觉特效](https://x.com/kinnievfx/status/2114514200735465924) | Opus 5.5 | [@kinnievfx](https://x.com/kinnievfx) | 0:21 | — |
 | [零技能一句提示词的动效测试](https://x.com/birdabo/status/2103530293634445592) | Opus 5.5 | [@birdabo](https://x.com/birdabo) | 0:15 | — |
-| [竖屏 15 秒动效自荐片（自配音效节拍）](https://x.com/lemcosmos/status/2103627106240602357) | Opus 5.5 | [@lemcosmos](https://x.com/lemcosmos) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103627106240602357) |
 | [单提示词视觉效果展示](https://x.com/alexroyhe/status/2129516699527340273) | Opus 5.5 | [@alexroyhe](https://x.com/alexroyhe) | 0:06 | — |
+| [竖屏 15 秒动效自荐片（自配音效节拍）](https://x.com/lemcosmos/status/2103627106240602357) | Opus 5.5 | [@lemcosmos](https://x.com/lemcosmos) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103627106240602357) |
 | [机械鱿鱼拆解动画](https://x.com/elvar_official/status/2119085076939948251) | Opus 5.5 | [@elvar_official](https://x.com/elvar_official) | 0:24 | — |
 | [流行风格动画短片](https://x.com/drinami/status/2103727881818189989) | Opus 5.5 | [@drinami](https://x.com/drinami) | 0:15 | — |
 | [DeFi 3.0协议展示片](https://x.com/vvarrdi/status/2106674469658108379) | Opus 5.5 | [@vvarrdi](https://x.com/vvarrdi) | 0:13 | — |
-| [交互式孔版印刷字体海报](https://x.com/nono_ai_archive/status/2133132892461203555) | Opus 5.5 | [@nono_ai_archive](https://x.com/nono_ai_archive) | 1:35 | — |
-| [微笑好处动态图解视频](https://x.com/ai4everyday/status/2106385179006685254) | Opus 5.5 | [@ai4everyday](https://x.com/ai4everyday) | 0:57 | — |
 | [短动画作品](https://x.com/kevserctk/status/2121219834637627527) | Opus 5.5 | [@kevserctk](https://x.com/kevserctk) | 0:07 | — |
+| [微笑好处动态图解视频](https://x.com/ai4everyday/status/2106385179006685254) | Opus 5.5 | [@ai4everyday](https://x.com/ai4everyday) | 0:57 | — |
 | [带品牌视觉的动效设计师展示片](https://x.com/lukasersil/status/2103742861971726495) | Opus 5.5 | [@lukasersil](https://x.com/lukasersil) | 0:15 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103742861971726495) |
-| [八组动态组件](https://x.com/csaba_kissi/status/2120919476174827528) | Opus 5.5 | [@csaba_kissi](https://x.com/csaba_kissi) | 0:25 | — |
 | [纸飞机动画效果](https://x.com/LexnLin/status/2127485648575529155) | Sonnet 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:50 | — |
+| [八组动态组件](https://x.com/csaba_kissi/status/2120919476174827528) | Opus 5.5 | [@csaba_kissi](https://x.com/csaba_kissi) | 0:25 | — |
 | [教师节主题手写动效短片](https://x.com/youssef_aymanc/status/2107466191178711054) | Opus 5.5 | [@youssef_aymanc](https://x.com/youssef_aymanc) | 0:33 | — |
 | [生成式视觉作品](https://x.com/devteamdrew/status/2116267359740518808) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:32 | — |
 | [动效入职引导界面](https://x.com/BreejeAnadkat/status/2113620817649299590) | Opus 5.5 | [@BreejeAnadkat](https://x.com/BreejeAnadkat) | 0:22 | — |
 | [Lumno 官网功能演示 SVG 动画](https://x.com/Kubai087/status/2113241980268593422) | Opus 5.5 | [@Kubai087](https://x.com/Kubai087) | 1:07 | — |
-| [抽象元素动画](https://x.com/csaba_kissi/status/2121665294875894082) | Opus 5.5 | [@csaba_kissi](https://x.com/csaba_kissi) | 0:25 | — |
 | [PUNCTUM点阵字体互动网站](https://x.com/sundyme/status/2107108673407627533) | Opus 5.5 | [@sundyme](https://x.com/sundyme) | 1:06 | — |
+| [抽象元素动画](https://x.com/csaba_kissi/status/2121665294875894082) | Opus 5.5 | [@csaba_kissi](https://x.com/csaba_kissi) | 0:25 | — |
+| [单条提示词生成的网页设计](https://x.com/alexroyhe/status/2131953541573149106) | Opus 5.5 | [@alexroyhe](https://x.com/alexroyhe) | 0:06 | — |
 | [146个机器人的黑灯工厂动画](https://x.com/0xwhrrari/status/2114703675264291003) | Opus 5.5 | [@0xwhrrari](https://x.com/0xwhrrari) | 0:21 | — |
 | [After Effects 风格动画效果展示](https://x.com/nakazakifam/status/2114202745636852063) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:24 | — |
-| [单条提示词生成的网页设计](https://x.com/alexroyhe/status/2131953541573149106) | Opus 5.5 | [@alexroyhe](https://x.com/alexroyhe) | 0:06 | — |
 | [随滚动交互的等距风作品集界面](https://x.com/viktoroddy/status/2126867738228645962) | Opus 5.5 | [@viktoroddy](https://x.com/viktoroddy) | 0:07 | — |
 | [设计师与开发者切换动画](https://x.com/hamzeh_ux/status/2120404657541615887) | Opus 5.5 | [@hamzeh_ux](https://x.com/hamzeh_ux) | 0:16 | — |
 | [mounis.app 应用发布动效片](https://x.com/MustaphaFenzar/status/2103708363074973906) | Opus 5.5 | [@MustaphaFenzar](https://x.com/MustaphaFenzar) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103708363074973906) |
@@ -386,6 +386,7 @@
 | [汉堡品牌动态广告](https://x.com/Aygramm_/status/2119080450287423996) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:20 | — |
 | [纯代码生成配乐动态视频](https://x.com/Aygramm_/status/2128894909562372540) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:15 | — |
 | [一个角色上的100种特效](https://x.com/m4lkxx/status/2117648108066640103) | Opus 5.5 | [@m4lkxx](https://x.com/m4lkxx) | 0:30 | — |
+| [纯代码生成的动效作品](https://x.com/ZAKEditing/status/2132236501039677621) | Opus 5.5 | [@ZAKEditing](https://x.com/ZAKEditing) | 0:19 | — |
 | [PayBox品牌Logo动效广告](https://x.com/0xValure/status/2103603025579331584) | Opus 5.5 | [@0xValure](https://x.com/0xValure) | 0:10 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103603025579331584) |
 | [搞怪表情照片代码动画化](https://x.com/jAlpha_create/status/2103787665569272247) | Opus 5.5 | [@jAlpha_create](https://x.com/jAlpha_create) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103787665569272247) |
 | [测试者复现爆款展示片提示词](https://x.com/codeSTACKr/status/2103656229717328129) | Opus 5.5 | [@codeSTACKr](https://x.com/codeSTACKr) | 0:15 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103656229717328129) |
@@ -396,7 +397,6 @@
 | [水彩秋天动画](https://x.com/ishuagra02/status/2106000055706784118) | Fable 5.5 (preview) | [@ishuagra02](https://x.com/ishuagra02) | 0:25 | — |
 | [代码生成音画同步孔版印刷风动画](https://x.com/yoshi_yurutsuri/status/2124503876456038461) | Opus 5.5 | [@yoshi_yurutsuri](https://x.com/yoshi_yurutsuri) | 1:03 | — |
 | [足球传球路线AR分析](https://x.com/virtual_amir/status/2106387068070826373) | Opus 5.5 | [@virtual_amir](https://x.com/virtual_amir) | 0:31 | — |
-| [纯代码生成的动效作品](https://x.com/ZAKEditing/status/2132236501039677621) | Opus 5.5 | [@ZAKEditing](https://x.com/ZAKEditing) | 0:19 | — |
 | [短篇动画](https://x.com/fakharkamario/status/2110218646689599861) | Opus 5.5 | [@fakharkamario](https://x.com/fakharkamario) | 0:10 | — |
 | [令人惊叹的AI演示反应视频](https://x.com/dcbruck/status/2103549268321783859) | Opus 5.5 | [@dcbruck](https://x.com/dcbruck) | 0:15 | — |
 | [Opus 5.5动画质量演示](https://x.com/makisuo/status/2103613318497997215) | Opus 5.5 | [@makisuo](https://x.com/makisuo) | 0:15 | — |
