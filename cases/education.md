@@ -1,6 +1,6 @@
 # Explainers & education
 
-261 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+263 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -131,6 +131,7 @@
 | [Research platform origin story video](https://x.com/sreeramkannan/status/2104027910004949132) | Opus 5.5 | [@sreeramkannan](https://x.com/sreeramkannan) | 0:53 | — |
 | [Interactive 5-axis CNC machine explainer](https://x.com/konstantinsaifo/status/2104963500988916032) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:45 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104963500988916032) |
 | [Interactive electronics boards build-and-break lesson site](https://x.com/zodchiii/status/2113234379954888790) | Opus 5.5 | [@zodchiii](https://x.com/zodchiii) | 0:35 | — |
+| [Layers of reality visualization](https://x.com/stackedlol/status/2134115417610506403) | Opus 5.5 | [@stackedlol](https://x.com/stackedlol) | 0:39 | — |
 | [Explorable museum of AI history](https://x.com/RyanSael/status/2103021886045348073) | Opus 5.5 | [@RyanSael](https://x.com/RyanSael) | 0:44 | — |
 | [Explainer video on JEM self-supervised learning paper](https://x.com/iScienceLuvr/status/2114676265093664978) | Opus 5.5 | [@iScienceLuvr](https://x.com/iScienceLuvr) | 26:01 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2114676265093664978) |
 | [BBC-style Three.js explainer video](https://x.com/Tz_2022/status/2104978414465945696) | Opus 5.5 | [@Tz_2022](https://x.com/Tz_2022) | 5:02 | — |
@@ -202,6 +203,7 @@
 | [Cartoon animal facts vertical short](https://x.com/finnardley/status/2118149077842133334) | Opus 5.5 | [@finnardley](https://x.com/finnardley) | 0:34 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2118149077842133334) |
 | [1-minute stock investing explainer](https://x.com/RtSubPozrT8wmsN/status/2102763227629375648) | Opus 5.5 | [@RtSubPozrT8wmsN](https://x.com/RtSubPozrT8wmsN) | 0:59 | — |
 | [Article core ideas visualized as video](https://x.com/Lonely__MH/status/2103637675609870374) | Opus 5.5 | [@Lonely__MH](https://x.com/Lonely__MH) | 1:01 | — |
+| [Interactive mechanical watch teardown](https://x.com/amorriscode/status/2133977614973108705) | Opus 5.5 | [@amorriscode](https://x.com/amorriscode) | 0:15 | — |
 | [Grok Bot template video guide](https://x.com/yaohongan2025/status/2114335185915269293) | Opus 5.5 | [@yaohongan2025](https://x.com/yaohongan2025) | 2:56 | — |
 | [The Art of Photosynthesis explainer](https://x.com/devteamdrew/status/2111172786286690324) | Opus 5.5 / Sonnet 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:47 | — |
 | [Plant biology 3D aquarium-style visualization](https://x.com/sonia_code/status/2103774074505949448) | Opus 5.5 | [@sonia_code](https://x.com/sonia_code) | 0:21 | — |

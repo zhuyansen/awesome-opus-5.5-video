@@ -1,6 +1,6 @@
 # Games
 
-532 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+536 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -91,6 +91,7 @@
 | [Persona 3 FES PC port progress](https://x.com/SrLinguicaVIVE/status/2112511666524922309) | Opus 5.5 | [@SrLinguicaVIVE](https://x.com/SrLinguicaVIVE) | 1:29 | — |
 | [Beekeeping game made from code](https://x.com/oguzthedev/status/2102476490344730950) | Opus 5.5 | [@oguzthedev](https://x.com/oguzthedev) | 0:34 | — |
 | [Playable fishing game prototype](https://x.com/ForkedPush/status/2106313584829431901) | Opus 5.5 | [@ForkedPush](https://x.com/ForkedPush) | 2:42 | — |
+| [Zero-gravity space salvage vertical slice](https://x.com/Alex_Vainshtein/status/2134643403908432040) | Opus 5.5 | [@Alex_Vainshtein](https://x.com/Alex_Vainshtein) | 1:18 | — |
 | [3D open world built solo with Opus 5.5 and Sonnet 5.5](https://x.com/maxt3chno/status/2105216139647127750) | Opus 5.5 / Sonnet 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 2:41 | — |
 | [Minecraft elements mashed into GTA 5](https://x.com/bonnyxen/status/2107843676135100870) | Opus 5.5 | [@bonnyxen](https://x.com/bonnyxen) | 3:40 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2107843676135100870) |
 | [Game settlement and card draw animations](https://x.com/op7418/status/2104085484347818226) | Opus 5.5 | [@op7418](https://x.com/op7418) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104085484347818226) |
@@ -100,6 +101,7 @@
 | [Simple browser game](https://x.com/sonia_code/status/2104768377356988782) | Opus 5.5 | [@sonia_code](https://x.com/sonia_code) | 0:15 | — |
 | [Small fishing game prototype](https://x.com/ForkedPush/status/2103911086541951003) | Opus 5.5 | [@ForkedPush](https://x.com/ForkedPush) | 1:41 | — |
 | [Browser-based open-world game](https://x.com/AravSrinivas/status/2104941391272956125) | Opus 5.5 | [@AravSrinivas](https://x.com/AravSrinivas) | 1:28 | — |
+| [Multiplayer post-apocalyptic racing game](https://x.com/hakimieiqbal/status/2134621614993969473) | Opus 5.5 | [@hakimieiqbal](https://x.com/hakimieiqbal) | 0:35 | — |
 | [Dark Souls-inspired browser game](https://x.com/MengTo/status/2121896633848017145) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:39 | — |
 | [Minecraft air defense mod](https://x.com/0xJarvi/status/2112301687759344101) | Opus 5.5 | [@0xJarvi](https://x.com/0xJarvi) | 0:34 | — |
 | [Pokemon survival game](https://x.com/Mnilax/status/2112245373829791759) | Opus 5.5 | [@Mnilax](https://x.com/Mnilax) | 0:26 | — |
@@ -270,6 +272,7 @@
 | [Retro space pixel game with mascot](https://x.com/riku720720/status/2102547249834385584) | Opus 5.5 | [@riku720720](https://x.com/riku720720) | 1:00 | — |
 | [Code-generated glass breaking game](https://x.com/prasenx/status/2116914502390480919) | Opus 5.5 | [@prasenx](https://x.com/prasenx) | 0:27 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2116914502390480919) |
 | [Roguelike naval battle game trailer](https://x.com/ootamato/status/2103752104892612736) | Opus 5.5 | [@ootamato](https://x.com/ootamato) | 0:22 | — |
+| [Open-universe sci-fi exploration game](https://x.com/Rubzem/status/2134749875040575945) | Opus 5.5 | [@Rubzem](https://x.com/Rubzem) | 2:46 | — |
 | [2D pixel game with an AI-generated demo video](https://x.com/rehan_shei/status/2103755997533839416) | Opus 5.5 | [@rehan_shei](https://x.com/rehan_shei) | 0:30 | — |
 | [Cozy game prototype 'Lantern Hallow'](https://x.com/notjazii/status/2109957002822889591) | Opus 5.5 | [@notjazii](https://x.com/notjazii) | 0:42 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109957002822889591) |
 | [Pod racer game with graphics and sound](https://x.com/Aurelien_Gz/status/2103195122422755563) | Opus 5.5 | [@Aurelien_Gz](https://x.com/Aurelien_Gz) | 0:33 | — |
@@ -373,6 +376,7 @@
 | [HarbourLine port simulation game](https://x.com/BenjaminDEKR/status/2117042700872802448) | Opus 5.5 | [@BenjaminDEKR](https://x.com/BenjaminDEKR) | 0:30 | — |
 | [Classic game recreation by multiple AI models](https://x.com/ChrisGPT/status/2103561098930880952) | Opus 5.5 | [@ChrisGPT](https://x.com/ChrisGPT) | 0:36 | — |
 | [Original game built in 24 hours](https://x.com/violettaseki/status/2119240856981107074) | Opus 5.5 | [@violettaseki](https://x.com/violettaseki) | 0:55 | — |
+| [Farline browser parkour racer game](https://x.com/ombrageplays/status/2133922724364124357) | Opus 5.5 | [@ombrageplays](https://x.com/ombrageplays) | 0:25 | — |
 | [Kong Royale multiplayer battle royale](https://x.com/_MaxBlade/status/2111164202891059422) | Opus 5.5 | [@_MaxBlade](https://x.com/_MaxBlade) | 1:12 | — |
 | [Battle royale game prototype](https://x.com/ruku_practice/status/2103099638517813292) | Opus 5.5 | [@ruku_practice](https://x.com/ruku_practice) | 0:49 | — |
 | [Transformer combat browser game](https://x.com/scottstts/status/2103848386910683142) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 4:51 | — |

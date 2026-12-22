@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-599 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+603 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -177,6 +177,7 @@
 | [3D ski house MEP plan simulation](https://x.com/Solvaix/status/2128581214688715224) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:25 | — |
 | [Interactive 3D tour of Atlantis](https://x.com/DannyLimanseta/status/2103169095034400772) | Opus 5.5 | [@DannyLimanseta](https://x.com/DannyLimanseta) | 1:59 | — |
 | [Physics-based falling oak tree](https://x.com/MrTacticalX/status/2115768888507941008) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:16 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115768888507941008) |
+| [Multi-agent house MEP engineering simulation](https://x.com/maindrovex/status/2134692990761254967) | Opus 5.5 | [@maindrovex](https://x.com/maindrovex) | 0:15 | — |
 | [Code-built mechanical teardown scene](https://x.com/RoundtableSpace/status/2116390960259379560) | Opus 5.5 | [@RoundtableSpace](https://x.com/RoundtableSpace) | 0:24 | — |
 | [Detailed 3D car scene](https://x.com/klattkev/status/2111189894517375117) | Opus 5.5 | [@klattkev](https://x.com/klattkev) | 0:34 | — |
 | [AI-sculpted 3D ship scene](https://x.com/MengTo/status/2103122947133309311) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:08 | — |
@@ -257,6 +258,7 @@
 | [Fushimi Inari shrine scene](https://x.com/dhruvtwt_/status/2116932748250321023) | Sonnet 5.5 | [@dhruvtwt_](https://x.com/dhruvtwt_) | 0:24 | — |
 | [Minecraft village scene with giant creature](https://x.com/bonnyxen/status/2109768576060264466) | Opus 5.5 | [@bonnyxen](https://x.com/bonnyxen) | 0:48 | — |
 | [Photo to 3D building collapse simulation](https://x.com/higgsfield_ai/status/2102863017109291059) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:30 | — |
+| [3D personal portfolio website](https://x.com/0xtobiet_/status/2134657037829304583) | Opus 5.5 | [@0xtobiet_](https://x.com/0xtobiet_) | 0:19 | — |
 | [Interactive 3D house construction stages](https://x.com/0x_kern/status/2131286680506077280) | Opus 5.5 | [@0x_kern](https://x.com/0x_kern) | 0:18 | — |
 | [Multi-agent house MEP engineering visualization](https://x.com/Solvaix/status/2132923586759557486) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:15 | — |
 | [Looping sandworm under desert dunes](https://x.com/0x_fokki/status/2114752456915665236) | Opus 5.5 | [@0x_fokki](https://x.com/0x_fokki) | 0:20 | — |
@@ -408,6 +410,7 @@
 | [3D Japanese farmhouse vs samurai house from floor plans](https://x.com/Nyxera0x/status/2125947735660486857) | Opus 5.5 | [@Nyxera0x](https://x.com/Nyxera0x) | 0:16 | — |
 | [3D virtual office for AI worker agents](https://x.com/anxuanng/status/2110453070236922090) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
 | [Browser water and sky shader scene](https://x.com/maxt3chno/status/2112213850682536223) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 1:12 | — |
+| [Pure-code cinematic scene](https://x.com/RezAIT00/status/2134323614589517981) | Sonnet 5.5 | [@RezAIT00](https://x.com/RezAIT00) | 2:00 | — |
 | [Painted 3D world](https://x.com/LexnLin/status/2121634005745635683) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:40 | — |
 | [Iterative 3D modeling in Blender](https://x.com/evilrabbit_/status/2126976460724564358) | Opus 5.5 | [@evilrabbit_](https://x.com/evilrabbit_) | 0:44 | — |
 | [Interactive prismatic forms](https://x.com/nono_ai_archive/status/2122988750250901956) | Opus 5.5 | [@nono_ai_archive](https://x.com/nono_ai_archive) | 0:44 | — |
@@ -416,6 +419,7 @@
 | [Athlete long jump reconstructed in 4D](https://x.com/higgsfield_ai/status/2102916405314330726) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:08 | — |
 | [Gyroscopic 3D tilt motion in browser](https://x.com/ann_nnng/status/2111756250581270638) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:20 | — |
 | [Multi-agent architectural design simulation](https://x.com/Solvaix/status/2125317095969747249) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:41 | — |
+| [Physics-based driving simulator](https://x.com/racingda1/status/2134310268230676675) | Opus 5.5 | [@racingda1](https://x.com/racingda1) | 1:55 | — |
 | [Tearable mesh that reveals artwork](https://x.com/ann_nnng/status/2115780819142979978) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:42 | — |
 | [Expanded historical art style](https://x.com/AlchainHust/status/2106955771183272343) | Opus 5.5 | [@AlchainHust](https://x.com/AlchainHust) | 2:08 | — |
 | [Shiokaze sea breeze 3D scene](https://x.com/scottstts/status/2115228485304152146) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 1:11 | — |

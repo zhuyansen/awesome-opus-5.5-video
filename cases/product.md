@@ -1,6 +1,6 @@
 # Product demos & ads
 
-303 works, 53 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+305 works, 53 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -115,6 +115,7 @@
 | [Promotional video for a Roblox game](https://x.com/dataX_e/status/2104967024812118196) | Opus 5.5 | [@dataX_e](https://x.com/dataX_e) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104967024812118196) |
 | [Claudia Popstar video](https://x.com/heyglif/status/2117642044571288057) | Opus 5.5 | [@heyglif](https://x.com/heyglif) | 0:44 | — |
 | [FPV flight controller PCB rebuild](https://x.com/Peter05704721/status/2102725548229456351) | Opus 5.5 | [@Peter05704721](https://x.com/Peter05704721) | 0:12 | — |
+| [HappyWan 3D project built in 14 hours](https://x.com/ogabezim/status/2134368328294834447) | Opus 5.5 | [@ogabezim](https://x.com/ogabezim) | 1:02 | — |
 | [Dub.co promo video one-shot](https://x.com/steventey/status/2103625902211088880) | Opus 5.5 | [@steventey](https://x.com/steventey) | 0:15 | — |
 | [Olipop ad made with Opus 5.5 and Boreal-H3](https://x.com/marcusyul/status/2105355809677001180) | Opus 5.5 | [@marcusyul](https://x.com/marcusyul) | 0:46 | — |
 | [AI-driven launch video via After Effects](https://x.com/seiiiiiiiiiiru/status/2102636308707287201) | Opus 5.5 | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) | 0:30 | — |
@@ -297,6 +298,7 @@
 | [Product promo video via custom Skill](https://x.com/berryxia/status/2103419787565216023) | Opus 5.5 | [@berryxia](https://x.com/berryxia) | 1:01 | — |
 | [Auto-generated feature demo videos](https://x.com/okkshitij/status/2103570489071608061) | Opus 5.5 | [@okkshitij](https://x.com/okkshitij) | 0:37 | — |
 | [Foreign drama series intro video](https://x.com/hAru_mAki_ch/status/2103789217147240824) | Opus 5.5 | [@hAru_mAki_ch](https://x.com/hAru_mAki_ch) | 0:15 | — |
+| [Mobile one-shot creation demo](https://x.com/LarryPanozzo/status/2134369510182256712) | Opus 5.5 | [@LarryPanozzo](https://x.com/LarryPanozzo) | 1:32 | — |
 | [Hover-flip artwork gallery](https://x.com/gabriell_lab/status/2112520073378488501) | Opus 5.5 | [@gabriell_lab](https://x.com/gabriell_lab) | 0:11 | — |
 | [Figma-style design tool for a fitness app](https://x.com/diegoarias941/status/2120755778810269834) | Opus 5.5 | [@diegoarias941](https://x.com/diegoarias941) | 0:21 | — |
 | [App visual built from a single icon asset](https://x.com/career_koumei/status/2103703814562087156) | Opus 5.5 | [@career_koumei](https://x.com/career_koumei) | 0:15 | — |

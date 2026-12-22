@@ -1,6 +1,6 @@
 # Model comparisons
 
-729 works, 224 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+736 works, 225 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -396,6 +396,7 @@
 | [Skill vs no skill UI generation comparison](https://x.com/LexnLin/status/2124662724219068510) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:40 | — |
 | [Halloween Claude theme comparison](https://x.com/AIMind_Ai/status/2116612954728624346) | Opus 5.5 / Sonnet 5.5 / Haiku 5.5 | [@AIMind_Ai](https://x.com/AIMind_Ai) | 0:32 | — |
 | [Opus 5.5 vs GPT-6 Sol flight simulator build](https://x.com/higgsfield_ai/status/2102776229489496205) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:29 | — |
+| [Video editing model comparison](https://x.com/motion_so/status/2134104888011579674) | Opus 5.5 | [@motion_so](https://x.com/motion_so) | 1:19 | — |
 | [3D model quality comparison](https://x.com/AIPlus_AISchool/status/2102628619952804168) | Opus 5.5 | [@AIPlus_AISchool](https://x.com/AIPlus_AISchool) | 0:23 | — |
 | [Paint balloon effort-level comparison](https://x.com/AIMind_Ai/status/2110230768018485522) | Opus 5.5 | [@AIMind_Ai](https://x.com/AIMind_Ai) | 0:34 | — |
 | [Three.js voxel kingdom comparison](https://x.com/marcthecreatorr/status/2132514452381851947) | Opus 5.5 | [@marcthecreatorr](https://x.com/marcthecreatorr) | 0:43 | — |
@@ -411,6 +412,7 @@
 | [Three.js scene comparison between models](https://x.com/skpnky/status/2124450946780737696) | Opus 5.5 | [@skpnky](https://x.com/skpnky) | 0:13 | — |
 | [Multi-model cyberpunk character comparison](https://x.com/gtanczyk/status/2111932183946449162) | Opus 5.5 | [@gtanczyk](https://x.com/gtanczyk) | 0:24 | — |
 | [Plank form video analysis comparison](https://x.com/bynia_m/status/2130662912255557642) | Opus 5.5 | [@bynia_m](https://x.com/bynia_m) | 0:48 | — |
+| [Side-by-side model output comparison](https://x.com/petec_19/status/2133985586083963153) | Opus 5.5 | [@petec_19](https://x.com/petec_19) | 0:56 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2133985586083963153) |
 | [Wild West canyon chase scene comparison](https://x.com/Lummox_eth/status/2121245217152016866) | Opus 5.5 | [@Lummox_eth](https://x.com/Lummox_eth) | 0:10 | — |
 | [Blind Norse throne Blender comparison](https://x.com/maxt3chno/status/2124625485590327733) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 0:19 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2124625485590327733) |
 | [Soft-body physics simulation comparison](https://x.com/higgsfield_ai/status/2110471008285282669) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:16 | — |
@@ -437,6 +439,7 @@
 | [Rocket scene comparison across AI models](https://x.com/Bhavani_00007/status/2110099864650702928) | Opus 5.5 | [@Bhavani_00007](https://x.com/Bhavani_00007) | 0:20 | — |
 | [Working V8 engine CAD model comparison](https://x.com/devteamdrew/status/2109634337222414402) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:24 | — |
 | [AI edit vs human edit comparison](https://x.com/sab8a/status/2103591152847118409) | Opus 5.5 | [@sab8a](https://x.com/sab8a) | 0:20 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103591152847118409) |
+| [Five design tools side-by-side test](https://x.com/jrgarciadev/status/2134643591746113703) | Opus 5.5 | [@jrgarciadev](https://x.com/jrgarciadev) | 0:18 | — |
 | [Pelican on a bicycle test with stacked objects](https://x.com/higgsfield_ai/status/2114864217346179511) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:12 | — |
 | [Japanese shrine generation comparison](https://x.com/Lummox_eth/status/2119734044623618208) | Opus 5.5 | [@Lummox_eth](https://x.com/Lummox_eth) | 0:15 | — |
 | [Galerie Nocturne CSS 3D museum walkthrough](https://x.com/MiaAI_lab/status/2110385278246654052) | Opus 5.5 | [@MiaAI_lab](https://x.com/MiaAI_lab) | 0:43 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110385278246654052) |
@@ -508,6 +511,7 @@
 | [Cyberpunk game dev comparison](https://x.com/higgsfield_ai/status/2110417458846916697) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:20 | — |
 | [Human vs AI motion design side by side](https://x.com/motionbynick/status/2103515295839404113) | Opus 5.5 | [@motionbynick](https://x.com/motionbynick) | 0:11 | — |
 | [Jelly dolphin physics comparison](https://x.com/vib3coded/status/2115015297195225283) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115015297195225283) |
+| [Military warship generation time and cost comparison](https://x.com/MrTacticalX/status/2134279245442449530) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:25 | — |
 | [Four-model robot scene comparison](https://x.com/Model_Culture/status/2120973310959784394) | Opus 5.5 | [@Model_Culture](https://x.com/Model_Culture) | 0:10 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2120973310959784394) |
 | [Side-view running cheetah comparison](https://x.com/HarshithLucky3/status/2119424342773866559) | Opus 5.5 | [@HarshithLucky3](https://x.com/HarshithLucky3) | 0:15 | — |
 | [Da Vinci workshop 3D build: Gemini vs Opus](https://x.com/techhalla/status/2110121002332295599) | Opus 5.5 | [@techhalla](https://x.com/techhalla) | 1:41 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110121002332295599) |
@@ -581,12 +585,14 @@
 | [3D canal and windmill scene model comparison](https://x.com/vib3coded/status/2110329593441796383) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110329593441796383) |
 | [Night train scene: Sonnet 5.5 vs Opus 5.5](https://x.com/EnvolDev/status/2105331703145443681) | Opus 5.5 / Sonnet 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
 | [Soft-body jelly kiwi wedge simulation](https://x.com/vib3coded/status/2109932661204517203) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109932661204517203) |
+| [3D voxel pelican on a bike comparison](https://x.com/filicroval/status/2134693994093330687) | Sonnet 5.5 | [@filicroval](https://x.com/filicroval) | 0:34 | — |
 | [Motion graphics model comparison](https://x.com/deweytn/status/2118809236046246316) | Opus 5.5 | [@deweytn](https://x.com/deweytn) | 0:43 | — |
 | [Rhino image comparison: Gemini vs Opus](https://x.com/kinderlayer/status/2112514831362175151) | Opus 5.5 | [@kinderlayer](https://x.com/kinderlayer) | 0:15 | — |
 | [Interactive 3D gummy jellyfish, two-model build](https://x.com/vib3coded/status/2104651061336117614) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104651061336117614) |
 | [Whale image comparison: GPT-6 vs Opus](https://x.com/vib3coded/status/2112487852156063849) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112487852156063849) |
 | [Three-model Arena output comparison](https://x.com/AI_Screening/status/2113321010913292308) | Opus 5.5 | [@AI_Screening](https://x.com/AI_Screening) | 0:15 | — |
 | [Pixel-art floating island lido across four models](https://x.com/vib3coded/status/2115595806665240630) | Opus 5.5 / Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115595806665240630) |
+| [3D stadium render model comparison](https://x.com/ridark_eth/status/2133993273811206202) | Opus 5.5 | [@ridark_eth](https://x.com/ridark_eth) | 0:20 | — |
 | [3D fox girl mesh splitting and rigging comparison](https://x.com/Lumitri_x/status/2133247103035982115) | Opus 5.5 | [@Lumitri_x](https://x.com/Lumitri_x) | 0:33 | — |
 | [3D humanoid robot simulation comparison](https://x.com/AI_Screening/status/2110056429931610237) | Opus 5.5 | [@AI_Screening](https://x.com/AI_Screening) | 0:17 | — |
 | [Lighthouse scene built by three models](https://x.com/EnvolDev/status/2114037839281508431) | Opus 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
@@ -620,6 +626,7 @@
 | [3D character modeling workflow comparison](https://x.com/0xKense1/status/2128960467322253804) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:25 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128960467322253804) |
 | [Plush dragon physics comparison](https://x.com/vib3coded/status/2107020311380033949) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2107020311380033949) |
 | [3D modeling benchmark comparison](https://x.com/LLMJunky/status/2113707413006143727) | Opus 5.5 | [@LLMJunky](https://x.com/LLMJunky) | 1:58 | — |
+| [Model task speed and quality comparison](https://x.com/petec_19/status/2134048286549967015) | Opus 5.5 | [@petec_19](https://x.com/petec_19) | 1:18 | — |
 | [Interactive jelly dragon fruit comparison](https://x.com/noclipepe/status/2103529884173664387) | Opus 5.5 | [@noclipepe](https://x.com/noclipepe) | 0:25 | — |
 | [Coding agent cost and time comparison](https://x.com/jumperz/status/2112226308868436154) | Opus 5.5 | [@jumperz](https://x.com/jumperz) | 0:40 | — |
 | [Voxel hotel rendering and cost comparison](https://x.com/vib3coded/status/2123555390486872443) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:16 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2123555390486872443) |

@@ -1,6 +1,6 @@
 # 角色故事
 
-共 297 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 298 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -275,6 +275,7 @@
 | [雨中小海狸的动画短片](https://x.com/HeyAbhishek/status/2111428786914984092) | Opus 5.5 | [@HeyAbhishek](https://x.com/HeyAbhishek) | 0:30 | — |
 | [体素机器人向橡皮鸭解释程序错误](https://x.com/Asteri_eth/status/2113614074990743991) | Opus 5.5 | [@Asteri_eth](https://x.com/Asteri_eth) | 0:15 | — |
 | [双角色45秒对话短篇动画](https://x.com/wtry1102/status/2130866509480395151) | Opus 5.5 | [@wtry1102](https://x.com/wtry1102) | 0:45 | — |
+| [纯代码生成的恐怖动画短片](https://x.com/Aygramm_/status/2133974062661791769) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:47 | — |
 | [魔性版般若心经音乐视频](https://x.com/nishio/status/2103494810720198914) | Opus 5.5 | [@nishio](https://x.com/nishio) | 3:04 | — |
 | [纸片人悟空对战贝吉塔](https://x.com/chetaslua/status/2119134904600654279) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:22 | — |
 | [像素画角色的代码绑定动画](https://x.com/MindGate_dev/status/2103712991409774609) | Opus 5.5 | [@MindGate_dev](https://x.com/MindGate_dev) | 0:25 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103712991409774609) |

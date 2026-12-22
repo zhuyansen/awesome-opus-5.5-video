@@ -1,6 +1,6 @@
 # Music, editing & production
 
-224 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+225 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -208,6 +208,7 @@
 | [Custom video editor app built with AI](https://x.com/SoyMrBro/status/2103135398226735139) | Opus 5.5 | [@SoyMrBro](https://x.com/SoyMrBro) | 0:31 | — |
 | [Touhou-style music composition](https://x.com/arm1st1ce/status/2129366438200651814) | Opus 5.5 | [@arm1st1ce](https://x.com/arm1st1ce) | 1:39 | — |
 | [HappyWan character short with synced AI voice](https://x.com/seiiiiiiiiiiru/status/2130090319459016714) | Opus 5.5 | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) | 0:45 | — |
+| [Video editing workflow via MCP](https://x.com/eback_4u/status/2134266848669786131) | Opus 5.5 | [@eback_4u](https://x.com/eback_4u) | 0:29 | — |
 | [Chinese diner cooking clip edited as comic book pages](https://x.com/aicreataro/status/2113252901405819014) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:30 | — |
 | [28-second short film](https://x.com/N01ennn/status/2112882581809025189) | Opus 5.5 | [@N01ennn](https://x.com/N01ennn) | 0:37 | — |
 | [GTA 5 to GTA 6 transition edit](https://x.com/Aygramm_/status/2125665054368702531) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:31 | — |

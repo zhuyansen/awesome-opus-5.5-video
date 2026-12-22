@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-21T10:10:40.914Z",
- "updated_at": "2026-12-21T10:10:40.914Z",
+ "stats_checked_at": "2026-12-22T07:38:45.163Z",
+ "updated_at": "2026-12-22T07:38:45.163Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -13883,6 +13883,41 @@
    "resources": []
   },
   {
+   "id": "2134643403908432040",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "零重力太空打捞科幻场景演示",
+    "en": "Zero-gravity space salvage vertical slice"
+   },
+   "creator": {
+    "handle": "Alex_Vainshtein",
+    "name": "Alex Vainshtein"
+   },
+   "original_post_url": "https://x.com/Alex_Vainshtein/status/2134643403908432040",
+   "posted_at": "2026-12-20T13:33:41.000Z",
+   "language": "en",
+   "duration_seconds": 78,
+   "views": 148531,
+   "likes": 3251,
+   "bookmarks": 1767,
+   "views_checked_at": "2026-12-22T07:38:45.163Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134642895944605696/img/tecxqLsZgt8tLHKI.jpg",
+   "tools_reported": [
+    "GPT 6.3 Astra",
+    "Unreal Engine 5.9",
+    "Blender",
+    "Claude Code"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": [
+    "https://github.com/Freesoul1982/deep-orbit-ghost-fleet-prompt"
+   ]
+  },
+  {
    "id": "2121701704139956250",
    "models": [
     "opus-5.5"
@@ -16603,6 +16638,37 @@
    "tools_reported": [
     "T3 Code",
     "T3 Connect"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2134621614993969473",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "末日题材多人街机赛车游戏",
+    "en": "Multiplayer post-apocalyptic racing game"
+   },
+   "creator": {
+    "handle": "hakimieiqbal",
+    "name": "Hakimi Eiqbal"
+   },
+   "original_post_url": "https://x.com/hakimieiqbal/status/2134621614993969473",
+   "posted_at": "2026-12-20T12:07:07.000Z",
+   "language": "en",
+   "duration_seconds": 35,
+   "views": 124555,
+   "likes": 731,
+   "bookmarks": 253,
+   "views_checked_at": "2026-12-22T07:38:45.163Z",
+   "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2134621589119303680/pu/img/O22UumIh7-WVvmwc.jpg",
+   "tools_reported": [
+    "Meshy",
+    "Tesana"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -33545,6 +33611,34 @@
    "resources": []
   },
   {
+   "id": "2134692990761254967",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "多智能体住宅机电管线工程模拟",
+    "en": "Multi-agent house MEP engineering simulation"
+   },
+   "creator": {
+    "handle": "maindrovex",
+    "name": "Drovex"
+   },
+   "original_post_url": "https://x.com/maindrovex/status/2134692990761254967",
+   "posted_at": "2026-12-20T16:50:44.000Z",
+   "language": "en",
+   "duration_seconds": 15,
+   "views": 57474,
+   "likes": 801,
+   "bookmarks": 884,
+   "views_checked_at": "2026-12-22T07:38:45.163Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134692860188303360/img/wJ6SPb7WZ_sRe1v5.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2116390960259379560",
    "models": [
     "opus-5.5"
@@ -36097,6 +36191,34 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112894983002857474/img/6_byoNXmkA0fmsRZ.jpg",
    "tools_reported": [],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2134790832452747549",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "暗黑卡通风格动画展示",
+    "en": "Dark cartoon animation style"
+   },
+   "creator": {
+    "handle": "treyscalez",
+    "name": "trey"
+   },
+   "original_post_url": "https://x.com/treyscalez/status/2134790832452747549",
+   "posted_at": "2026-12-20T23:19:31.000Z",
+   "language": "en",
+   "duration_seconds": 79,
+   "views": 52683,
+   "likes": 329,
+   "bookmarks": 605,
+   "views_checked_at": "2026-12-22T07:38:45.163Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134790737686351874/img/DWuB6HwzZQRd12Dt.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -39082,6 +39204,36 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115496768523603969/img/eO_CQhYlf5iZzbjI.jpg",
    "tools_reported": [
     "Gemini 4 Argon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2134368328294834447",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "HappyWan：14小时完成的Blender项目",
+    "en": "HappyWan 3D project built in 14 hours"
+   },
+   "creator": {
+    "handle": "ogabezim",
+    "name": "Gabriel Zim → DougBot.app"
+   },
+   "original_post_url": "https://x.com/ogabezim/status/2134368328294834447",
+   "posted_at": "2026-12-19T19:20:38.000Z",
+   "language": "pt",
+   "duration_seconds": 62,
+   "views": 47060,
+   "likes": 650,
+   "bookmarks": 443,
+   "views_checked_at": "2026-12-22T07:35:01.525Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134368041655808000/img/2EPgR2XqNJZfW7hK.jpg",
+   "tools_reported": [
+    "Blender"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -47983,6 +48135,34 @@
    "resources": []
   },
   {
+   "id": "2134115417610506403",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "现实层级可视化",
+    "en": "Layers of reality visualization"
+   },
+   "creator": {
+    "handle": "stackedlol",
+    "name": "stacked"
+   },
+   "original_post_url": "https://x.com/stackedlol/status/2134115417610506403",
+   "posted_at": "2026-12-19T02:35:40.000Z",
+   "language": "en",
+   "duration_seconds": 39,
+   "views": 35127,
+   "likes": 1330,
+   "bookmarks": 723,
+   "views_checked_at": "2026-12-22T07:31:40.528Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134115182939119616/img/XPgW_qCVT-6KIpDl.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2117674341533913591",
    "models": [
     "opus-5.5"
@@ -48087,6 +48267,34 @@
     "Higgsfield",
     "Gemini 4 Argon"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2134657037829304583",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "3D 个人作品集网站",
+    "en": "3D personal portfolio website"
+   },
+   "creator": {
+    "handle": "0xtobiet_",
+    "name": "𝗧𝗼𝗯𝗶"
+   },
+   "original_post_url": "https://x.com/0xtobiet_/status/2134657037829304583",
+   "posted_at": "2026-12-20T14:27:52.000Z",
+   "language": "en",
+   "duration_seconds": 19,
+   "views": 35011,
+   "likes": 322,
+   "bookmarks": 86,
+   "views_checked_at": "2026-12-22T07:38:45.163Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134656386139058177/img/Yr-gzNaVWVn1UphX.jpg",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -50165,6 +50373,38 @@
     "length": 132,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106376222309761094"
    },
+   "resources": []
+  },
+  {
+   "id": "2134749875040575945",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "开放宇宙科幻探索游戏",
+    "en": "Open-universe sci-fi exploration game"
+   },
+   "creator": {
+    "handle": "Rubzem",
+    "name": "S"
+   },
+   "original_post_url": "https://x.com/Rubzem/status/2134749875040575945",
+   "posted_at": "2026-12-20T20:36:46.000Z",
+   "language": "en",
+   "duration_seconds": 166,
+   "views": 32344,
+   "likes": 291,
+   "bookmarks": 169,
+   "views_checked_at": "2026-12-22T07:38:45.163Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134749734191640576/img/srnvFAbeKVnqeYp4.jpg",
+   "tools_reported": [
+    "Astra 6.3",
+    "Tripo",
+    "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -53727,6 +53967,38 @@
    "resources": []
   },
   {
+   "id": "2134104888011579674",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "视频剪辑模型效果对比",
+    "en": "Video editing model comparison"
+   },
+   "creator": {
+    "handle": "motion_so",
+    "name": "Motion"
+   },
+   "original_post_url": "https://x.com/motion_so/status/2134104888011579674",
+   "posted_at": "2026-12-19T01:53:49.000Z",
+   "language": "en",
+   "duration_seconds": 79,
+   "views": 28904,
+   "likes": 338,
+   "bookmarks": 218,
+   "views_checked_at": "2026-12-22T07:31:40.528Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134104579113623552/img/_RAEontikQUwf0rz.jpg",
+   "tools_reported": [
+    "Gemini Helium",
+    "Gemini Neon",
+    "Motion"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2102628619952804168",
    "models": [
     "opus-5.5"
@@ -55558,6 +55830,42 @@
    ],
    "reference_assets": true,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133985586083963153",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "双模型同提示词输出对比",
+    "en": "Side-by-side model output comparison"
+   },
+   "creator": {
+    "handle": "petec_19",
+    "name": "Pete Carter"
+   },
+   "original_post_url": "https://x.com/petec_19/status/2133985586083963153",
+   "posted_at": "2026-12-18T17:59:45.000Z",
+   "language": "en",
+   "duration_seconds": 56,
+   "views": 27543,
+   "likes": 355,
+   "bookmarks": 84,
+   "views_checked_at": "2026-12-22T07:31:40.528Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133985188908584960/img/cGk1FwSfEy6gGAFb.jpg",
+   "tools_reported": [
+    "Helium"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "author_reply",
+    "source_url": "https://x.com/petec_19/status/2134320708867981460",
+    "length": 202,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2133985586083963153"
+   },
    "resources": []
   },
   {
@@ -58708,6 +59016,40 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2109921454422622208/img/iJGnN_DQKsGzGIAO.jpg",
    "tools_reported": [
     "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2134643591746113703",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "五款设计工具同提示词对比测试",
+    "en": "Five design tools side-by-side test"
+   },
+   "creator": {
+    "handle": "jrgarciadev",
+    "name": "Junior García"
+   },
+   "original_post_url": "https://x.com/jrgarciadev/status/2134643591746113703",
+   "posted_at": "2026-12-20T13:34:26.000Z",
+   "language": "en",
+   "duration_seconds": 18,
+   "views": 25465,
+   "likes": 172,
+   "bookmarks": 295,
+   "views_checked_at": "2026-12-22T07:38:45.163Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134643241039298560/img/UyNxfXI3sqX_u6A1.jpg",
+   "tools_reported": [
+    "Cape",
+    "Paper",
+    "Figma",
+    "Pen.dev",
+    "Elyx"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -68030,6 +68372,36 @@
    "resources": []
   },
   {
+   "id": "2134279245442449530",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "军舰生成耗时与成本模型对比",
+    "en": "Military warship generation time and cost comparison"
+   },
+   "creator": {
+    "handle": "MrTacticalX",
+    "name": "Mr Tactical"
+   },
+   "original_post_url": "https://x.com/MrTacticalX/status/2134279245442449530",
+   "posted_at": "2026-12-19T13:26:39.000Z",
+   "language": "en",
+   "duration_seconds": 25,
+   "views": 19842,
+   "likes": 209,
+   "bookmarks": 52,
+   "views_checked_at": "2026-12-22T07:35:01.525Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134278825127161856/img/Nv2_Z42tKO2Cy7L-.jpg",
+   "tools_reported": [
+    "Gemini Helium"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2120973310959784394",
    "models": [
     "opus-5.5"
@@ -71709,6 +72081,39 @@
    "resources": []
   },
   {
+   "id": "2133922724364124357",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "浏览器第一人称跑酷竞速游戏",
+    "en": "Farline browser parkour racer game"
+   },
+   "creator": {
+    "handle": "ombrageplays",
+    "name": "Ombrage"
+   },
+   "original_post_url": "https://x.com/ombrageplays/status/2133922724364124357",
+   "posted_at": "2026-12-18T13:49:58.000Z",
+   "language": "en",
+   "duration_seconds": 25,
+   "views": 18041,
+   "likes": 160,
+   "bookmarks": 120,
+   "views_checked_at": "2026-12-22T07:31:40.528Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133920991277420545/img/yiLURAbvXkleqlwO.jpg",
+   "tools_reported": [
+    "Three.js",
+    "Astra 6.3",
+    "Fable 5.2",
+    "Neon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103532155481833538",
    "models": [
     "opus-5.5"
@@ -72264,6 +72669,34 @@
     "length": 33,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103555549929566323"
    },
+   "resources": []
+  },
+  {
+   "id": "2134323614589517981",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "纯代码生成的电影级场景",
+    "en": "Pure-code cinematic scene"
+   },
+   "creator": {
+    "handle": "RezAIT00",
+    "name": "Rez"
+   },
+   "original_post_url": "https://x.com/RezAIT00/status/2134323614589517981",
+   "posted_at": "2026-12-19T16:22:58.000Z",
+   "language": "en",
+   "duration_seconds": 120,
+   "views": 17786,
+   "likes": 149,
+   "bookmarks": 33,
+   "views_checked_at": "2026-12-22T07:35:01.525Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134323522306457600/img/_Psg8dZr8oHRu9zU.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -74041,6 +74474,36 @@
     "OpenRouter"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2134310268230676675",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "基于物理引擎的自制赛车模拟器",
+    "en": "Physics-based driving simulator"
+   },
+   "creator": {
+    "handle": "racingda1",
+    "name": "Daichi OKAMOTO / 岡本大地"
+   },
+   "original_post_url": "https://x.com/racingda1/status/2134310268230676675",
+   "posted_at": "2026-12-19T15:29:56.000Z",
+   "language": "ja",
+   "duration_seconds": 115,
+   "views": 16995,
+   "likes": 175,
+   "bookmarks": 56,
+   "views_checked_at": "2026-12-22T07:35:01.525Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134308061896712192/img/gQ48Muln1RtCan1m.jpg",
+   "tools_reported": [
+    "Project Chrono"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -77456,6 +77919,37 @@
    "resources": []
   },
   {
+   "id": "2134693994093330687",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "骑车体素鹈鹕 3D 效果对比",
+    "en": "3D voxel pelican on a bike comparison"
+   },
+   "creator": {
+    "handle": "filicroval",
+    "name": "filipe"
+   },
+   "original_post_url": "https://x.com/filicroval/status/2134693994093330687",
+   "posted_at": "2026-12-20T16:54:43.000Z",
+   "language": "en",
+   "duration_seconds": 34,
+   "views": 15347,
+   "likes": 176,
+   "bookmarks": 76,
+   "views_checked_at": "2026-12-22T07:38:45.163Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134693881904074752/img/HnsjAqx1gZ8U7Of7.jpg",
+   "tools_reported": [
+    "Mistral 5 Flash",
+    "Hyperflare"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2102689172955783211",
    "models": [
     "opus-5.5"
@@ -78030,6 +78524,34 @@
     "Claude Code",
     "HyperFrames"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133977614973108705",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "education",
+   "title": {
+    "zh": "机械表结构交互式拆解演示",
+    "en": "Interactive mechanical watch teardown"
+   },
+   "creator": {
+    "handle": "amorriscode",
+    "name": "Anthony Morris ツ"
+   },
+   "original_post_url": "https://x.com/amorriscode/status/2133977614973108705",
+   "posted_at": "2026-12-18T17:28:05.000Z",
+   "language": "en",
+   "duration_seconds": 15,
+   "views": 15039,
+   "likes": 159,
+   "bookmarks": 46,
+   "views_checked_at": "2026-12-22T07:31:40.528Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133975903843872768/img/ofHmuAduTmG_wJq8.jpg",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -79083,6 +79605,36 @@
    "views_checked_at": "2026-12-21T10:10:40.914Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111172581608849408/img/beSyEm3JBXf7lwvU.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133993273811206202",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "3D体育场渲染多模型对比",
+    "en": "3D stadium render model comparison"
+   },
+   "creator": {
+    "handle": "ridark_eth",
+    "name": "Ridark"
+   },
+   "original_post_url": "https://x.com/ridark_eth/status/2133993273811206202",
+   "posted_at": "2026-12-18T18:30:18.000Z",
+   "language": "en",
+   "duration_seconds": 20,
+   "views": 14580,
+   "likes": 104,
+   "bookmarks": 43,
+   "views_checked_at": "2026-12-22T07:31:40.528Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133992649786818560/img/D_CZqtmDxjqfb_yu.jpg",
+   "tools_reported": [
+    "Gemini 4 Neon"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -83932,6 +84484,36 @@
    "views_checked_at": "2026-12-21T10:10:40.914Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113706189594722304/img/rfkDwlJ2J59UyRxS.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2134048286549967015",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "双模型耗时与输出质量对比",
+    "en": "Model task speed and quality comparison"
+   },
+   "creator": {
+    "handle": "petec_19",
+    "name": "Pete Carter"
+   },
+   "original_post_url": "https://x.com/petec_19/status/2134048286549967015",
+   "posted_at": "2026-12-18T22:08:54.000Z",
+   "language": "en",
+   "duration_seconds": 78,
+   "views": 12845,
+   "likes": 103,
+   "bookmarks": 32,
+   "views_checked_at": "2026-12-22T07:31:40.528Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134048234762825728/img/JjzXXoo3UePtTlIX.jpg",
+   "tools_reported": [
+    "Gemini Helium"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -94277,6 +94859,34 @@
    "resources": []
   },
   {
+   "id": "2133974062661791769",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "纯代码生成的恐怖动画短片",
+    "en": "Code-generated horror animation short"
+   },
+   "creator": {
+    "handle": "Aygramm_",
+    "name": "Ayomide Adeji"
+   },
+   "original_post_url": "https://x.com/Aygramm_/status/2133974062661791769",
+   "posted_at": "2026-12-18T17:13:58.000Z",
+   "language": "en",
+   "duration_seconds": 47,
+   "views": 9394,
+   "likes": 163,
+   "bookmarks": 236,
+   "views_checked_at": "2026-12-22T07:31:40.528Z",
+   "thumbnail_url": "https://pbs.twimg.com/media/HZ1l9EAW4AEeql-.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2129516699527340273",
    "models": [
     "opus-5.5"
@@ -95948,6 +96558,36 @@
     "Unity"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2134266848669786131",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "通过 MCP 驱动的视频剪辑工作流",
+    "en": "Video editing workflow via MCP"
+   },
+   "creator": {
+    "handle": "eback_4u",
+    "name": "E20life☆ | Video Editor"
+   },
+   "original_post_url": "https://x.com/eback_4u/status/2134266848669786131",
+   "posted_at": "2026-12-19T12:37:24.000Z",
+   "language": "es",
+   "duration_seconds": 29,
+   "views": 8883,
+   "likes": 130,
+   "bookmarks": 126,
+   "views_checked_at": "2026-12-22T07:35:01.525Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134266496276733952/img/05b9nbBIZGbAC5Ev.jpg",
+   "tools_reported": [
+    "DaVinci Resolve"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -101532,6 +102172,34 @@
     "length": 1278,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2115752978946687084"
    },
+   "resources": []
+  },
+  {
+   "id": "2134369510182256712",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "移动端单次生成作品演示",
+    "en": "Mobile one-shot creation demo"
+   },
+   "creator": {
+    "handle": "LarryPanozzo",
+    "name": "Larry Panozzo"
+   },
+   "original_post_url": "https://x.com/LarryPanozzo/status/2134369510182256712",
+   "posted_at": "2026-12-19T19:25:20.000Z",
+   "language": "en",
+   "duration_seconds": 92,
+   "views": 7091,
+   "likes": 107,
+   "bookmarks": 25,
+   "views_checked_at": "2026-12-22T07:35:01.525Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134369465030578176/img/7h33h8dbeKB5mmN3.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {

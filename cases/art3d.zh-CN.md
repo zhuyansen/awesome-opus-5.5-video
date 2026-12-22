@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 599 个作品，其中 120 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 603 个作品，其中 120 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -177,6 +177,7 @@
 | [滑雪屋三维机电管线仿真](https://x.com/Solvaix/status/2128581214688715224) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:25 | — |
 | [亚特兰蒂斯3D探索之旅](https://x.com/DannyLimanseta/status/2103169095034400772) | Opus 5.5 | [@DannyLimanseta](https://x.com/DannyLimanseta) | 1:59 | — |
 | [基于物理的落叶橡树](https://x.com/MrTacticalX/status/2115768888507941008) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:16 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2115768888507941008) |
+| [多智能体住宅机电管线工程模拟](https://x.com/maindrovex/status/2134692990761254967) | Opus 5.5 | [@maindrovex](https://x.com/maindrovex) | 0:15 | — |
 | [代码构建的机械拆解场景](https://x.com/RoundtableSpace/status/2116390960259379560) | Opus 5.5 | [@RoundtableSpace](https://x.com/RoundtableSpace) | 0:24 | — |
 | [精细汽车3D场景](https://x.com/klattkev/status/2111189894517375117) | Opus 5.5 | [@klattkev](https://x.com/klattkev) | 0:34 | — |
 | [AI雕琢的3D帆船场景](https://x.com/MengTo/status/2103122947133309311) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:08 | — |
@@ -257,6 +258,7 @@
 | [伏见稻荷神社场景](https://x.com/dhruvtwt_/status/2116932748250321023) | Sonnet 5.5 | [@dhruvtwt_](https://x.com/dhruvtwt_) | 0:24 | — |
 | [带巨型生物的我的世界村庄场景](https://x.com/bonnyxen/status/2109768576060264466) | Opus 5.5 | [@bonnyxen](https://x.com/bonnyxen) | 0:48 | — |
 | [照片建模建筑倒塌模拟](https://x.com/higgsfield_ai/status/2102863017109291059) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:30 | — |
+| [3D 个人作品集网站](https://x.com/0xtobiet_/status/2134657037829304583) | Opus 5.5 | [@0xtobiet_](https://x.com/0xtobiet_) | 0:19 | — |
 | [交互式3D房屋建造四阶段演示](https://x.com/0x_kern/status/2131286680506077280) | Opus 5.5 | [@0x_kern](https://x.com/0x_kern) | 0:18 | — |
 | [多智能体住宅机电系统工程可视化](https://x.com/Solvaix/status/2132923586759557486) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:15 | — |
 | [沙丘下穿行的巨型沙虫循环动画](https://x.com/0x_fokki/status/2114752456915665236) | Opus 5.5 | [@0x_fokki](https://x.com/0x_fokki) | 0:20 | — |
@@ -408,6 +410,7 @@
 | [平面图生成的3D日本农舍与武士宅邸对比](https://x.com/Nyxera0x/status/2125947735660486857) | Opus 5.5 | [@Nyxera0x](https://x.com/Nyxera0x) | 0:16 | — |
 | [AI工作智能体的3D虚拟办公室](https://x.com/anxuanng/status/2110453070236922090) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
 | [浏览器水面与天空着色器场景](https://x.com/maxt3chno/status/2112213850682536223) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 1:12 | — |
+| [纯代码生成的电影级场景](https://x.com/RezAIT00/status/2134323614589517981) | Sonnet 5.5 | [@RezAIT00](https://x.com/RezAIT00) | 2:00 | — |
 | [绘画风格三维世界](https://x.com/LexnLin/status/2121634005745635683) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 0:40 | — |
 | [Blender 3D模型迭代优化](https://x.com/evilrabbit_/status/2126976460724564358) | Opus 5.5 | [@evilrabbit_](https://x.com/evilrabbit_) | 0:44 | — |
 | [棱镜形态互动视觉](https://x.com/nono_ai_archive/status/2122988750250901956) | Opus 5.5 | [@nono_ai_archive](https://x.com/nono_ai_archive) | 0:44 | — |
@@ -416,6 +419,7 @@
 | [运动员跳远4D重建](https://x.com/higgsfield_ai/status/2102916405314330726) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:08 | — |
 | [浏览器中的陀螺仪3D倾斜动效](https://x.com/ann_nnng/status/2111756250581270638) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:20 | — |
 | [多智能体建筑设计模拟](https://x.com/Solvaix/status/2125317095969747249) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:41 | — |
+| [基于物理引擎的自制赛车模拟器](https://x.com/racingda1/status/2134310268230676675) | Opus 5.5 | [@racingda1](https://x.com/racingda1) | 1:55 | — |
 | [撕开网格露出画作的互动作品](https://x.com/ann_nnng/status/2115780819142979978) | Opus 5.5 | [@ann_nnng](https://x.com/ann_nnng) | 0:42 | — |
 | [扩展后的历史艺术风格](https://x.com/AlchainHust/status/2106955771183272343) | Opus 5.5 | [@AlchainHust](https://x.com/AlchainHust) | 2:08 | — |
 | [潮风海边三维场景](https://x.com/scottstts/status/2115228485304152146) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 1:11 | — |

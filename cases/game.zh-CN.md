@@ -1,6 +1,6 @@
 # 游戏
 
-共 532 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 536 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -91,6 +91,7 @@
 | [女神异闻录3 FES PC移植进度](https://x.com/SrLinguicaVIVE/status/2112511666524922309) | Opus 5.5 | [@SrLinguicaVIVE](https://x.com/SrLinguicaVIVE) | 1:29 | — |
 | [纯代码制作的养蜂游戏](https://x.com/oguzthedev/status/2102476490344730950) | Opus 5.5 | [@oguzthedev](https://x.com/oguzthedev) | 0:34 | — |
 | [可玩的钓鱼游戏原型](https://x.com/ForkedPush/status/2106313584829431901) | Opus 5.5 | [@ForkedPush](https://x.com/ForkedPush) | 2:42 | — |
+| [零重力太空打捞科幻场景演示](https://x.com/Alex_Vainshtein/status/2134643403908432040) | Opus 5.5 | [@Alex_Vainshtein](https://x.com/Alex_Vainshtein) | 1:18 | — |
 | [独自用Opus5.5和Sonnet5.5制作的3D开放世界](https://x.com/maxt3chno/status/2105216139647127750) | Opus 5.5 / Sonnet 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 2:41 | — |
 | [将我的世界元素融入GTA5](https://x.com/bonnyxen/status/2107843676135100870) | Opus 5.5 | [@bonnyxen](https://x.com/bonnyxen) | 3:40 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2107843676135100870) |
 | [游戏结算与抽卡动画](https://x.com/op7418/status/2104085484347818226) | Opus 5.5 | [@op7418](https://x.com/op7418) | 0:18 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2104085484347818226) |
@@ -100,6 +101,7 @@
 | [简单网页游戏](https://x.com/sonia_code/status/2104768377356988782) | Opus 5.5 | [@sonia_code](https://x.com/sonia_code) | 0:15 | — |
 | [小型钓鱼游戏原型](https://x.com/ForkedPush/status/2103911086541951003) | Opus 5.5 | [@ForkedPush](https://x.com/ForkedPush) | 1:41 | — |
 | [浏览器开放世界游戏](https://x.com/AravSrinivas/status/2104941391272956125) | Opus 5.5 | [@AravSrinivas](https://x.com/AravSrinivas) | 1:28 | — |
+| [末日题材多人街机赛车游戏](https://x.com/hakimieiqbal/status/2134621614993969473) | Opus 5.5 | [@hakimieiqbal](https://x.com/hakimieiqbal) | 0:35 | — |
 | [黑暗之魂风格浏览器游戏](https://x.com/MengTo/status/2121896633848017145) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:39 | — |
 | [我的世界防空模组](https://x.com/0xJarvi/status/2112301687759344101) | Opus 5.5 | [@0xJarvi](https://x.com/0xJarvi) | 0:34 | — |
 | [宝可梦生存游戏](https://x.com/Mnilax/status/2112245373829791759) | Opus 5.5 | [@Mnilax](https://x.com/Mnilax) | 0:26 | — |
@@ -270,6 +272,7 @@
 | [吉祥物复古太空像素游戏](https://x.com/riku720720/status/2102547249834385584) | Opus 5.5 | [@riku720720](https://x.com/riku720720) | 1:00 | — |
 | [代码生成的碎玻璃游戏](https://x.com/prasenx/status/2116914502390480919) | Opus 5.5 | [@prasenx](https://x.com/prasenx) | 0:27 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2116914502390480919) |
 | [海战题材Roguelike游戏预告片](https://x.com/ootamato/status/2103752104892612736) | Opus 5.5 | [@ootamato](https://x.com/ootamato) | 0:22 | — |
+| [开放宇宙科幻探索游戏](https://x.com/Rubzem/status/2134749875040575945) | Opus 5.5 | [@Rubzem](https://x.com/Rubzem) | 2:46 | — |
 | [AI生成演示视频的2D像素游戏](https://x.com/rehan_shei/status/2103755997533839416) | Opus 5.5 | [@rehan_shei](https://x.com/rehan_shei) | 0:30 | — |
 | [治愈系游戏原型《灯笼幽谷》](https://x.com/notjazii/status/2109957002822889591) | Opus 5.5 | [@notjazii](https://x.com/notjazii) | 0:42 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2109957002822889591) |
 | [太空艇竞速游戏含音效](https://x.com/Aurelien_Gz/status/2103195122422755563) | Opus 5.5 | [@Aurelien_Gz](https://x.com/Aurelien_Gz) | 0:33 | — |
@@ -373,6 +376,7 @@
 | [HarbourLine 港口模拟游戏](https://x.com/BenjaminDEKR/status/2117042700872802448) | Opus 5.5 | [@BenjaminDEKR](https://x.com/BenjaminDEKR) | 0:30 | — |
 | [多个AI模型合作复刻经典游戏](https://x.com/ChrisGPT/status/2103561098930880952) | Opus 5.5 | [@ChrisGPT](https://x.com/ChrisGPT) | 0:36 | — |
 | [二十四小时制作的原创游戏](https://x.com/violettaseki/status/2119240856981107074) | Opus 5.5 | [@violettaseki](https://x.com/violettaseki) | 0:55 | — |
+| [浏览器第一人称跑酷竞速游戏](https://x.com/ombrageplays/status/2133922724364124357) | Opus 5.5 | [@ombrageplays](https://x.com/ombrageplays) | 0:25 | — |
 | [Kong Royale多人大逃杀](https://x.com/_MaxBlade/status/2111164202891059422) | Opus 5.5 | [@_MaxBlade](https://x.com/_MaxBlade) | 1:12 | — |
 | [大逃杀游戏原型](https://x.com/ruku_practice/status/2103099638517813292) | Opus 5.5 | [@ruku_practice](https://x.com/ruku_practice) | 0:49 | — |
 | [变形金刚题材格斗网页游戏](https://x.com/scottstts/status/2103848386910683142) | Opus 5.5 | [@scottstts](https://x.com/scottstts) | 4:51 | — |

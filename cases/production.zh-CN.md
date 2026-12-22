@@ -1,6 +1,6 @@
 # 制作流程
 
-共 224 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 225 个作品，其中 32 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -208,6 +208,7 @@
 | [AI搭建的自制视频编辑器](https://x.com/SoyMrBro/status/2103135398226735139) | Opus 5.5 | [@SoyMrBro](https://x.com/SoyMrBro) | 0:31 | — |
 | [东方风格音乐创作](https://x.com/arm1st1ce/status/2129366438200651814) | Opus 5.5 | [@arm1st1ce](https://x.com/arm1st1ce) | 1:39 | — |
 | [HappyWan角色配音同步短片](https://x.com/seiiiiiiiiiiru/status/2130090319459016714) | Opus 5.5 | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) | 0:45 | — |
+| [通过 MCP 驱动的视频剪辑工作流](https://x.com/eback_4u/status/2134266848669786131) | Opus 5.5 | [@eback_4u](https://x.com/eback_4u) | 0:29 | — |
 | [町中华料理变身美漫分格的卡点剪辑](https://x.com/aicreataro/status/2113252901405819014) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:30 | — |
 | [28秒短片](https://x.com/N01ennn/status/2112882581809025189) | Opus 5.5 | [@N01ennn](https://x.com/N01ennn) | 0:37 | — |
 | [GTA 5到GTA 6转场剪辑](https://x.com/Aygramm_/status/2125665054368702531) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:31 | — |

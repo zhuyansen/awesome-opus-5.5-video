@@ -1,6 +1,6 @@
 # Characters & stories
 
-297 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+298 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -275,6 +275,7 @@
 | [Animated short about a beaver in the rain](https://x.com/HeyAbhishek/status/2111428786914984092) | Opus 5.5 | [@HeyAbhishek](https://x.com/HeyAbhishek) | 0:30 | — |
 | [Voxel bot explains a bug to a rubber duck](https://x.com/Asteri_eth/status/2113614074990743991) | Opus 5.5 | [@Asteri_eth](https://x.com/Asteri_eth) | 0:15 | — |
 | [Two-character 45-second dialogue short anime](https://x.com/wtry1102/status/2130866509480395151) | Opus 5.5 | [@wtry1102](https://x.com/wtry1102) | 0:45 | — |
+| [Code-generated horror animation short](https://x.com/Aygramm_/status/2133974062661791769) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:47 | — |
 | [Upbeat Heart Sutra music video](https://x.com/nishio/status/2103494810720198914) | Opus 5.5 | [@nishio](https://x.com/nishio) | 3:04 | — |
 | [Paper cutout Goku versus Vegeta](https://x.com/chetaslua/status/2119134904600654279) | Opus 5.5 | [@chetaslua](https://x.com/chetaslua) | 0:22 | — |
 | [Pixel-art character rigged and animated by code](https://x.com/MindGate_dev/status/2103712991409774609) | Opus 5.5 | [@MindGate_dev](https://x.com/MindGate_dev) | 0:25 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103712991409774609) |
