@@ -1,6 +1,6 @@
 # 角色故事
 
-共 298 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 299 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -57,6 +57,7 @@
 | [三角色吐槽作画预算缩水的搞笑动画](https://x.com/nakazakifam/status/2127657602318270867) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 1:12 | — |
 | [描绘Opus与Astra较量的动画](https://x.com/aollivier82/status/2103933824606613818) | Opus 5.5 | [@aollivier82](https://x.com/aollivier82) | 0:36 | — |
 | [以《制高点》为题材的超流行音乐视频](https://x.com/zealcaiden/status/2117359490257629331) | Opus 5.5 | [@zealcaiden](https://x.com/zealcaiden) | 2:25 | — |
+| [神视角 AI 视频短片](https://x.com/shironagasu_ai/status/2134989603786596681) | Opus 5.5 | [@shironagasu_ai](https://x.com/shironagasu_ai) | 0:36 | — |
 | [米洛渡河冒险](https://x.com/HeyAbhishek/status/2106369769956065518) | Opus 5.5 | [@HeyAbhishek](https://x.com/HeyAbhishek) | 0:30 | — |
 | [关于人生意义的哲思短片](https://x.com/HarveenChadha/status/2102591280538644596) | Opus 5.5 | [@HarveenChadha](https://x.com/HarveenChadha) | 0:39 | — |
 | [克劳德日常生活动画](https://x.com/ishuagra02/status/2106045364868419727) | Fable 5.5 (preview) | [@ishuagra02](https://x.com/ishuagra02) | 1:31 | — |

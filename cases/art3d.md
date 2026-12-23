@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-603 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+605 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -235,6 +235,7 @@
 | [Generated beach scene](https://x.com/akiba_tokyo_jp/status/2104731596494659706) | Sonnet 5.5 | [@akiba_tokyo_jp](https://x.com/akiba_tokyo_jp) | 0:30 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104731596494659706) |
 | [Adaptive micro apartment 3D scene](https://x.com/techartist_/status/2102813614797472162) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:19 | — |
 | [Rigged 3D legionary warrior model](https://x.com/0xKense1/status/2129585502839812117) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:22 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2129585502839812117) |
+| [Los Angeles 3D city flythrough](https://x.com/Kaiven_official/status/2134995501288477148) | Opus 5.5 | [@Kaiven_official](https://x.com/Kaiven_official) | 0:38 | — |
 | [Pop-up book carousel](https://x.com/techartist_/status/2116407421065482362) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:24 | — |
 | [Live water simulation demo](https://x.com/Avenoxai/status/2102500841097756743) | Opus 5.5 | [@Avenoxai](https://x.com/Avenoxai) | 1:01 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102500841097756743) |
 | [Code-built seaplane 3D model](https://x.com/maxt3chno/status/2107112922354790508) | Opus 5.5 | [@maxt3chno](https://x.com/maxt3chno) | 1:46 | — |
@@ -607,3 +608,4 @@
 | [SVG horse riding astronaut](https://x.com/dummerspast39/status/2112490492684296664) | Fable 5.5 (preview) | [@dummerspast39](https://x.com/dummerspast39) | 0:15 | — |
 | [Galloping zebra animation](https://x.com/AI_Screening/status/2115845754468356465) | Fable 5.5 (preview) | [@AI_Screening](https://x.com/AI_Screening) | 0:27 | — |
 | [Superintelligence era scene](https://x.com/HarshithLucky3/status/2105765253799903602) | Fable 5.5 (preview) | [@HarshithLucky3](https://x.com/HarshithLucky3) | 0:40 | — |
+| [Ocean in a glass jar 3D scene](https://x.com/azygod/status/2134799675966317017) | Opus 5.5 | [@azygod](https://x.com/azygod) | 0:12 | — |

@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-22T07:38:45.163Z",
- "updated_at": "2026-12-22T07:38:45.163Z",
+ "stats_checked_at": "2026-12-23T09:24:23.430Z",
+ "updated_at": "2026-12-23T09:24:23.430Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -7225,6 +7225,36 @@
    "views_checked_at": "2026-12-21T10:10:40.914Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112454452636463105/img/517n4dpMmUwEng8Q.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135019238897422718",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "同提示词模型输出对比",
+    "en": "Model output comparison with same prompt"
+   },
+   "creator": {
+    "handle": "vikasjkn",
+    "name": "Vikas"
+   },
+   "original_post_url": "https://x.com/vikasjkn/status/2135019238897422718",
+   "posted_at": "2026-12-21T14:27:07.000Z",
+   "language": "en",
+   "duration_seconds": 44,
+   "views": 288480,
+   "likes": 2331,
+   "bookmarks": 694,
+   "views_checked_at": "2026-12-23T01:17:24.163Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135019149768450048/img/btHnDm-6cS288nRW.jpg",
+   "tools_reported": [
+    "Gemini Helium"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -19372,6 +19402,38 @@
    "resources": []
   },
   {
+   "id": "2134989603786596681",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "神视角 AI 视频短片",
+    "en": "God's-eye view AI video"
+   },
+   "creator": {
+    "handle": "shironagasu_ai",
+    "name": "シロナガス| AIart"
+   },
+   "original_post_url": "https://x.com/shironagasu_ai/status/2134989603786596681",
+   "posted_at": "2026-12-21T12:29:22.000Z",
+   "language": "ja",
+   "duration_seconds": 36,
+   "views": 107744,
+   "likes": 3322,
+   "bookmarks": 1143,
+   "views_checked_at": "2026-12-23T01:17:24.163Z",
+   "thumbnail_url": "https://pbs.twimg.com/media/HaEBi7EaAAE4wJe.jpg",
+   "tools_reported": [
+    "Kling 4.5 Preview",
+    "Suno v6-mini",
+    "nijijourney v8"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2119103146974957675",
    "models": [
     "opus-5.5"
@@ -23847,6 +23909,36 @@
    "resources": []
   },
   {
+   "id": "2135167182405304792",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "双模型同步拼图能力对比",
+    "en": "Side-by-side puzzle solving comparison"
+   },
+   "creator": {
+    "handle": "sanzhijimo",
+    "name": "三只寂寞"
+   },
+   "original_post_url": "https://x.com/sanzhijimo/status/2135167182405304792",
+   "posted_at": "2026-12-22T00:15:00.000Z",
+   "language": "zh",
+   "duration_seconds": 60,
+   "views": 83974,
+   "likes": 187,
+   "bookmarks": 83,
+   "views_checked_at": "2026-12-23T01:17:24.163Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135086186339168256/img/xohfC8HQNlHI-K2C.jpg",
+   "tools_reported": [
+    "Claude Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2112890224426553836",
    "models": [
     "opus-5.5"
@@ -25767,6 +25859,37 @@
     "Blender",
     "ElevenLabs",
     "Vercel"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135149584825643077",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "视频剪辑效果双模型对比",
+    "en": "Video editing output comparison"
+   },
+   "creator": {
+    "handle": "motion_so",
+    "name": "Motion"
+   },
+   "original_post_url": "https://x.com/motion_so/status/2135149584825643077",
+   "posted_at": "2026-12-21T23:05:04.000Z",
+   "language": "en",
+   "duration_seconds": 79,
+   "views": 77995,
+   "likes": 998,
+   "bookmarks": 731,
+   "views_checked_at": "2026-12-23T01:17:24.163Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135149557986279424/img/YMR2zk5YCO6iJSC1.jpg",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Motion"
    ],
    "reference_assets": true,
    "prompt": null,
@@ -29703,6 +29826,44 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135100519911719021",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "Blender 圣诞树建模双模型对比",
+    "en": "Blender Christmas tree modeling comparison"
+   },
+   "creator": {
+    "handle": "viktor_com",
+    "name": "Viktor"
+   },
+   "original_post_url": "https://x.com/viktor_com/status/2135100519911719021",
+   "posted_at": "2026-12-21T19:50:06.000Z",
+   "language": "en",
+   "duration_seconds": 30,
+   "views": 66652,
+   "likes": 168,
+   "bookmarks": 64,
+   "views_checked_at": "2026-12-23T01:17:24.163Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135099108075487232/img/ZT3vd6FdoNFCJ_56.jpg",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Viktor",
+    "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/viktor_com/status/2135100526807384515",
+    "length": 1092,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2135100519911719021"
+   },
    "resources": []
   },
   {
@@ -41754,6 +41915,34 @@
     "Gemini Neon"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2134995501288477148",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "洛杉矶全城3D建筑漫游",
+    "en": "Los Angeles 3D city flythrough"
+   },
+   "creator": {
+    "handle": "Kaiven_official",
+    "name": "Kaiven"
+   },
+   "original_post_url": "https://x.com/Kaiven_official/status/2134995501288477148",
+   "posted_at": "2026-12-21T12:52:48.000Z",
+   "language": "en",
+   "duration_seconds": 38,
+   "views": 43984,
+   "likes": 530,
+   "bookmarks": 543,
+   "views_checked_at": "2026-12-23T09:24:23.430Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134993798619086848/img/1wiasMT_VKy2hk-W.jpg",
+   "tools_reported": [],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -54361,6 +54550,41 @@
    "resources": []
   },
   {
+   "id": "2134643591746113703",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "五款设计工具中生成的音乐播放器界面",
+    "en": "Music player UI built in five design tools"
+   },
+   "creator": {
+    "handle": "jrgarciadev",
+    "name": "Junior García"
+   },
+   "original_post_url": "https://x.com/jrgarciadev/status/2134643591746113703",
+   "posted_at": "2026-12-20T13:34:26.000Z",
+   "language": "en",
+   "duration_seconds": 18,
+   "views": 28699,
+   "likes": 172,
+   "bookmarks": 298,
+   "views_checked_at": "2026-12-23T09:24:23.430Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134643241039298560/img/UyNxfXI3sqX_u6A1.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Cape",
+    "Paper",
+    "Figma",
+    "Pen.dev",
+    "Elyx"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2121755214977875978",
    "models": [
     "opus-5.5"
@@ -59016,40 +59240,6 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2109921454422622208/img/iJGnN_DQKsGzGIAO.jpg",
    "tools_reported": [
     "Blender"
-   ],
-   "reference_assets": false,
-   "prompt": null,
-   "resources": []
-  },
-  {
-   "id": "2134643591746113703",
-   "models": [
-    "opus-5.5"
-   ],
-   "category": "comparison",
-   "title": {
-    "zh": "五款设计工具同提示词对比测试",
-    "en": "Five design tools side-by-side test"
-   },
-   "creator": {
-    "handle": "jrgarciadev",
-    "name": "Junior García"
-   },
-   "original_post_url": "https://x.com/jrgarciadev/status/2134643591746113703",
-   "posted_at": "2026-12-20T13:34:26.000Z",
-   "language": "en",
-   "duration_seconds": 18,
-   "views": 25465,
-   "likes": 172,
-   "bookmarks": 295,
-   "views_checked_at": "2026-12-22T07:38:45.163Z",
-   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134643241039298560/img/UyNxfXI3sqX_u6A1.jpg",
-   "tools_reported": [
-    "Cape",
-    "Paper",
-    "Figma",
-    "Pen.dev",
-    "Elyx"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -77284,6 +77474,36 @@
    "resources": []
   },
   {
+   "id": "2134693994093330687",
+   "models": [
+    "sonnet-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "骑车鹈鹕 3D 体素场景对比",
+    "en": "3D voxel pelican on bike comparison"
+   },
+   "creator": {
+    "handle": "filicroval",
+    "name": "filipe"
+   },
+   "original_post_url": "https://x.com/filicroval/status/2134693994093330687",
+   "posted_at": "2026-12-20T16:54:43.000Z",
+   "language": "en",
+   "duration_seconds": 34,
+   "views": 15596,
+   "likes": 179,
+   "bookmarks": 77,
+   "views_checked_at": "2026-12-23T09:24:23.430Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134693881904074752/img/HnsjAqx1gZ8U7Of7.jpg",
+   "tools_reported": [
+    "Mistral 5 Flash"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2126728690222403873",
    "models": [
     "opus-5.5"
@@ -77919,37 +78139,6 @@
    "resources": []
   },
   {
-   "id": "2134693994093330687",
-   "models": [
-    "sonnet-5.5"
-   ],
-   "category": "comparison",
-   "title": {
-    "zh": "骑车体素鹈鹕 3D 效果对比",
-    "en": "3D voxel pelican on a bike comparison"
-   },
-   "creator": {
-    "handle": "filicroval",
-    "name": "filipe"
-   },
-   "original_post_url": "https://x.com/filicroval/status/2134693994093330687",
-   "posted_at": "2026-12-20T16:54:43.000Z",
-   "language": "en",
-   "duration_seconds": 34,
-   "views": 15347,
-   "likes": 176,
-   "bookmarks": 76,
-   "views_checked_at": "2026-12-22T07:38:45.163Z",
-   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134693881904074752/img/HnsjAqx1gZ8U7Of7.jpg",
-   "tools_reported": [
-    "Mistral 5 Flash",
-    "Hyperflare"
-   ],
-   "reference_assets": false,
-   "prompt": null,
-   "resources": []
-  },
-  {
    "id": "2102689172955783211",
    "models": [
     "opus-5.5"
@@ -78401,6 +78590,36 @@
    "views_checked_at": "2026-12-21T10:10:40.914Z",
    "thumbnail_url": "https://pbs.twimg.com/media/HVAsjELW0AAwT6p.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135118193253380154",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "三角龙生成效果对比",
+    "en": "Triceratops build comparison"
+   },
+   "creator": {
+    "handle": "alexmichael",
+    "name": "Alex"
+   },
+   "original_post_url": "https://x.com/alexmichael/status/2135118193253380154",
+   "posted_at": "2026-12-21T21:00:20.000Z",
+   "language": "en",
+   "duration_seconds": 10,
+   "views": 15116,
+   "likes": 303,
+   "bookmarks": 44,
+   "views_checked_at": "2026-12-23T09:24:23.430Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135117972280631296/img/GCn5QFBARimrgyOf.jpg",
+   "tools_reported": [
+    "Claude Opus 5.6"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -94398,6 +94617,43 @@
    "resources": []
   },
   {
+   "id": "2135035073749790824",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "雅加达环岛3D场景模型对比",
+    "en": "Bundaran HI 3D scene model comparison"
+   },
+   "creator": {
+    "handle": "ridark_eth",
+    "name": "Ridark"
+   },
+   "original_post_url": "https://x.com/ridark_eth/status/2135035073749790824",
+   "posted_at": "2026-12-21T15:30:03.000Z",
+   "language": "en",
+   "duration_seconds": 15,
+   "views": 9527,
+   "likes": 203,
+   "bookmarks": 57,
+   "views_checked_at": "2026-12-23T09:24:23.430Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135033408224968704/img/NcrGlAOuz_AArXSQ.jpg",
+   "tools_reported": [
+    "Gemini 4 Carbon",
+    "Astra 6.3"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/ridark_eth/status/2135035073749790824",
+    "length": 28,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2135035073749790824"
+   },
+   "resources": []
+  },
+  {
    "id": "2126548961855246716",
    "models": [
     "opus-5.5"
@@ -102179,10 +102435,10 @@
    "models": [
     "opus-5.5"
    ],
-   "category": "product",
+   "category": "education",
    "title": {
-    "zh": "移动端单次生成作品演示",
-    "en": "Mobile one-shot creation demo"
+    "zh": "递归自我改进增长模拟",
+    "en": "Recursive self-improvement growth simulation"
    },
    "creator": {
     "handle": "LarryPanozzo",
@@ -102192,10 +102448,10 @@
    "posted_at": "2026-12-19T19:25:20.000Z",
    "language": "en",
    "duration_seconds": 92,
-   "views": 7091,
+   "views": 7129,
    "likes": 107,
    "bookmarks": 25,
-   "views_checked_at": "2026-12-22T07:35:01.525Z",
+   "views_checked_at": "2026-12-23T09:24:23.430Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134369465030578176/img/7h33h8dbeKB5mmN3.jpg",
    "tools_reported": [],
    "reference_assets": false,
@@ -104463,6 +104719,36 @@
    "resources": []
   },
   {
+   "id": "2135121595001876557",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "行走王国项目模型对比",
+    "en": "Walking Kingdom model comparison"
+   },
+   "creator": {
+    "handle": "AiBattle_",
+    "name": "AiBattle"
+   },
+   "original_post_url": "https://x.com/AiBattle_/status/2135121595001876557",
+   "posted_at": "2026-12-21T21:13:51.000Z",
+   "language": "en",
+   "duration_seconds": 25,
+   "views": 6037,
+   "likes": 148,
+   "bookmarks": 16,
+   "views_checked_at": "2026-12-23T09:24:23.430Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135121148236976128/img/HcHx6ZTAuUuFx5yK.jpg",
+   "tools_reported": [
+    "Claude Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2118002649929056373",
    "models": [
     "fable-5.5"
@@ -105432,6 +105718,36 @@
    "views_checked_at": "2026-12-21T10:10:40.914Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2105756947442257920/img/oLyYXG6pv6p-S7eC.jpg",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2134799675966317017",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "玻璃罐中的海洋3D场景",
+    "en": "Ocean in a glass jar 3D scene"
+   },
+   "creator": {
+    "handle": "azygod",
+    "name": "beko"
+   },
+   "original_post_url": "https://x.com/azygod/status/2134799675966317017",
+   "posted_at": "2026-12-20T23:54:40.000Z",
+   "language": "en",
+   "duration_seconds": 12,
+   "views": 5023,
+   "likes": 196,
+   "bookmarks": 65,
+   "views_checked_at": "2026-12-23T09:24:23.430Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134799491370815488/img/aTOqIVCBfyJTKNzL.jpg",
+   "tools_reported": [
+    "Three.js"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []

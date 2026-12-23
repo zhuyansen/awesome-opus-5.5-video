@@ -1,6 +1,6 @@
 # Product demos & ads
 
-305 works, 53 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+304 works, 53 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -298,7 +298,6 @@
 | [Product promo video via custom Skill](https://x.com/berryxia/status/2103419787565216023) | Opus 5.5 | [@berryxia](https://x.com/berryxia) | 1:01 | — |
 | [Auto-generated feature demo videos](https://x.com/okkshitij/status/2103570489071608061) | Opus 5.5 | [@okkshitij](https://x.com/okkshitij) | 0:37 | — |
 | [Foreign drama series intro video](https://x.com/hAru_mAki_ch/status/2103789217147240824) | Opus 5.5 | [@hAru_mAki_ch](https://x.com/hAru_mAki_ch) | 0:15 | — |
-| [Mobile one-shot creation demo](https://x.com/LarryPanozzo/status/2134369510182256712) | Opus 5.5 | [@LarryPanozzo](https://x.com/LarryPanozzo) | 1:32 | — |
 | [Hover-flip artwork gallery](https://x.com/gabriell_lab/status/2112520073378488501) | Opus 5.5 | [@gabriell_lab](https://x.com/gabriell_lab) | 0:11 | — |
 | [Figma-style design tool for a fitness app](https://x.com/diegoarias941/status/2120755778810269834) | Opus 5.5 | [@diegoarias941](https://x.com/diegoarias941) | 0:21 | — |
 | [App visual built from a single icon asset](https://x.com/career_koumei/status/2103703814562087156) | Opus 5.5 | [@career_koumei](https://x.com/career_koumei) | 0:15 | — |

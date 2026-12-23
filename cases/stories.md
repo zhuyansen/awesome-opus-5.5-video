@@ -1,6 +1,6 @@
 # Characters & stories
 
-298 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+299 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -57,6 +57,7 @@
 | [Comedic cel-layered animation on shrinking budgets](https://x.com/nakazakifam/status/2127657602318270867) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 1:12 | — |
 | [Animation depicting Opus vs Astra rivalry](https://x.com/aollivier82/status/2103933824606613818) | Opus 5.5 | [@aollivier82](https://x.com/aollivier82) | 0:36 | — |
 | [Hyperpop music video based on The Commanding Heights](https://x.com/zealcaiden/status/2117359490257629331) | Opus 5.5 | [@zealcaiden](https://x.com/zealcaiden) | 2:25 | — |
+| [God's-eye view AI video](https://x.com/shironagasu_ai/status/2134989603786596681) | Opus 5.5 | [@shironagasu_ai](https://x.com/shironagasu_ai) | 0:36 | — |
 | [Milo's River Crossing](https://x.com/HeyAbhishek/status/2106369769956065518) | Opus 5.5 | [@HeyAbhishek](https://x.com/HeyAbhishek) | 0:30 | — |
 | [Philosophical short video on purpose of life](https://x.com/HarveenChadha/status/2102591280538644596) | Opus 5.5 | [@HarveenChadha](https://x.com/HarveenChadha) | 0:39 | — |
 | [Day in the life of Claude animation](https://x.com/ishuagra02/status/2106045364868419727) | Fable 5.5 (preview) | [@ishuagra02](https://x.com/ishuagra02) | 1:31 | — |
