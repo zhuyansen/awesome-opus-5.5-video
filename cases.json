@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-23T09:24:23.430Z",
- "updated_at": "2026-12-23T09:24:23.430Z",
+ "stats_checked_at": "2026-12-24T01:17:31.000Z",
+ "updated_at": "2026-12-24T01:17:31.000Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -26434,6 +26434,39 @@
    "resources": []
   },
   {
+   "id": "2135356369926504842",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "7x7魔方求解竞速对比",
+    "en": "7x7 cube solving race comparison"
+   },
+   "creator": {
+    "handle": "low_perplexity",
+    "name": "Arthur"
+   },
+   "original_post_url": "https://x.com/low_perplexity/status/2135356369926504842",
+   "posted_at": "2026-12-22T12:46:46.000Z",
+   "language": "en",
+   "duration_seconds": 24,
+   "views": 75928,
+   "likes": 128,
+   "bookmarks": 54,
+   "views_checked_at": "2026-12-23T17:50:11.522Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135356153651421184/img/bG2eyRQo5booTZcn.jpg",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "GPT-6.3 Astra",
+    "DeepSeek V4.1",
+    "DeepSeek Flash"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2131791562455785732",
    "models": [
     "opus-5.5"
@@ -32145,6 +32178,38 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2105116237101727744/img/YCWTr31SyFk8jsKY.jpg",
    "tools_reported": [
     "Suno"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135220609164697600",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "四款模型同提示词演示对比",
+    "en": "Four-way model demo comparison"
+   },
+   "creator": {
+    "handle": "AI_masaou",
+    "name": "まさお@AI駆動開発"
+   },
+   "original_post_url": "https://x.com/AI_masaou/status/2135220609164697600",
+   "posted_at": "2026-12-22T03:47:18.000Z",
+   "language": "ja",
+   "duration_seconds": 129,
+   "views": 60999,
+   "likes": 148,
+   "bookmarks": 79,
+   "views_checked_at": "2026-12-23T17:50:11.522Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135220564080070656/img/u6XeE_OYBz8ufBxs.jpg",
+   "tools_reported": [
+    "Claude Sonnet 5.6",
+    "Claude Opus 5.6",
+    "GPT-6.3 Astra"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -49209,6 +49274,36 @@
    "resources": []
   },
   {
+   "id": "2135274767217209712",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "MMORPG弓箭手职业原型",
+    "en": "MMORPG archer class prototype"
+   },
+   "creator": {
+    "handle": "OmedVibeCodes",
+    "name": "OmedTheVibeCoder"
+   },
+   "original_post_url": "https://x.com/OmedVibeCodes/status/2135274767217209712",
+   "posted_at": "2026-12-22T07:22:30.000Z",
+   "language": "en",
+   "duration_seconds": 18,
+   "views": 34067,
+   "likes": 324,
+   "bookmarks": 126,
+   "views_checked_at": "2026-12-23T17:50:11.522Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135274039979442176/img/RNvUMgCibPz3QVSI.jpg",
+   "tools_reported": [
+    "Astra 6.3"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2132923586759557486",
    "models": [
     "opus-5.5"
@@ -60257,6 +60352,44 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135257125807177826",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "新宿黄昏航拍3D场景对比",
+    "en": "Shinjuku dusk aerial 3D comparison"
+   },
+   "creator": {
+    "handle": "kgsi",
+    "name": "こぎそ / Kogiso"
+   },
+   "original_post_url": "https://x.com/kgsi/status/2135257125807177826",
+   "posted_at": "2026-12-22T06:12:24.000Z",
+   "language": "ja",
+   "duration_seconds": 25,
+   "views": 24433,
+   "likes": 205,
+   "bookmarks": 130,
+   "views_checked_at": "2026-12-23T17:50:11.522Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135256594485325824/img/Cg1mhjNI35sh3_UI.jpg",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Blender",
+    "ffmpeg"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/kgsi/status/2135261687028887750",
+    "length": 1384,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2135257125807177826"
+   },
    "resources": []
   },
   {
@@ -86111,6 +86244,36 @@
    "resources": []
   },
   {
+   "id": "2135402841799815623",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "同一提示词下两代模型的设计输出对比",
+    "en": "Same-prompt design output from two model versions"
+   },
+   "creator": {
+    "handle": "blueemi99",
+    "name": "bluedev"
+   },
+   "original_post_url": "https://x.com/blueemi99/status/2135402841799815623",
+   "posted_at": "2026-12-22T15:51:26.000Z",
+   "language": "en",
+   "duration_seconds": 53,
+   "views": 12384,
+   "likes": 232,
+   "bookmarks": 153,
+   "views_checked_at": "2026-12-23T17:50:11.522Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135381739795095552/img/7mv8wwgtgkEyiiIy.jpg",
+   "tools_reported": [
+    "Claude Opus 5.6"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103923805098070477",
    "models": [
     "opus-5.5"
@@ -87064,6 +87227,37 @@
    "tools_reported": [
     "Seedance 2.5",
     "Vidfield.ai"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135539170278027660",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "钣金零件套件设计对比",
+    "en": "Sheet metal parts kit design comparison"
+   },
+   "creator": {
+    "handle": "OSHBuilt",
+    "name": "Caleb (OSH Cut)"
+   },
+   "original_post_url": "https://x.com/OSHBuilt/status/2135539170278027660",
+   "posted_at": "2026-12-23T00:53:09.000Z",
+   "language": "en",
+   "duration_seconds": 47,
+   "views": 12085,
+   "likes": 269,
+   "bookmarks": 73,
+   "views_checked_at": "2026-12-24T01:17:31.000Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135539017710219264/img/lbg7yXu--EesIb3A.jpg",
+   "tools_reported": [
+    "Opus 5.6",
+    "OSH Cut MCP"
    ],
    "reference_assets": true,
    "prompt": null,
@@ -98795,6 +98989,34 @@
    "bookmarks": 48,
    "views_checked_at": "2026-12-21T10:10:40.914Z",
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2114128473966964736/img/UUR7IWAZ5QfMD7br.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135326272154956076",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "motion",
+   "title": {
+    "zh": "应用引导页界面设计展示",
+    "en": "Mobile app onboarding flow UI"
+   },
+   "creator": {
+    "handle": "BreejeAnadkat",
+    "name": "Breeje Anadkat"
+   },
+   "original_post_url": "https://x.com/BreejeAnadkat/status/2135326272154956076",
+   "posted_at": "2026-12-22T10:47:10.000Z",
+   "language": "en",
+   "duration_seconds": 14,
+   "views": 8248,
+   "likes": 171,
+   "bookmarks": 167,
+   "views_checked_at": "2026-12-23T17:50:11.522Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135325073347379200/img/kceunDqjrXQATSyn.jpg",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,

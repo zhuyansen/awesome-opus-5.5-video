@@ -1,6 +1,6 @@
 # 游戏
 
-共 536 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 537 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -266,6 +266,7 @@
 | [我的世界风格浏览器游戏](https://x.com/oviniciuslana/status/2103086714772463953) | Opus 5.5 | [@oviniciuslana](https://x.com/oviniciuslana) | 1:05 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2103086714772463953) |
 | [浏览器MMORPG角色素材与动画制作流程](https://x.com/kokushing/status/2112114532763963615) | Opus 5.5 | [@kokushing](https://x.com/kokushing) | 2:21 | — |
 | [用Opus和Blender制作的Roblox地图](https://x.com/jakebball11/status/2107762259170918872) | Opus 5.5 | [@jakebball11](https://x.com/jakebball11) | 0:45 | — |
+| [MMORPG弓箭手职业原型](https://x.com/OmedVibeCodes/status/2135274767217209712) | Opus 5.5 | [@OmedVibeCodes](https://x.com/OmedVibeCodes) | 0:18 | — |
 | [用Opus 5.5制作的整活小游戏](https://x.com/yoneapp/status/2103741544365007124) | Opus 5.5 | [@yoneapp](https://x.com/yoneapp) | 0:46 | — |
 | [基于视频动作的虚幻引擎 Boss 战](https://x.com/CanItCode/status/2115143705342382159) | Opus 5.5 | [@CanItCode](https://x.com/CanItCode) | 0:25 | — |
 | [音乐主题驾驶游戏演示](https://x.com/merttcanc/status/2103571973343252562) | Opus 5.5 | [@merttcanc](https://x.com/merttcanc) | 1:46 | — |

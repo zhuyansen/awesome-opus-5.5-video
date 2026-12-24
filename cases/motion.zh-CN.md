@@ -1,6 +1,6 @@
 # 动效设计
 
-共 400 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 401 个作品，其中 97 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -371,6 +371,7 @@
 | [Lumno 官网功能演示 SVG 动画](https://x.com/Kubai087/status/2113241980268593422) | Opus 5.5 | [@Kubai087](https://x.com/Kubai087) | 1:07 | — |
 | [PUNCTUM点阵字体互动网站](https://x.com/sundyme/status/2107108673407627533) | Opus 5.5 | [@sundyme](https://x.com/sundyme) | 1:06 | — |
 | [抽象元素动画](https://x.com/csaba_kissi/status/2121665294875894082) | Opus 5.5 | [@csaba_kissi](https://x.com/csaba_kissi) | 0:25 | — |
+| [应用引导页界面设计展示](https://x.com/BreejeAnadkat/status/2135326272154956076) | Opus 5.5 | [@BreejeAnadkat](https://x.com/BreejeAnadkat) | 0:14 | — |
 | [单条提示词生成的网页设计](https://x.com/alexroyhe/status/2131953541573149106) | Opus 5.5 | [@alexroyhe](https://x.com/alexroyhe) | 0:06 | — |
 | [146个机器人的黑灯工厂动画](https://x.com/0xwhrrari/status/2114703675264291003) | Opus 5.5 | [@0xwhrrari](https://x.com/0xwhrrari) | 0:21 | — |
 | [After Effects 风格动画效果展示](https://x.com/nakazakifam/status/2114202745636852063) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:24 | — |

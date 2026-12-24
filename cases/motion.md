@@ -1,6 +1,6 @@
 # Motion graphics & UI
 
-400 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+401 works, 97 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -371,6 +371,7 @@
 | [Lumno website SVG feature demo animations](https://x.com/Kubai087/status/2113241980268593422) | Opus 5.5 | [@Kubai087](https://x.com/Kubai087) | 1:07 | — |
 | [PUNCTUM dot font interactive site](https://x.com/sundyme/status/2107108673407627533) | Opus 5.5 | [@sundyme](https://x.com/sundyme) | 1:06 | — |
 | [Abstract element animation](https://x.com/csaba_kissi/status/2121665294875894082) | Opus 5.5 | [@csaba_kissi](https://x.com/csaba_kissi) | 0:25 | — |
+| [Mobile app onboarding flow UI](https://x.com/BreejeAnadkat/status/2135326272154956076) | Opus 5.5 | [@BreejeAnadkat](https://x.com/BreejeAnadkat) | 0:14 | — |
 | [One-prompt generated website design](https://x.com/alexroyhe/status/2131953541573149106) | Opus 5.5 | [@alexroyhe](https://x.com/alexroyhe) | 0:06 | — |
 | [Animated dark factory with 146 robot workers](https://x.com/0xwhrrari/status/2114703675264291003) | Opus 5.5 | [@0xwhrrari](https://x.com/0xwhrrari) | 0:21 | — |
 | [After Effects-style animation effects showcase](https://x.com/nakazakifam/status/2114202745636852063) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:24 | — |
