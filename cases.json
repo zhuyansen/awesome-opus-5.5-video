@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-24T01:17:31.000Z",
- "updated_at": "2026-12-24T01:17:31.000Z",
+ "stats_checked_at": "2026-12-25T01:17:22.575Z",
+ "updated_at": "2026-12-25T01:17:22.575Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -39277,6 +39277,38 @@
    "resources": []
   },
   {
+   "id": "2135689613390008531",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "中等与超高推理强度作品对比",
+    "en": "Medium vs extra-high effort work comparison"
+   },
+   "creator": {
+    "handle": "siogames_",
+    "name": "しおがめず"
+   },
+   "original_post_url": "https://x.com/siogames_/status/2135689613390008531",
+   "posted_at": "2026-12-23T10:50:57.000Z",
+   "language": "ja",
+   "duration_seconds": 93,
+   "views": 47323,
+   "likes": 387,
+   "bookmarks": 383,
+   "views_checked_at": "2026-12-25T01:17:22.575Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135689490706616321/img/FCyiOjxqr0bpxdsp.jpg",
+   "tools_reported": [
+    "Claude Code",
+    "Opus 5.6",
+    "Astra 6.3"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2120520207886061679",
    "models": [
     "opus-5.5"
@@ -49481,6 +49513,38 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2103741457819684864/img/GhEwGgGak7ACAjgv.jpg",
    "tools_reported": [],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135559028319342786",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "视频剪辑效果多模型对比",
+    "en": "Video editing harness comparison"
+   },
+   "creator": {
+    "handle": "motion_so",
+    "name": "Motion"
+   },
+   "original_post_url": "https://x.com/motion_so/status/2135559028319342786",
+   "posted_at": "2026-12-23T02:12:03.000Z",
+   "language": "en",
+   "duration_seconds": 32,
+   "views": 33832,
+   "likes": 392,
+   "bookmarks": 375,
+   "views_checked_at": "2026-12-25T01:17:22.575Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135457435712425984/img/vvqBctACXUlxeI7U.jpg",
+   "tools_reported": [
+    "Opus 5.6",
+    "GPT 6.3 Astra",
+    "Motion"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -77899,6 +77963,39 @@
    "resources": []
   },
   {
+   "id": "2135753467842998612",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "UE5体素沙盒游戏原型",
+    "en": "Voxel sandbox game prototype in UE5"
+   },
+   "creator": {
+    "handle": "vinicortezart",
+    "name": "/ Vini Cortez"
+   },
+   "original_post_url": "https://x.com/vinicortezart/status/2135753467842998612",
+   "posted_at": "2026-12-23T15:04:41.000Z",
+   "language": "en",
+   "duration_seconds": 48,
+   "views": 15511,
+   "likes": 322,
+   "bookmarks": 108,
+   "views_checked_at": "2026-12-25T01:17:22.575Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135752010834026497/img/dv9jjv2_fCocRs79.jpg",
+   "tools_reported": [
+    "Unreal Engine 5",
+    "Opus 5.6",
+    "Fable 5.2",
+    "Astra 6.3"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2107445210011849103",
    "models": [
     "opus-5.5"
@@ -88020,6 +88117,36 @@
    "resources": []
   },
   {
+   "id": "2135787040977621416",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "赛车物理任务并排对比",
+    "en": "Car racing physics task side by side"
+   },
+   "creator": {
+    "handle": "pr0mptcat",
+    "name": "PromptCat"
+   },
+   "original_post_url": "https://x.com/pr0mptcat/status/2135787040977621416",
+   "posted_at": "2026-12-23T17:18:06.000Z",
+   "language": "en",
+   "duration_seconds": 75,
+   "views": 11887,
+   "likes": 137,
+   "bookmarks": 15,
+   "views_checked_at": "2026-12-25T01:17:22.575Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135785049521795072/img/jGlij4pRCIGal-4d.jpg",
+   "tools_reported": [
+    "MiniMax M4"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103879008261931055",
    "models": [
     "opus-5.5"
@@ -90029,6 +90156,37 @@
    "resources": []
   },
   {
+   "id": "2135757507280949325",
+   "models": [
+    "haiku-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "热气球节场景效果对比",
+    "en": "Balloon festival scene comparison"
+   },
+   "creator": {
+    "handle": "ridark_eth",
+    "name": "Ridark"
+   },
+   "original_post_url": "https://x.com/ridark_eth/status/2135757507280949325",
+   "posted_at": "2026-12-23T15:20:44.000Z",
+   "language": "en",
+   "duration_seconds": 16,
+   "views": 11230,
+   "likes": 146,
+   "bookmarks": 37,
+   "views_checked_at": "2026-12-25T01:17:22.575Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135757324505481216/img/26MY4_cqwYpHAp6Z.jpg",
+   "tools_reported": [
+    "Sonnet 5.6",
+    "Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2115473687466201208",
    "models": [
     "opus-5.5"
@@ -90144,6 +90302,36 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127241111135727616/img/VICLffZ3xYXJk1EN.jpg",
    "tools_reported": [],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135849009571148168",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "同参考图生成效果对比",
+    "en": "Visual reference generation comparison"
+   },
+   "creator": {
+    "handle": "metapreston",
+    "name": "Preston"
+   },
+   "original_post_url": "https://x.com/metapreston/status/2135849009571148168",
+   "posted_at": "2026-12-23T21:24:20.000Z",
+   "language": "en",
+   "duration_seconds": 82,
+   "views": 11220,
+   "likes": 138,
+   "bookmarks": 84,
+   "views_checked_at": "2026-12-25T01:17:22.575Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135848750166028288/img/uKVNEi24ldASmzfI.jpg",
+   "tools_reported": [
+    "Opus 5.6"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },

@@ -1,6 +1,6 @@
 # Model comparisons
 
-748 works, 228 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+753 works, 228 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -279,6 +279,7 @@
 | [5x5 Rubik's cube solving comparison](https://x.com/low_perplexity/status/2133274127985258816) | Opus 5.5 | [@low_perplexity](https://x.com/low_perplexity) | 0:25 | — |
 | [Mario 3D test: Gemini 4 Argon vs Opus 5.5](https://x.com/luckeyfaraday/status/2110087305163854042) | Opus 5.5 / Sonnet 5.5 | [@luckeyfaraday](https://x.com/luckeyfaraday) | 0:24 | — |
 | [Rocket launch scene comparison](https://x.com/Bhavani_00007/status/2119902204320780676) | Opus 5.5 | [@Bhavani_00007](https://x.com/Bhavani_00007) | 0:25 | — |
+| [Medium vs extra-high effort work comparison](https://x.com/siogames_/status/2135689613390008531) | Opus 5.5 | [@siogames_](https://x.com/siogames_) | 1:33 | — |
 | [Arctic icebreaker generation comparison](https://x.com/Lummox_eth/status/2120520207886061679) | Opus 5.5 | [@Lummox_eth](https://x.com/Lummox_eth) | 0:10 | — |
 | [Bird to panther single-shot transformation](https://x.com/kinderlayer/status/2115496867681247275) | Opus 5.5 | [@kinderlayer](https://x.com/kinderlayer) | 0:19 | — |
 | [Video generation comparison with Remotion](https://x.com/soareso/status/2124284345263559127) | Opus 5.5 | [@soareso](https://x.com/soareso) | 0:06 | — |
@@ -352,6 +353,7 @@
 | [Interstellar Video: Opus 5.5 vs GPT-6.1 Sol Max](https://x.com/ITangieff/status/2106060890407915571) | Opus 5.5 | [@ITangieff](https://x.com/ITangieff) | 0:25 | — |
 | [Multi-model generation benchmark](https://x.com/EnvolDev/status/2118379815464251868) | Sonnet 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
 | [Four-model output comparison](https://x.com/jony_palino/status/2133314735604953096) | Opus 5.5 | [@jony_palino](https://x.com/jony_palino) | 0:14 | — |
+| [Video editing harness comparison](https://x.com/motion_so/status/2135559028319342786) | Opus 5.5 | [@motion_so](https://x.com/motion_so) | 0:32 | — |
 | [Pool party game: GPT 6.1 Sol vs Sonnet 5.5](https://x.com/bijanbowen/status/2105113620891726041) | Sonnet 5.5 | [@bijanbowen](https://x.com/bijanbowen) | 0:18 | — |
 | [Same task run on two models, cost compared](https://x.com/filicroval/status/2111907094668685752) | Opus 5.5 | [@filicroval](https://x.com/filicroval) | 0:41 | — |
 | [3D grocery scene comparison](https://x.com/Avenoxai/status/2110249491140071834) | Opus 5.5 | [@Avenoxai](https://x.com/Avenoxai) | 0:26 | — |
@@ -661,6 +663,7 @@
 | [Fable and other model comparison](https://x.com/SahilPanhotra/status/2117591930100195752) | Fable 5.5 (preview) | [@SahilPanhotra](https://x.com/SahilPanhotra) | 1:21 | — |
 | [Four-model image comparison](https://x.com/abhinavflac/status/2105300298483019839) | Opus 5.5 / Sonnet 5.5 | [@abhinavflac](https://x.com/abhinavflac) | 0:28 | — |
 | [Night forest website with fireflies comparison](https://x.com/keydol123/status/2112648375619502411) | Opus 5.5 | [@keydol123](https://x.com/keydol123) | 0:24 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112648375619502411) |
+| [Car racing physics task side by side](https://x.com/pr0mptcat/status/2135787040977621416) | Opus 5.5 | [@pr0mptcat](https://x.com/pr0mptcat) | 1:15 | — |
 | [Fawnbench 3D modeling comparison](https://x.com/fawnunwrap/status/2122809542660825292) | Opus 5.5 | [@fawnunwrap](https://x.com/fawnunwrap) | 0:16 | — |
 | [AI model jet dogfight comparison](https://x.com/RafaCrackYT/status/2112929520239996946) | Opus 5.5 | [@RafaCrackYT](https://x.com/RafaCrackYT) | 0:30 | — |
 | [Alpine flight scene benchmark across budget models](https://x.com/EnvolDev/status/2112624894680645801) | Opus 5.5 / Sonnet 5.5 / Haiku 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
@@ -671,7 +674,9 @@
 | [Opus 5.5 vs GPT-6 Astra background generation](https://x.com/EnvolDev/status/2111115013398352298) | Opus 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
 | [Stormbreak Lighthouse scene comparison](https://x.com/EnvolDev/status/2123091774520623462) | Opus 5.5 | [@EnvolDev](https://x.com/EnvolDev) | 0:25 | — |
 | [Side-by-side build test in Devin](https://x.com/Da7_Tech/status/2117033509470839233) | Sonnet 5.5 | [@Da7_Tech](https://x.com/Da7_Tech) | 0:25 | — |
+| [Balloon festival scene comparison](https://x.com/ridark_eth/status/2135757507280949325) | Haiku 5.5 | [@ridark_eth](https://x.com/ridark_eth) | 0:16 | — |
 | [Four-model test of a stone hand pump pumping water](https://x.com/kinderlayer/status/2115039207856988553) | Opus 5.5 | [@kinderlayer](https://x.com/kinderlayer) | 0:13 | — |
+| [Visual reference generation comparison](https://x.com/metapreston/status/2135849009571148168) | Opus 5.5 | [@metapreston](https://x.com/metapreston) | 1:22 | — |
 | [Jelly kingdom scene: Opus vs GPT-6 Astra](https://x.com/vib3coded/status/2108649845405929924) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2108649845405929924) |
 | [Blender campfire scene: Opus vs GPT-6](https://x.com/MrTacticalX/status/2111633479599272435) | Opus 5.5 | [@MrTacticalX](https://x.com/MrTacticalX) | 0:20 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111633479599272435) |
 | [Three.js scene across three models](https://x.com/AI_Screening/status/2111112282583548122) | Opus 5.5 | [@AI_Screening](https://x.com/AI_Screening) | 0:14 | — |

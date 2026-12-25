@@ -1,6 +1,6 @@
 # 游戏
 
-共 537 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 538 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -395,6 +395,7 @@
 | [浮空岛像素风F1赛车游戏](https://x.com/vib3coded/status/2117913818252644522) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2117913818252644522) |
 | [重放编程会话数据的芯片工厂模拟](https://x.com/anxuanng/status/2116466573846438062) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:25 | — |
 | [像素风格肉鸽小游戏](https://x.com/KanaWorks_AI/status/2103691326088962290) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:36 | — |
+| [UE5体素沙盒游戏原型](https://x.com/vinicortezart/status/2135753467842998612) | Opus 5.5 | [@vinicortezart](https://x.com/vinicortezart) | 0:48 | — |
 | [可游玩的硬件光追光照测试](https://x.com/wizardbrainz/status/2118022708688728077) | Opus 5.5 | [@wizardbrainz](https://x.com/wizardbrainz) | 0:46 | — |
 | [模块化机甲多人射击游戏](https://x.com/MeticulAi/status/2114414035726692735) | Opus 5.5 | [@MeticulAi](https://x.com/MeticulAi) | 2:19 | — |
 | [开放世界武士风格游戏原型](https://x.com/ilseccoz/status/2107099373251239970) | Opus 5.5 | [@ilseccoz](https://x.com/ilseccoz) | 1:40 | — |

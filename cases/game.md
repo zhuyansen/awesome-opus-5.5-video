@@ -1,6 +1,6 @@
 # Games
 
-537 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+538 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -395,6 +395,7 @@
 | [Pixel-art Formula 1 game on a floating island](https://x.com/vib3coded/status/2117913818252644522) | Sonnet 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117913818252644522) |
 | [Chip fab simulation replaying Claude Code sessions](https://x.com/anxuanng/status/2116466573846438062) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:25 | — |
 | [Pixel-art roguelike mini game](https://x.com/KanaWorks_AI/status/2103691326088962290) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:36 | — |
+| [Voxel sandbox game prototype in UE5](https://x.com/vinicortezart/status/2135753467842998612) | Opus 5.5 | [@vinicortezart](https://x.com/vinicortezart) | 0:48 | — |
 | [Playable hardware ray-traced lighting test](https://x.com/wizardbrainz/status/2118022708688728077) | Opus 5.5 | [@wizardbrainz](https://x.com/wizardbrainz) | 0:46 | — |
 | [Modular mech multiplayer shooter](https://x.com/MeticulAi/status/2114414035726692735) | Opus 5.5 | [@MeticulAi](https://x.com/MeticulAi) | 2:19 | — |
 | [Open-world samurai-style game prototype](https://x.com/ilseccoz/status/2107099373251239970) | Opus 5.5 | [@ilseccoz](https://x.com/ilseccoz) | 1:40 | — |
