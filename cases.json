@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-25T01:17:22.575Z",
- "updated_at": "2026-12-25T01:17:22.575Z",
+ "stats_checked_at": "2026-12-26T01:17:36.826Z",
+ "updated_at": "2026-12-26T01:17:36.826Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -22807,6 +22807,34 @@
     "GPT6-Astra"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2136227803574214807",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "两个模型版本的动漫短片对比",
+    "en": "Anime clips compared across two model versions"
+   },
+   "creator": {
+    "handle": "aixeltf",
+    "name": "Aixel"
+   },
+   "original_post_url": "https://x.com/aixeltf/status/2136227803574214807",
+   "posted_at": "2026-12-24T22:29:32.000Z",
+   "language": "en",
+   "duration_seconds": 45,
+   "views": 89284,
+   "likes": 144,
+   "bookmarks": 85,
+   "views_checked_at": "2026-12-26T01:17:36.826Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136227431467962368/img/s2TUD9-nfohy19Cs.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -50346,6 +50374,43 @@
    "resources": []
   },
   {
+   "id": "2136158514049687742",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "comparison",
+   "title": {
+    "zh": "用 Python 在 Blender 中建模角色的并排对比",
+    "en": "Blender character modeled with Python, side by side"
+   },
+   "creator": {
+    "handle": "kryneeex",
+    "name": "Krynex"
+   },
+   "original_post_url": "https://x.com/kryneeex/status/2136158514049687742",
+   "posted_at": "2026-12-24T17:54:12.000Z",
+   "language": "en",
+   "duration_seconds": 27,
+   "views": 32764,
+   "likes": 203,
+   "bookmarks": 231,
+   "views_checked_at": "2026-12-26T01:17:36.826Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136158447263473664/img/XddG-r2wwio-X-OW.jpg",
+   "tools_reported": [
+    "Blender",
+    "Python"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/kryneeex/status/2136158547545075896",
+    "length": 1156,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2136158514049687742"
+   },
+   "resources": []
+  },
+  {
    "id": "2105711106983694560",
    "models": [
     "opus-5.5",
@@ -58146,6 +58211,40 @@
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135978737770680704",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "game",
+   "title": {
+    "zh": "FC 平台 MMC5 扩展芯片射击游戏",
+    "en": "Famicom shoot-em-up game with MMC5 graphics"
+   },
+   "creator": {
+    "handle": "z_zabaglione",
+    "name": "ザバイオーネ"
+   },
+   "original_post_url": "https://x.com/z_zabaglione/status/2135978737770680704",
+   "posted_at": "2026-12-24T05:59:50.000Z",
+   "language": "ja",
+   "duration_seconds": 40,
+   "views": 26357,
+   "likes": 542,
+   "bookmarks": 167,
+   "views_checked_at": "2026-12-26T01:17:36.826Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135978705491275776/img/XuVcdg_F_-3M3uCh.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/z_zabaglione/status/2135978737770680704",
+    "length": 29,
+    "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2135978737770680704"
+   },
    "resources": []
   },
   {

@@ -1,6 +1,6 @@
 # 游戏
 
-共 538 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 539 个作品，其中 67 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -300,6 +300,7 @@
 | [从零构建的我的世界风格游戏](https://x.com/ai_for_success/status/2103699277826740425) | Opus 5.5 | [@ai_for_success](https://x.com/ai_for_success) | 1:32 | — |
 | [一句提示词生成可玩Game Boy场景](https://x.com/numaausaumon/status/2112186912060654023) | Opus 5.5 | [@numaausaumon](https://x.com/numaausaumon) | 1:09 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112186912060654023) |
 | [浏览器魂类石化游戏](https://x.com/geexEARBrjKIXfp/status/2105681004891709752) | Opus 5.5 | [@geexEARBrjKIXfp](https://x.com/geexEARBrjKIXfp) | 0:36 | — |
+| [FC 平台 MMC5 扩展芯片射击游戏](https://x.com/z_zabaglione/status/2135978737770680704) | Opus 5.5 | [@z_zabaglione](https://x.com/z_zabaglione) | 0:40 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2135978737770680704) |
 | [Roblox 中的 Windows 7](https://x.com/foxgamin_/status/2116103363012223217) | Opus 5.5 | [@foxgamin_](https://x.com/foxgamin_) | 0:35 | — |
 | [为新游戏快速搭建的界面](https://x.com/MyCodeCoach/status/2102755825911845128) | Opus 5.5 | [@MyCodeCoach](https://x.com/MyCodeCoach) | 0:24 | [一句话指令](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2102755825911845128) |
 | [永久死亡网络角色扮演游戏 Aestra](https://x.com/M__Houser/status/2115438489995190285) | Opus 5.5 | [@M__Houser](https://x.com/M__Houser) | 0:20 | — |

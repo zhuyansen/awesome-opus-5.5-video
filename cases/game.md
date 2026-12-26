@@ -1,6 +1,6 @@
 # Games
 
-538 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+539 works, 67 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -300,6 +300,7 @@
 | [Minecraft-style clone built from scratch](https://x.com/ai_for_success/status/2103699277826740425) | Opus 5.5 | [@ai_for_success](https://x.com/ai_for_success) | 1:32 | — |
 | [Playable Game Boy scene from one prompt](https://x.com/numaausaumon/status/2112186912060654023) | Opus 5.5 | [@numaausaumon](https://x.com/numaausaumon) | 1:09 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112186912060654023) |
 | [Browser soulslike petrification game](https://x.com/geexEARBrjKIXfp/status/2105681004891709752) | Opus 5.5 | [@geexEARBrjKIXfp](https://x.com/geexEARBrjKIXfp) | 0:36 | — |
+| [Famicom shoot-em-up game with MMC5 graphics](https://x.com/z_zabaglione/status/2135978737770680704) | Opus 5.5 | [@z_zabaglione](https://x.com/z_zabaglione) | 0:40 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2135978737770680704) |
 | [Windows 7 inside Roblox](https://x.com/foxgamin_/status/2116103363012223217) | Opus 5.5 | [@foxgamin_](https://x.com/foxgamin_) | 0:35 | — |
 | [Vibe-coded UI for an upcoming game](https://x.com/MyCodeCoach/status/2102755825911845128) | Opus 5.5 | [@MyCodeCoach](https://x.com/MyCodeCoach) | 0:24 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102755825911845128) |
 | [Aestra permadeath online RPG](https://x.com/M__Houser/status/2115438489995190285) | Opus 5.5 | [@M__Houser](https://x.com/M__Houser) | 0:20 | — |

@@ -1,6 +1,6 @@
 # Model comparisons
 
-753 works, 228 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+755 works, 229 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -157,6 +157,7 @@
 | [Paint drawing test: Opus 5.5 vs GPT-6 Sol via computer use](https://x.com/superalesha/status/2103209293919223872) | Opus 5.5 | [@superalesha](https://x.com/superalesha) | 0:45 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103209293919223872) |
 | [3D pelican riding bike test: Opus 5.5 vs GPT-6 Sol in Blender](https://x.com/akshdeeps_001/status/2103105995606282719) | Opus 5.5 | [@akshdeeps_001](https://x.com/akshdeeps_001) | 0:10 | — |
 | [Voxel Homer skateboarding through the clouds](https://x.com/aimlapi/status/2127887176876609721) | Opus 5.5 | [@aimlapi](https://x.com/aimlapi) | 0:20 | — |
+| [Anime clips compared across two model versions](https://x.com/aixeltf/status/2136227803574214807) | Opus 5.5 | [@aixeltf](https://x.com/aixeltf) | 0:45 | — |
 | [Notebook sketch animated, model comparison](https://x.com/higgsfield_ai/status/2102838124288283008) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:18 | — |
 | [Side-by-side model output comparison](https://x.com/YouArtStudio/status/2113414387666927980) | Opus 5.5 | [@YouArtStudio](https://x.com/YouArtStudio) | 0:25 | — |
 | [Radial engine animation comparison](https://x.com/olezhavich/status/2116606788241969445) | Opus 5.5 | [@olezhavich](https://x.com/olezhavich) | 0:11 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2116606788241969445) |
@@ -362,6 +363,7 @@
 | [Opus vs Sonnet motion graphics showreel](https://x.com/HO_BA/status/2104659606672912822) | Opus 5.5 / Sonnet 5.5 | [@HO_BA](https://x.com/HO_BA) | 0:30 | — |
 | [Three-model one-shot build comparison](https://x.com/jaimintf/status/2110454477027496395) | Opus 5.5 | [@jaimintf](https://x.com/jaimintf) | 0:15 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110454477027496395) |
 | [Tokyo Tower 3D model comparison](https://x.com/seki_anos/status/2102675477257494615) | Opus 5.5 | [@seki_anos](https://x.com/seki_anos) | 0:15 | — |
+| [Blender character modeled with Python, side by side](https://x.com/kryneeex/status/2136158514049687742) | Opus 5.5 | [@kryneeex](https://x.com/kryneeex) | 0:27 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2136158514049687742) |
 | [Jet ski ocean physics model comparison](https://x.com/AI_Screening/status/2105711106983694560) | Opus 5.5 / Sonnet 5.5 | [@AI_Screening](https://x.com/AI_Screening) | 0:24 | — |
 | [Articulated Lamp Animation in Blender](https://x.com/zavrenn/status/2103181133198639614) | Opus 5.5 | [@zavrenn](https://x.com/zavrenn) | 0:06 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103181133198639614) |
 | [Robotic eye 3D animation comparison](https://x.com/noclipepe/status/2115728069398757827) | Opus 5.5 | [@noclipepe](https://x.com/noclipepe) | 0:29 | — |
