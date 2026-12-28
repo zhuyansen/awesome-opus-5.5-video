@@ -1,6 +1,6 @@
 # Explainers & education
 
-264 works, 64 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+264 works, 63 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -61,20 +61,20 @@
 | [Anime-style explainer remix video](https://x.com/emollick/status/2103272686570918334) | Opus 5.5 | [@emollick](https://x.com/emollick) | 2:07 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103272686570918334) |
 | [Interactive drone engineering build-and-fly lessons](https://x.com/0xMovez/status/2113292903741116893) | Opus 5.5 | [@0xMovez](https://x.com/0xMovez) | 0:37 | — |
 | [Why save points shouldn't be bonfires](https://x.com/yoneapp/status/2103356152247615873) | Opus 5.5 | [@yoneapp](https://x.com/yoneapp) | 0:30 | — |
-| [History of Bitcoin documentary video](https://x.com/intangiblecoins/status/2103895476319969685) | Opus 5.5 | [@intangiblecoins](https://x.com/intangiblecoins) | 3:35 | — |
 | [Living spine anatomy and physics simulation](https://x.com/thegreatest_sv/status/2125976371600257533) | Opus 5.5 | [@thegreatest_sv](https://x.com/thegreatest_sv) | 0:25 | — |
+| [History of Bitcoin documentary video](https://x.com/intangiblecoins/status/2103895476319969685) | Opus 5.5 | [@intangiblecoins](https://x.com/intangiblecoins) | 3:35 | — |
 | [How Bombs Kill explainer video essay](https://x.com/tobiaschneider/status/2104538351504068848) | Opus 5.5 | [@tobiaschneider](https://x.com/tobiaschneider) | 18:32 | — |
 | [Interactive crank pencil sharpener](https://x.com/Nyxera0x/status/2119386456607031460) | Opus 5.5 | [@Nyxera0x](https://x.com/Nyxera0x) | 0:24 | — |
 | [Ukraine front line situation visualization](https://x.com/tokumei_banzai_/status/2104062022560456795) | Opus 5.5 | [@tokumei_banzai_](https://x.com/tokumei_banzai_) | 1:27 | — |
-| [History of dinosaurs animation in JavaScript](https://x.com/kevin_t_ngo/status/2104638743634391408) | Sonnet 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 0:48 | — |
 | [Interactive survival skills learning app](https://x.com/DilumSanjaya/status/2115488004425089201) | Opus 5.5 | [@DilumSanjaya](https://x.com/DilumSanjaya) | 1:35 | — |
+| [History of dinosaurs animation in JavaScript](https://x.com/kevin_t_ngo/status/2104638743634391408) | Sonnet 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 0:48 | — |
 | [Learning How To Learn summary video](https://x.com/momoflilbit/status/2105276821214532096) | Opus 5.5 | [@momoflilbit](https://x.com/momoflilbit) | 10:40 | — |
 | [Finger tendon anatomy animation](https://x.com/thegreatest_sv/status/2127031529847095450) | Opus 5.5 | [@thegreatest_sv](https://x.com/thegreatest_sv) | 0:30 | — |
 | [Quantum vacuum gravity research explainer](https://x.com/AmirMakir/status/2125882381185986754) | Opus 5.5 | [@AmirMakir](https://x.com/AmirMakir) | 2:51 | — |
 | [Lumbar spine kinematics biomechanics animation](https://x.com/thegreatest_sv/status/2126385819086729300) | Opus 5.5 | [@thegreatest_sv](https://x.com/thegreatest_sv) | 0:25 | — |
 | [Interactive orbital elements learning tool](https://x.com/getBack_1969_/status/2105200070446751750) | Opus 5.5 | [@getBack_1969_](https://x.com/getBack_1969_) | 1:00 | — |
-| [Indian civilization history video](https://x.com/rashem48/status/2103850664007028964) | Opus 5.5 | [@rashem48](https://x.com/rashem48) | 1:16 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103850664007028964) |
 | [Animated cycloid lesson](https://x.com/AIMevzulari/status/2106052083040256293) | Opus 5.5 | [@AIMevzulari](https://x.com/AIMevzulari) | 2:08 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106052083040256293) |
+| [Indian civilization history video](https://x.com/rashem48/status/2103850664007028964) | Opus 5.5 | [@rashem48](https://x.com/rashem48) | 1:16 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103850664007028964) |
 | [Whiteboard animation explaining Leidenfrost effect](https://x.com/realYunfanYe/status/2103496245343916158) | Opus 5.5 | [@realYunfanYe](https://x.com/realYunfanYe) | 1:00 | — |
 | [3D narrated IKEA assembly instructional video](https://x.com/deedydas/status/2103174501345493197) | Opus 5.5 | [@deedydas](https://x.com/deedydas) | 1:42 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103174501345493197) |
 | [Visualization of Scion source control system](https://x.com/devteamdrew/status/2111864203753492513) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 1:39 | — |
@@ -90,6 +90,7 @@
 | [Animated pelican explains a shell command](https://x.com/goodside/status/2103149526244618682) | Opus 5.5 | [@goodside](https://x.com/goodside) | 0:30 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103149526244618682) |
 | [Infographic explainer animation](https://x.com/treyscalez/status/2117602113509294520) | Opus 5.5 | [@treyscalez](https://x.com/treyscalez) | 1:02 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2117602113509294520) |
 | [3Blue1Brown-style textbook explainer videos](https://x.com/alanchan_tw/status/2120169953412202718) | Opus 5.5 | [@alanchan_tw](https://x.com/alanchan_tw) | 1:12 | — |
+| [Living spine anatomy simulation](https://x.com/melfoy_work/status/2136891949655130618) | Opus 5.5 | [@melfoy_work](https://x.com/melfoy_work) | 0:25 | — |
 | [Documentary on why people move to cities](https://x.com/JorgeGalindo/status/2103811849129234909) | Opus 5.5 | [@JorgeGalindo](https://x.com/JorgeGalindo) | 32:47 | — |
 | [Explainer video on how DeepInfer works](https://x.com/cneuralnetwork/status/2112500556916986309) | Opus 5.5 | [@cneuralnetwork](https://x.com/cneuralnetwork) | 1:58 | — |
 | [Middle-class effects of rescue law](https://x.com/agaviriau/status/2117772107924828405) | Opus 5.5 | [@agaviriau](https://x.com/agaviriau) | 1:31 | — |
@@ -112,8 +113,8 @@
 | [Beatmania visual training video](https://x.com/sk_bemani/status/2123341258294984927) | Opus 5.5 | [@sk_bemani](https://x.com/sk_bemani) | 0:31 | — |
 | [1-minute margin trading explainer](https://x.com/RtSubPozrT8wmsN/status/2102764115500687573) | Opus 5.5 | [@RtSubPozrT8wmsN](https://x.com/RtSubPozrT8wmsN) | 0:57 | — |
 | [SpaceX history whiteboard video](https://x.com/AlchainHust/status/2107018546194882678) | Opus 5.5 | [@AlchainHust](https://x.com/AlchainHust) | 2:10 | — |
-| [Civilization history animated film](https://x.com/ziwenxu_/status/2105983571848741045) | Fable 5.5 (preview) | [@ziwenxu_](https://x.com/ziwenxu_) | 3:06 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105983571848741045) |
 | [Interactive biology lesson on oxygen from air to cells](https://x.com/techartist_/status/2115565230772392277) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:30 | — |
+| [Civilization history animated film](https://x.com/ziwenxu_/status/2105983571848741045) | Fable 5.5 (preview) | [@ziwenxu_](https://x.com/ziwenxu_) | 3:06 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105983571848741045) |
 | [Hour-by-hour simulation of Indonesia attacking Japan](https://x.com/hanifproduktif/status/2109869904551981394) | Opus 5.5 | [@hanifproduktif](https://x.com/hanifproduktif) | 3:24 | — |
 | [Memory system visualization](https://x.com/RileyRalmuto/status/2106067156949520616) | Opus 5.5 | [@RileyRalmuto](https://x.com/RileyRalmuto) | 0:56 | — |
 | [Theta neural network explainer video](https://x.com/HassamAbdulGani/status/2130421783606296865) | Opus 5.5 | [@HassamAbdulGani](https://x.com/HassamAbdulGani) | 1:35 | — |
@@ -122,16 +123,16 @@
 | [Animal cell life diagram](https://x.com/kevin_t_ngo/status/2116423724379656329) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 0:44 | — |
 | [Kinesin motor protein claymation](https://x.com/JacobMolBio/status/2102569129026916389) | Opus 5.5 | [@JacobMolBio](https://x.com/JacobMolBio) | 0:23 | — |
 | [History of gas turbines explainer](https://x.com/Xaraphim/status/2103576037426917779) | Opus 5.5 | [@Xaraphim](https://x.com/Xaraphim) | 2:08 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103576037426917779) |
-| [Richard Heart arrest video](https://x.com/ercwl/status/2113049209742274903) | Opus 5.5 | [@ercwl](https://x.com/ercwl) | 3:14 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2113049209742274903) |
 | [Frame-by-frame animation of a honey bee's life](https://x.com/kevin_t_ngo/status/2109766087328100521) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 0:53 | — |
+| [Richard Heart arrest video](https://x.com/ercwl/status/2113049209742274903) | Opus 5.5 | [@ercwl](https://x.com/ercwl) | 3:14 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2113049209742274903) |
 | [Explainer video about Opus 5.5 made by itself](https://x.com/_caty2_/status/2102473582333050959) | Opus 5.5 | [@_caty2_](https://x.com/_caty2_) | 1:18 | — |
 | [Volcano explainer video for kids](https://x.com/nishanthps/status/2103272493658353765) | Opus 5.5 | [@nishanthps](https://x.com/nishanthps) | 3:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103272493658353765) |
 | [Epic documentary: History of Chinese Civilization](https://x.com/dotey/status/2103964025683927166) | Opus 5.5 | [@dotey](https://x.com/dotey) | 3:37 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103964025683927166) |
 | [Educational material visual animation](https://x.com/0x0funky/status/2102736587708854585) | Opus 5.5 | [@0x0funky](https://x.com/0x0funky) | 6:34 | — |
-| [Research platform origin story video](https://x.com/sreeramkannan/status/2104027910004949132) | Opus 5.5 | [@sreeramkannan](https://x.com/sreeramkannan) | 0:53 | — |
-| [Interactive 5-axis CNC machine explainer](https://x.com/konstantinsaifo/status/2104963500988916032) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:45 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104963500988916032) |
-| [Interactive electronics boards build-and-break lesson site](https://x.com/zodchiii/status/2113234379954888790) | Opus 5.5 | [@zodchiii](https://x.com/zodchiii) | 0:35 | — |
 | [Layers of reality visualization](https://x.com/stackedlol/status/2134115417610506403) | Opus 5.5 | [@stackedlol](https://x.com/stackedlol) | 0:39 | — |
+| [Research platform origin story video](https://x.com/sreeramkannan/status/2104027910004949132) | Opus 5.5 | [@sreeramkannan](https://x.com/sreeramkannan) | 0:53 | — |
+| [Interactive electronics boards build-and-break lesson site](https://x.com/zodchiii/status/2113234379954888790) | Opus 5.5 | [@zodchiii](https://x.com/zodchiii) | 0:35 | — |
+| [Interactive 5-axis CNC machine explainer](https://x.com/konstantinsaifo/status/2104963500988916032) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:45 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104963500988916032) |
 | [Explorable museum of AI history](https://x.com/RyanSael/status/2103021886045348073) | Opus 5.5 | [@RyanSael](https://x.com/RyanSael) | 0:44 | — |
 | [Explainer video on JEM self-supervised learning paper](https://x.com/iScienceLuvr/status/2114676265093664978) | Opus 5.5 | [@iScienceLuvr](https://x.com/iScienceLuvr) | 26:01 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2114676265093664978) |
 | [BBC-style Three.js explainer video](https://x.com/Tz_2022/status/2104978414465945696) | Opus 5.5 | [@Tz_2022](https://x.com/Tz_2022) | 5:02 | — |
@@ -148,25 +149,25 @@
 | [Chinese architecture history explainer](https://x.com/akokoi1/status/2103650399773475318) | Opus 5.5 | [@akokoi1](https://x.com/akokoi1) | 1:35 | — |
 | [Journey of a Shopify order from click to doorstep](https://x.com/konstantinsaifo/status/2112654123669639665) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:44 | — |
 | [Lighthouse illumination proof animation](https://x.com/algekalipso/status/2110658162214785351) | Opus 5.5 | [@algekalipso](https://x.com/algekalipso) | 0:26 | — |
+| [Crypto arbitrage explainer short](https://x.com/ApriloneHS/status/2125817462583353452) | Opus 5.5 | [@ApriloneHS](https://x.com/ApriloneHS) | 8:30 | — |
 | [Galaxy Star-Formation Explorer](https://x.com/jwuphysics/status/2103290186268365205) | Opus 5.5 | [@jwuphysics](https://x.com/jwuphysics) | 2:55 | — |
-| [Explainer animation about Claude usage workflows](https://x.com/daniel_mac8/status/2103666105461924131) | Opus 5.5 | [@daniel_mac8](https://x.com/daniel_mac8) | 0:29 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103666105461924131) |
 | [3D hydraulics explainer](https://x.com/thebuggeddev/status/2119075448449581197) | Opus 5.5 | [@thebuggeddev](https://x.com/thebuggeddev) | 0:51 | — |
+| [Explainer animation about Claude usage workflows](https://x.com/daniel_mac8/status/2103666105461924131) | Opus 5.5 | [@daniel_mac8](https://x.com/daniel_mac8) | 0:29 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103666105461924131) |
 | [Football history mini-documentary](https://x.com/agaviriau/status/2110798126453846207) | Opus 5.5 | [@agaviriau](https://x.com/agaviriau) | 3:30 | — |
 | [Nobel Prize science explainer video](https://x.com/KeWai386772/status/2108143447496679553) | Opus 5.5 | [@KeWai386772](https://x.com/KeWai386772) | 13:00 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2108143447496679553) |
+| [Engineering history animation on rotation axes](https://x.com/ootamato/status/2103099960069873856) | Opus 5.5 | [@ootamato](https://x.com/ootamato) | 0:31 | — |
 | [Summary video of health system presentations](https://x.com/agaviriau/status/2105769916288930215) | Opus 5.5 | [@agaviriau](https://x.com/agaviriau) | 2:06 | — |
 | [IDOR vulnerability explainer video](https://x.com/BourAbdelhadi/status/2105236146246586434) | Sonnet 5.5 | [@BourAbdelhadi](https://x.com/BourAbdelhadi) | 0:35 | — |
 | [Interactive biology lesson on oxygen from air to cells](https://x.com/slashui/status/2115632086707225085) | Opus 5.5 | [@slashui](https://x.com/slashui) | 0:30 | — |
-| [Crypto arbitrage explainer short](https://x.com/ApriloneHS/status/2125817462583353452) | Opus 5.5 | [@ApriloneHS](https://x.com/ApriloneHS) | 8:30 | — |
 | [Industrial materials problem physics simulation](https://x.com/kooshiar/status/2109001847792890082) | Opus 5.5 | [@kooshiar](https://x.com/kooshiar) | 0:53 | — |
 | [Visualization of how subagents work](https://x.com/devteamdrew/status/2115581339357286477) | Opus 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:46 | — |
 | [Interactive toilet flush mechanism demo](https://x.com/elliscrosby/status/2109570204556824624) | Opus 5.5 | [@elliscrosby](https://x.com/elliscrosby) | 0:18 | — |
-| [Engineering history animation on rotation axes](https://x.com/ootamato/status/2103099960069873856) | Opus 5.5 | [@ootamato](https://x.com/ootamato) | 0:31 | — |
 | [ChatGPT plugin installation guide website](https://x.com/mmmiyama_D/status/2115203917277716899) | Opus 5.5 | [@mmmiyama_D](https://x.com/mmmiyama_D) | 0:06 | — |
 | [Code-generated math puzzle Instagram reels](https://x.com/shivangi_sriv/status/2112173194031587405) | Opus 5.5 | [@shivangi_sriv](https://x.com/shivangi_sriv) | 0:15 | — |
 | [Mortise and tenon joinery explainer video](https://x.com/op7418/status/2105675440409174160) | Opus 5.5 | [@op7418](https://x.com/op7418) | 0:48 | — |
 | [Video on three physics theory styles](https://x.com/bukuro8810/status/2103739912591929851) | Opus 5.5 | [@bukuro8810](https://x.com/bukuro8810) | 5:04 | — |
-| [Explainer on an ancient eastern civilization](https://x.com/yanhua1010/status/2103712543168680363) | Opus 5.5 | [@yanhua1010](https://x.com/yanhua1010) | 2:15 | — |
 | [Animated eye muscles and cranial nerves in glass skull](https://x.com/thegreatest_sv/status/2127098680083693694) | Opus 5.5 | [@thegreatest_sv](https://x.com/thegreatest_sv) | 0:30 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2127098680083693694) |
+| [Explainer on an ancient eastern civilization](https://x.com/yanhua1010/status/2103712543168680363) | Opus 5.5 | [@yanhua1010](https://x.com/yanhua1010) | 2:15 | — |
 | [Manim derivative concept teaching video](https://x.com/LinearUncle/status/2103128559174971663) | Opus 5.5 | [@LinearUncle](https://x.com/LinearUncle) | 7:37 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103128559174971663) |
 | [Jensen's inequality lecture in personal style](https://x.com/prathoshap/status/2103843937735888898) | Opus 5.5 | [@prathoshap](https://x.com/prathoshap) | 0:30 | — |
 | [AI-generated knowledge animation demo](https://x.com/HaileyAILabs/status/2111353123646427556) | Opus 5.5 | [@HaileyAILabs](https://x.com/HaileyAILabs) | 1:11 | — |
@@ -174,9 +175,9 @@
 | [Menara Ijazah AI-researched explainer video](https://x.com/ainunnajib/status/2108582046151180791) | Opus 5.5 | [@ainunnajib](https://x.com/ainunnajib) | 2:19 | — |
 | [Animated slides explaining embeddings](https://x.com/antonioleivag/status/2107833536669532671) | Opus 5.5 | [@antonioleivag](https://x.com/antonioleivag) | 0:42 | — |
 | [Interactive cross-plane V8 engine simulation](https://x.com/elvar_official/status/2115882221319958984) | Opus 5.5 | [@elvar_official](https://x.com/elvar_official) | 0:26 | — |
+| [Interactive university intro course presentation](https://x.com/Rainandust/status/2126569439873454500) | Opus 5.5 | [@Rainandust](https://x.com/Rainandust) | 2:31 | — |
 | [History of Indonesia animated documentary](https://x.com/sonnylazuardi/status/2103511590884815282) | Opus 5.5 | [@sonnylazuardi](https://x.com/sonnylazuardi) | 0:53 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103511590884815282) |
 | [Battle of Dakar WWII documentary video](https://x.com/PapeDudu_ndoye/status/2111869029623157109) | Opus 5.5 | [@PapeDudu_ndoye](https://x.com/PapeDudu_ndoye) | 3:15 | — |
-| [Interactive university intro course presentation](https://x.com/Rainandust/status/2126569439873454500) | Opus 5.5 | [@Rainandust](https://x.com/Rainandust) | 2:31 | — |
 | [Gmail features explainer short](https://x.com/ClaudeCode_UT/status/2106958663525314769) | Opus 5.5 | [@ClaudeCode_UT](https://x.com/ClaudeCode_UT) | 0:32 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106958663525314769) |
 | [24 solar terms animation with Bagua diagram](https://x.com/threeaus/status/2103518455404396927) | Opus 5.5 | [@threeaus](https://x.com/threeaus) | 1:03 | — |
 | [Interactive US elections lesson](https://x.com/GabLattanzio/status/2117891574587908310) | Opus 5.5 | [@GabLattanzio](https://x.com/GabLattanzio) | 0:31 | — |
@@ -187,23 +188,23 @@
 | [3D IKEA assembly instructions](https://x.com/numaausaumon/status/2112214425910595901) | Opus 5.5 | [@numaausaumon](https://x.com/numaausaumon) | 1:15 | — |
 | [History of humanity animation](https://x.com/blueemi99/status/2106041578204655748) | Fable 5.5 (preview) | [@blueemi99](https://x.com/blueemi99) | 2:00 | — |
 | [3D biology book: digestion in the small intestine](https://x.com/exploraX_/status/2114639979703939079) | Opus 5.5 | [@exploraX_](https://x.com/exploraX_) | 0:53 | — |
+| [Flat-vector puppy-by-week explainer animation](https://x.com/TAYL7N/status/2127811870211887612) | Opus 5.5 | [@TAYL7N](https://x.com/TAYL7N) | 2:47 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2127811870211887612) |
 | [Consciousness tests reenacted](https://x.com/VoidStateKate/status/2106848736609808531) | Opus 5.5 | [@VoidStateKate](https://x.com/VoidStateKate) | 1:27 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2106848736609808531) |
 | [Explainer on personal benchmarks](https://x.com/danshipper/status/2103678798827020298) | Opus 5.5 | [@danshipper](https://x.com/danshipper) | 2:52 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103678798827020298) |
 | [3Blue1Brown-style explainer of the attention mechanism](https://x.com/Michaelzsguo/status/2103433947040415996) | Opus 5.5 | [@Michaelzsguo](https://x.com/Michaelzsguo) | 4:40 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103433947040415996) |
-| [Flat-vector puppy-by-week explainer animation](https://x.com/TAYL7N/status/2127811870211887612) | Opus 5.5 | [@TAYL7N](https://x.com/TAYL7N) | 2:47 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2127811870211887612) |
 | [3D book on birds as living dinosaurs](https://x.com/techartist_/status/2115846417873039593) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:22 | — |
 | [Explainer video comparing Gemini TTS options](https://x.com/seiiiiiiiiiiru/status/2103590369816375359) | Opus 5.5 | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) | 0:30 | — |
 | [Windshield raindrop motion analysis](https://x.com/kagakusuru_sora/status/2129410043653296611) | Opus 5.5 | [@kagakusuru_sora](https://x.com/kagakusuru_sora) | 1:01 | — |
 | [Interactive 12-lead EKG atlas with 3D heart](https://x.com/therealRYC/status/2115898852704456739) | Opus 5.5 | [@therealRYC](https://x.com/therealRYC) | 0:49 | — |
 | [Roman Empire Documentary](https://x.com/tkz_aiart/status/2105983802367688910) | Opus 5.5 | [@tkz_aiart](https://x.com/tkz_aiart) | 2:16 | — |
-| [Ethereum quantum-resistance roadmap explainer](https://x.com/0xmamedai/status/2102715649185423426) | Opus 5.5 | [@0xmamedai](https://x.com/0xmamedai) | 2:17 | — |
 | [Pelican evolution from single cell to cosmos](https://x.com/aura_uniiiii/status/2133025485601026403) | Fable 5.5 (preview) | [@aura_uniiiii](https://x.com/aura_uniiiii) | 0:30 | — |
+| [Ethereum quantum-resistance roadmap explainer](https://x.com/0xmamedai/status/2102715649185423426) | Opus 5.5 | [@0xmamedai](https://x.com/0xmamedai) | 2:17 | — |
+| [Interactive mechanical watch teardown](https://x.com/amorriscode/status/2133977614973108705) | Opus 5.5 | [@amorriscode](https://x.com/amorriscode) | 0:15 | — |
 | [Battle of Guandu history documentary](https://x.com/Cryptoxorz/status/2110274762060837004) | Opus 5.5 | [@Cryptoxorz](https://x.com/Cryptoxorz) | 10:36 | — |
 | [Keyboard anatomy animation](https://x.com/quantapar/status/2109748221459546529) | Opus 5.5 | [@quantapar](https://x.com/quantapar) | 0:17 | — |
 | [Cartoon animal facts vertical short](https://x.com/finnardley/status/2118149077842133334) | Opus 5.5 | [@finnardley](https://x.com/finnardley) | 0:34 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2118149077842133334) |
 | [1-minute stock investing explainer](https://x.com/RtSubPozrT8wmsN/status/2102763227629375648) | Opus 5.5 | [@RtSubPozrT8wmsN](https://x.com/RtSubPozrT8wmsN) | 0:59 | — |
 | [Article core ideas visualized as video](https://x.com/Lonely__MH/status/2103637675609870374) | Opus 5.5 | [@Lonely__MH](https://x.com/Lonely__MH) | 1:01 | — |
-| [Interactive mechanical watch teardown](https://x.com/amorriscode/status/2133977614973108705) | Opus 5.5 | [@amorriscode](https://x.com/amorriscode) | 0:15 | — |
 | [Grok Bot template video guide](https://x.com/yaohongan2025/status/2114335185915269293) | Opus 5.5 | [@yaohongan2025](https://x.com/yaohongan2025) | 2:56 | — |
 | [The Art of Photosynthesis explainer](https://x.com/devteamdrew/status/2111172786286690324) | Opus 5.5 / Sonnet 5.5 | [@devteamdrew](https://x.com/devteamdrew) | 0:47 | — |
 | [Plant biology 3D aquarium-style visualization](https://x.com/sonia_code/status/2103774074505949448) | Opus 5.5 | [@sonia_code](https://x.com/sonia_code) | 0:21 | — |
@@ -216,11 +217,11 @@
 | [Japanese word usage explainer](https://x.com/kazur71507359/status/2119571954525184317) | Opus 5.5 | [@kazur71507359](https://x.com/kazur71507359) | 0:25 | — |
 | [Plate tectonics music video animation](https://x.com/kevin_t_ngo/status/2108208479358026208) | Opus 5.5 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 2:21 | — |
 | [Tesla Roadster explainer video](https://x.com/KeWai386772/status/2111440772998599022) | Opus 5.5 | [@KeWai386772](https://x.com/KeWai386772) | 2:54 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111440772998599022) |
-| [Interactive robotics engineering lab](https://x.com/0xForem/status/2113624961822646351) | Opus 5.5 | [@0xForem](https://x.com/0xForem) | 0:46 | — |
 | [Interactive diagram of home network devices](https://x.com/0xCodila/status/2113693154130215237) | Opus 5.5 | [@0xCodila](https://x.com/0xCodila) | 0:28 | — |
+| [Interactive robotics engineering lab](https://x.com/0xForem/status/2113624961822646351) | Opus 5.5 | [@0xForem](https://x.com/0xForem) | 0:46 | — |
+| [Interactive 3D ESP32 electronics lab](https://x.com/0xKapri/status/2128204313457561749) | Opus 5.5 | [@0xKapri](https://x.com/0xKapri) | 1:29 | — |
 | [Bright terrain map explainer](https://x.com/lemomo_ai/status/2120084499736457604) | Opus 5.5 | [@lemomo_ai](https://x.com/lemomo_ai) | 0:52 | — |
 | [Human anatomy explainer video](https://x.com/zeuuss_01/status/2115889104617431257) | Opus 5.5 | [@zeuuss_01](https://x.com/zeuuss_01) | 0:54 | — |
-| [Interactive 3D ESP32 electronics lab](https://x.com/0xKapri/status/2128204313457561749) | Opus 5.5 | [@0xKapri](https://x.com/0xKapri) | 1:29 | — |
 | [Educational animated video about bees](https://x.com/Jimosax/status/2126506975605428238) | Sonnet 5.5 | [@Jimosax](https://x.com/Jimosax) | 0:15 | — |
 | [Bacterium scientific visualization](https://x.com/thegreatest_sv/status/2116967509735747833) | Opus 5.5 | [@thegreatest_sv](https://x.com/thegreatest_sv) | 0:25 | — |
 | [Vietnamese tube house typhoon preparation simulation](https://x.com/anxuanng/status/2115175640198783107) | Opus 5.5 | [@anxuanng](https://x.com/anxuanng) | 0:30 | — |
@@ -236,16 +237,15 @@
 | [AMD stock analyst report video](https://x.com/AIStockSavvy/status/2103538925004628355) | Opus 5.5 | [@AIStockSavvy](https://x.com/AIStockSavvy) | 0:50 | — |
 | [WebXR camera focus lens lab](https://x.com/RyanSael/status/2122324810223304734) | Opus 5.5 | [@RyanSael](https://x.com/RyanSael) | 0:35 | — |
 | [Water cycle looping animation](https://x.com/higgsfield_ai/status/2102781807179735211) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:32 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102781807179735211) |
-| [Interactive AI server explainer](https://x.com/0xbobaaa/status/2113557631025455294) | Opus 5.5 | [@0xbobaaa](https://x.com/0xbobaaa) | 0:29 | — |
 | [Earth's dinosaur-to-Jomon-era explainer](https://x.com/mellow_neet2000/status/2103487198758834408) | Opus 5.5 | [@mellow_neet2000](https://x.com/mellow_neet2000) | 2:20 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103487198758834408) |
+| [Interactive AI server explainer](https://x.com/0xbobaaa/status/2113557631025455294) | Opus 5.5 | [@0xbobaaa](https://x.com/0xbobaaa) | 0:29 | — |
 | [Hand-written CartPole RL network weights](https://x.com/KotechaNiki/status/2128164792099918213) | Opus 5.5 | [@KotechaNiki](https://x.com/KotechaNiki) | 0:11 | — |
 | [How water becomes urine](https://x.com/AdamPrabata/status/2121451941624713588) | Opus 5.5 | [@AdamPrabata](https://x.com/AdamPrabata) | 0:30 | — |
 | [Pointers explainer video (Manim)](https://x.com/Hesamation/status/2103822595993018838) | Opus 5.5 | [@Hesamation](https://x.com/Hesamation) | 1:32 | — |
-| [Torus cell decomposition math explainer](https://x.com/yohaku121244/status/2103744418977358021) | Opus 5.5 | [@yohaku121244](https://x.com/yohaku121244) | 2:21 | — |
 | [Relativity bike ride 3D explainer](https://x.com/techartist_/status/2107151400472088835) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:28 | — |
+| [Torus cell decomposition math explainer](https://x.com/yohaku121244/status/2103744418977358021) | Opus 5.5 | [@yohaku121244](https://x.com/yohaku121244) | 2:21 | — |
 | [Interactive wind tunnel lift explainer](https://x.com/konstantinsaifo/status/2109595253879816337) | Opus 5.5 | [@konstantinsaifo](https://x.com/konstantinsaifo) | 0:34 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109595253879816337) |
 | [Econometrics explainer with simulations](https://x.com/mehmetsongur_/status/2108896132395061356) | Opus 5.5 | [@mehmetsongur_](https://x.com/mehmetsongur_) | 12:00 | — |
-| [Knee joint kinematics cutaway animation](https://x.com/AbirOnAI/status/2128462106370748661) | Opus 5.5 | [@AbirOnAI](https://x.com/AbirOnAI) | 0:30 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2128462106370748661) |
 | [Interactive home emergency lesson](https://x.com/techartist_/status/2118138729064022046) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:27 | — |
 | [Battle of Midway 3D explainer film](https://x.com/wshuyi/status/2103644455916175505) | Opus 5.5 | [@wshuyi](https://x.com/wshuyi) | 8:29 | — |
 | [Interactive optics learning app](https://x.com/techartist_/status/2119120307458097260) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:30 | — |
@@ -257,11 +257,11 @@
 | [Interactive Rubik's cube mechanics explainer](https://x.com/0x_mura/status/2115026640795226402) | Opus 5.5 | [@0x_mura](https://x.com/0x_mura) | 0:35 | — |
 | [Crypto trading concept animation](https://x.com/Dan_Kostecki/status/2103761581871964592) | Opus 5.5 | [@Dan_Kostecki](https://x.com/Dan_Kostecki) | 2:43 | — |
 | [Elementary science lesson on forces](https://x.com/AdamPrabata/status/2119417363661775293) | Opus 5.5 | [@AdamPrabata](https://x.com/AdamPrabata) | 1:00 | — |
+| [Recursive self-improvement growth simulation](https://x.com/LarryPanozzo/status/2134369510182256712) | Opus 5.5 | [@LarryPanozzo](https://x.com/LarryPanozzo) | 1:32 | — |
 | [Breadboard explainer video](https://x.com/sparklabhq/status/2118479089807888796) | Opus 5.5 | [@sparklabhq](https://x.com/sparklabhq) | 0:53 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2118479089807888796) |
 | [How a roadster drives upside down on an inverted ramp](https://x.com/andreysuperior/status/2113323122682163307) | Opus 5.5 | [@andreysuperior](https://x.com/andreysuperior) | 0:45 | — |
 | [15-second persuasive explainer on ending the Fed](https://x.com/cboyack/status/2103617085402407181) | Opus 5.5 | [@cboyack](https://x.com/cboyack) | 0:15 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103617085402407181) |
 | [Explainer video for an Anthropic science blog post](https://x.com/deepwhitman/status/2103562764929389035) | Opus 5.5 | [@deepwhitman](https://x.com/deepwhitman) | 1:39 | — |
-| [Recursive self-improvement growth simulation](https://x.com/LarryPanozzo/status/2134369510182256712) | Opus 5.5 | [@LarryPanozzo](https://x.com/LarryPanozzo) | 1:32 | — |
 | [Browser-based 3D electronics workbench](https://x.com/ruizemanueldev/status/2118183814815994174) | Opus 5.5 | [@ruizemanueldev](https://x.com/ruizemanueldev) | 0:57 | — |
 | [Human hand tendon and muscle simulation](https://x.com/Ovrento/status/2130047688888684904) | Opus 5.5 | [@Ovrento](https://x.com/Ovrento) | 0:20 | — |
 | [Hot vs cold crypto wallet explainer](https://x.com/sergitosergito/status/2103835390998388796) | Opus 5.5 | [@sergitosergito](https://x.com/sergitosergito) | 1:36 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103835390998388796) |

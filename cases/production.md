@@ -55,8 +55,8 @@
 | [AI-edited talking-head video](https://x.com/sab8a/status/2103144778481475686) | Opus 5.5 | [@sab8a](https://x.com/sab8a) | 0:37 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103144778481475686) |
 | [AI avatar video podcast demo](https://x.com/nakazakifam/status/2111929310256984210) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 2:04 | — |
 | [Drone football offside VAR video overlay](https://x.com/bynia_m/status/2131780808243290231) | Opus 5.5 | [@bynia_m](https://x.com/bynia_m) | 0:12 | — |
-| [Short-form viral videos for a new account](https://x.com/bizdevelo/status/2115408359771779573) | Opus 5.5 | [@bizdevelo](https://x.com/bizdevelo) | 0:42 | — |
 | [AI-made hopeful song sequel](https://x.com/nssharpe/status/2103549676234637516) | Opus 5.5 | [@nssharpe](https://x.com/nssharpe) | 2:20 | — |
+| [Short-form viral videos for a new account](https://x.com/bizdevelo/status/2115408359771779573) | Opus 5.5 | [@bizdevelo](https://x.com/bizdevelo) | 0:42 | — |
 | [AI-edited video showcase](https://x.com/OrionAnkit/status/2130198577595187325) | Opus 5.5 | [@OrionAnkit](https://x.com/OrionAnkit) | 0:54 | — |
 | [AI ad video with voice and AE editing pipeline](https://x.com/seiiiiiiiiiiru/status/2103227982592831846) | Opus 5.5 | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) | 0:29 | — |
 | [Browser tape ambient drone machine](https://x.com/parhelion318/status/2120212304809918827) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 0:44 | — |
@@ -64,8 +64,8 @@
 | [Bass music generated with code](https://x.com/aj_dev_smith/status/2102504509637587339) | Opus 5.5 | [@aj_dev_smith](https://x.com/aj_dev_smith) | 2:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102504509637587339) |
 | [AI-edited launch video from raw takes](https://x.com/gregpr07/status/2102984873351037161) | Opus 5.5 | [@gregpr07](https://x.com/gregpr07) | 0:18 | — |
 | [AI-composed electronic music video](https://x.com/leodavincs3/status/2103777099941060913) | Opus 5.5 | [@leodavincs3](https://x.com/leodavincs3) | 2:32 | — |
-| [Opus 5.5 plus Gemini TTS demo](https://x.com/YoheiN2023/status/2103590367518171295) | Opus 5.5 | [@YoheiN2023](https://x.com/YoheiN2023) | 0:15 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103590367518171295) |
 | [Procedural collage music video editing tool](https://x.com/tapehead_Lab/status/2120122000727220618) | Opus 5.5 | [@tapehead_Lab](https://x.com/tapehead_Lab) | 0:49 | — |
+| [Opus 5.5 plus Gemini TTS demo](https://x.com/YoheiN2023/status/2103590367518171295) | Opus 5.5 | [@YoheiN2023](https://x.com/YoheiN2023) | 0:15 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103590367518171295) |
 | [Single-prompt automated video edit](https://x.com/davydavincii/status/2128121009949556948) | Opus 5.5 | [@davydavincii](https://x.com/davydavincii) | 1:09 | — |
 | [Procedural 3D dance video framework](https://x.com/lucianlamp/status/2116804148301848846) | Opus 5.5 | [@lucianlamp](https://x.com/lucianlamp) | 0:15 | — |
 | [After Effects automation test on AI video](https://x.com/aicreataro/status/2102656273112326609) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:15 | — |
@@ -73,18 +73,18 @@
 | [Brainrot Video Edit](https://x.com/blueemi99/status/2107459553369760024) | Fable 5.5 (preview) | [@blueemi99](https://x.com/blueemi99) | 0:30 | — |
 | [Video-to-Video Transformation with Seedance](https://x.com/techguyver/status/2119663783316758596) | Opus 5.5 | [@techguyver](https://x.com/techguyver) | 0:16 | — |
 | [Pivot-style YouTube video made without editing software](https://x.com/shupeiman/status/2105191698523729997) | Opus 5.5 | [@shupeiman](https://x.com/shupeiman) | 1:01 | — |
-| [Tapnow Short Music Video](https://x.com/akuai33/status/2107131775592157694) | Opus 5.5 | [@akuai33](https://x.com/akuai33) | 1:32 | — |
 | [Single-prompt automated video edit with Blender scene](https://x.com/rileybrown/status/2111925755215040779) | Opus 5.5 | [@rileybrown](https://x.com/rileybrown) | 1:37 | — |
+| [Tapnow Short Music Video](https://x.com/akuai33/status/2107131775592157694) | Opus 5.5 | [@akuai33](https://x.com/akuai33) | 1:32 | — |
 | [Fully automated video editing demo](https://x.com/AIPlus_AISchool/status/2103441866717073637) | Opus 5.5 | [@AIPlus_AISchool](https://x.com/AIPlus_AISchool) | 1:00 | — |
 | [One-shot AI video edit](https://x.com/FxChaos/status/2102990431940415738) | Opus 5.5 | [@FxChaos](https://x.com/FxChaos) | 1:09 | — |
 | [Generative music theory composition in code](https://x.com/dadabots/status/2103039181266338276) | Opus 5.5 | [@dadabots](https://x.com/dadabots) | 0:24 | — |
 | [Visual coding-agent harness demo](https://x.com/adocomplete/status/2103293477912268813) | Opus 5.5 | [@adocomplete](https://x.com/adocomplete) | 0:43 | — |
 | [AI-edited Instagram reel](https://x.com/naometzger/status/2123522798488539388) | Opus 5.5 | [@naometzger](https://x.com/naometzger) | 0:08 | — |
-| [AI-generated video clip](https://x.com/AiwithAlyar/status/2114609717758820574) | Opus 5.5 | [@AiwithAlyar](https://x.com/AiwithAlyar) | 0:46 | — |
 | [Automated quote video production](https://x.com/TheAhmadOsman/status/2119039736002249212) | Opus 5.5 | [@TheAhmadOsman](https://x.com/TheAhmadOsman) | 2:39 | — |
+| [AI-generated video clip](https://x.com/AiwithAlyar/status/2114609717758820574) | Opus 5.5 | [@AiwithAlyar](https://x.com/AiwithAlyar) | 0:46 | — |
 | [Blender previs to live-action V2V video](https://x.com/3DVR3/status/2130308922707997087) | Opus 5.5 | [@3DVR3](https://x.com/3DVR3) | 1:15 | — |
-| [Techno music composition](https://x.com/Dr_Singularity/status/2104013854909116657) | Opus 5.5 | [@Dr_Singularity](https://x.com/Dr_Singularity) | 5:02 | — |
 | [Radio-style video with AI voice and images](https://x.com/mmmiyama_D/status/2109603289939738813) | Opus 5.5 | [@mmmiyama_D](https://x.com/mmmiyama_D) | 1:36 | — |
+| [Techno music composition](https://x.com/Dr_Singularity/status/2104013854909116657) | Opus 5.5 | [@Dr_Singularity](https://x.com/Dr_Singularity) | 5:02 | — |
 | [Automated VFX generation pipeline for games](https://x.com/KanaWorks_AI/status/2107752774423511539) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:32 | — |
 | [Voice cloning short video with multi-tool pipeline](https://x.com/masahirochaen/status/2103872865770836012) | Opus 5.5 | [@masahirochaen](https://x.com/masahirochaen) | 0:57 | — |
 | [YTP-style Sam Altman parody video](https://x.com/JaydenDavisNC/status/2109764557308592537) | Opus 5.5 | [@JaydenDavisNC](https://x.com/JaydenDavisNC) | 3:39 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2109764557308592537) |
@@ -93,8 +93,8 @@
 | [Promo video for a menu bar smart home app](https://x.com/0xProbabillity/status/2110131745094029472) | Opus 5.5 | [@0xProbabillity](https://x.com/0xProbabillity) | 0:49 | — |
 | [Dance pose VFX test using Opus 5.5 with Blender](https://x.com/aicreataro/status/2105070161908957633) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:17 | — |
 | [Video editing entirely by AI](https://x.com/MakeAI_CEO/status/2103432080730583486) | Opus 5.5 | [@MakeAI_CEO](https://x.com/MakeAI_CEO) | 1:00 | — |
-| [Making-of video for a generated PV](https://x.com/hello_sugimoto/status/2103514349901926401) | Opus 5.5 | [@hello_sugimoto](https://x.com/hello_sugimoto) | 0:30 | — |
 | [RISC-V emulator built in VRChat shader](https://x.com/Michael_Moroz_/status/2107713497224130638) | Opus 5.5 | [@Michael_Moroz_](https://x.com/Michael_Moroz_) | 3:11 | — |
+| [Making-of video for a generated PV](https://x.com/hello_sugimoto/status/2103514349901926401) | Opus 5.5 | [@hello_sugimoto](https://x.com/hello_sugimoto) | 0:30 | — |
 | [Talking-head video converted to line-art B-roll](https://x.com/AxtonLiu/status/2102827887732932956) | Opus 5.5 | [@AxtonLiu](https://x.com/AxtonLiu) | 1:24 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102827887732932956) |
 | [One-shot video outdoing a 2-month editing pipeline](https://x.com/SimonHoiberg/status/2103916672080097521) | Opus 5.5 | [@SimonHoiberg](https://x.com/SimonHoiberg) | 0:15 | — |
 | [Single-prompt video edit with Opus and Blender](https://x.com/rileybrown/status/2111616349071913051) | Opus 5.5 | [@rileybrown](https://x.com/rileybrown) | 1:22 | — |
@@ -115,8 +115,8 @@
 | [Branded music video edited with code](https://x.com/gkxspace/status/2107108561851445324) | Opus 5.5 | [@gkxspace](https://x.com/gkxspace) | 0:15 | — |
 | [Toddler relatable moments short video](https://x.com/hoko525/status/2110292964270608425) | Opus 5.5 | [@hoko525](https://x.com/hoko525) | 0:11 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110292964270608425) |
 | [Crime documentary YouTube video](https://x.com/sarpstar/status/2113695392705523855) | Opus 5.5 | [@sarpstar](https://x.com/sarpstar) | 7:58 | — |
-| [Halloween Shibuya street footage edit](https://x.com/_3912657840/status/2110298969997996370) | Opus 5.5 | [@_3912657840](https://x.com/_3912657840) | 0:30 | — |
 | [Multi-agent video production workflow](https://x.com/canghe/status/2129623487350521893) | Opus 5.5 | [@canghe](https://x.com/canghe) | 3:11 | — |
+| [Halloween Shibuya street footage edit](https://x.com/_3912657840/status/2110298969997996370) | Opus 5.5 | [@_3912657840](https://x.com/_3912657840) | 0:30 | — |
 | [Automated 3D character pipeline into Unity](https://x.com/luccacerf/status/2113025837565870162) | Opus 5.5 / Fable 5.5 (preview) | [@luccacerf](https://x.com/luccacerf) | 1:43 | — |
 | [Short video made with Claude](https://x.com/blueemi99/status/2118760592731484271) | Opus 5.5 | [@blueemi99](https://x.com/blueemi99) | 0:24 | — |
 | [Hyperbaroque harsh noise modular synthesizer](https://x.com/parhelion318/status/2127619858322079827) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 0:23 | — |
@@ -138,6 +138,7 @@
 | [Voxel walkthrough of a video workflow](https://x.com/francescoinweb3/status/2113585622317244526) | Opus 5.5 | [@francescoinweb3](https://x.com/francescoinweb3) | 0:24 | — |
 | [Interactive sketchbook from old doodles](https://x.com/reneedusigns/status/2125020059764666709) | Opus 5.5 | [@reneedusigns](https://x.com/reneedusigns) | 0:49 | — |
 | [Automatic video editing workflow](https://x.com/Scenario_gg/status/2110020120865313063) | Opus 5.5 | [@Scenario_gg](https://x.com/Scenario_gg) | 0:13 | — |
+| [Automated AI video production workflow](https://x.com/tanglele0318/status/2130304376246092250) | Opus 5.5 | [@tanglele0318](https://x.com/tanglele0318) | 1:04 | — |
 | [Local automated video from title and voiceover](https://x.com/whothefukboris/status/2126755521751339341) | Opus 5.5 | [@whothefukboris](https://x.com/whothefukboris) | 0:56 | — |
 | [Automated Blender scene builder demo](https://x.com/higgsfield_ai/status/2103537802688463269) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:12 | — |
 | [Music Video Making-Of Explainer](https://x.com/anko1oo7/status/2119741907400360206) | Opus 5.5 | [@anko1oo7](https://x.com/anko1oo7) | 2:24 | — |
@@ -146,7 +147,6 @@
 | [Rebuilt space-time VFX shot through a cafe window](https://x.com/higgsfield_ai/status/2102600213361983655) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:17 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102600213361983655) |
 | [Fast-turnaround video editing demo](https://x.com/KanaWorks_AI/status/2103681377862582573) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:14 | — |
 | [Scene relocation VFX in After Effects](https://x.com/higgsfield_ai/status/2103521966376587593) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:06 | — |
-| [Automated AI video production workflow](https://x.com/tanglele0318/status/2130304376246092250) | Opus 5.5 | [@tanglele0318](https://x.com/tanglele0318) | 1:04 | — |
 | [Claude video editing experiment](https://x.com/filip_animation/status/2116239008187425135) | Opus 5.5 | [@filip_animation](https://x.com/filip_animation) | 0:14 | — |
 | [Behind-the-scenes video production workflow](https://x.com/aicreataro/status/2109286588891214094) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:42 | — |
 | [Interactive music system demo](https://x.com/kyubuns/status/2111453039228043604) | Opus 5.5 | [@kyubuns](https://x.com/kyubuns) | 0:27 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111453039228043604) |
@@ -159,8 +159,8 @@
 | [Contrast edit of Venezuelan political rally footage](https://x.com/anibal/status/2115608213059940689) | Opus 5.5 | [@anibal](https://x.com/anibal) | 2:58 | — |
 | [Agent-generated social media slideshows](https://x.com/_mattwelter/status/2112202863912861828) | Opus 5.5 | [@_mattwelter](https://x.com/_mattwelter) | 11:06 | — |
 | [Multi-model video production pipeline](https://x.com/KanaWorks_AI/status/2103836147277345052) | Opus 5.5 | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 0:15 | — |
-| [Livecoded song made with TidalCycles](https://x.com/surucudev/status/2103917032706101254) | Opus 5.5 | [@surucudev](https://x.com/surucudev) | 2:42 | — |
 | [AI influencer video via MCP](https://x.com/nakazakifam/status/2132292714079101351) | Opus 5.5 | [@nakazakifam](https://x.com/nakazakifam) | 0:15 | — |
+| [Livecoded song made with TidalCycles](https://x.com/surucudev/status/2103917032706101254) | Opus 5.5 | [@surucudev](https://x.com/surucudev) | 2:42 | — |
 | [Full video edit performed by Claude](https://x.com/robinebers/status/2110362823973101716) | Opus 5.5 | [@robinebers](https://x.com/robinebers) | 14:15 | — |
 | [AI-directed cinematic in a game engine](https://x.com/sameerpallav/status/2103586713801257017) | Opus 5.5 | [@sameerpallav](https://x.com/sameerpallav) | 3:58 | — |
 | [One-click 3D animated short](https://x.com/whothefukboris/status/2126310824922710094) | Opus 5.5 | [@whothefukboris](https://x.com/whothefukboris) | 0:55 | — |
@@ -186,39 +186,39 @@
 | [Natural-sounding AI video with TTS voice](https://x.com/unikoukokun/status/2103725637466984759) | Opus 5.5 | [@unikoukokun](https://x.com/unikoukokun) | 2:32 | — |
 | [Fully AI-produced song and music video](https://x.com/Awed_Urshy/status/2102757113227624920) | Opus 5.5 | [@Awed_Urshy](https://x.com/Awed_Urshy) | 2:21 | — |
 | [Vectorize raster illustration to Illustrator file](https://x.com/higgsfield_ai/status/2103519324531298783) | Opus 5.5 | [@higgsfield_ai](https://x.com/higgsfield_ai) | 0:09 | — |
+| [The Little Prince browser 3D game](https://x.com/rewind02/status/2112125144508277165) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:51 | — |
 | [Beat-synced video edit](https://x.com/aimikoda/status/2114356633849516157) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:59 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2114356633849516157) |
 | [AI-edited documentary](https://x.com/slashui/status/2113441111742062604) | Opus 5.5 | [@slashui](https://x.com/slashui) | 6:10 | — |
-| [The Little Prince browser 3D game](https://x.com/rewind02/status/2112125144508277165) | Opus 5.5 | [@rewind02](https://x.com/rewind02) | 0:51 | — |
-| [Auto-annotated baseball broadcast clip](https://x.com/SamEhrlich/status/2105756189934141646) | Opus 5.5 | [@SamEhrlich](https://x.com/SamEhrlich) | 0:07 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105756189934141646) |
 | [AI Music Video with Automated Production](https://x.com/maxescu/status/2106395987996536913) | Opus 5.5 | [@maxescu](https://x.com/maxescu) | 3:20 | — |
+| [Auto-annotated baseball broadcast clip](https://x.com/SamEhrlich/status/2105756189934141646) | Opus 5.5 | [@SamEhrlich](https://x.com/SamEhrlich) | 0:07 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2105756189934141646) |
 | [Lyric music video built with Opus 5.5 and EffectCraft](https://x.com/wtry1102/status/2107744155007062101) | Opus 5.5 | [@wtry1102](https://x.com/wtry1102) | 1:51 | — |
 | [Video combining Opus 5.5 visuals and TTS voice](https://x.com/lucky_note_lab/status/2103630446202667376) | Opus 5.5 | [@lucky_note_lab](https://x.com/lucky_note_lab) | 1:41 | — |
 | [Music video made with Suno MCP](https://x.com/Ayu_AI_0912/status/2117930777413603598) | Opus 5.5 | [@Ayu_AI_0912](https://x.com/Ayu_AI_0912) | 1:13 | — |
-| [Short form video fully edited by AI](https://x.com/mehulmpt/status/2103639263271367140) | Opus 5.5 | [@mehulmpt](https://x.com/mehulmpt) | 0:49 | — |
 | [AI-assisted video editing demo](https://x.com/shraddhaha/status/2103552356495597990) | Opus 5.5 | [@shraddhaha](https://x.com/shraddhaha) | 0:30 | — |
+| [Short form video fully edited by AI](https://x.com/mehulmpt/status/2103639263271367140) | Opus 5.5 | [@mehulmpt](https://x.com/mehulmpt) | 0:49 | — |
 | [Code-generated music video](https://x.com/kloss_xyz/status/2112006151885705553) | Opus 5.5 | [@kloss_xyz](https://x.com/kloss_xyz) | 2:16 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112006151885705553) |
 | [Agent-driven video edit with custom SFX skill](https://x.com/stxrmye/status/2110190072628642204) | Opus 5.5 | [@stxrmye](https://x.com/stxrmye) | 0:31 | — |
+| [Laser lighting rig with real GDTF fixtures](https://x.com/cerspense/status/2127801555198087199) | Opus 5.5 | [@cerspense](https://x.com/cerspense) | 1:48 | — |
 | [Automated three-minute AI news explainer video](https://x.com/old_pgmrs_will/status/2108908117874635170) | Opus 5.5 | [@old_pgmrs_will](https://x.com/old_pgmrs_will) | 2:53 | — |
 | [Excel stop-motion animation with Blender](https://x.com/aicreataro/status/2109892378383540394) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 1:01 | — |
-| [Laser lighting rig with real GDTF fixtures](https://x.com/cerspense/status/2127801555198087199) | Opus 5.5 | [@cerspense](https://x.com/cerspense) | 1:48 | — |
 | [Fully edited talking-head reel with b-roll](https://x.com/rpnickson/status/2113727289355554829) | Opus 5.5 | [@rpnickson](https://x.com/rpnickson) | 1:54 | — |
 | [Archival-style bilingual speech video](https://x.com/huangyun_122/status/2114417230792491070) | Opus 5.5 | [@huangyun_122](https://x.com/huangyun_122) | 1:32 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2114417230792491070) |
+| [Video editing workflow via MCP](https://x.com/eback_4u/status/2134266848669786131) | Opus 5.5 | [@eback_4u](https://x.com/eback_4u) | 0:29 | — |
 | [AI video editing from raw footage](https://x.com/lewangx/status/2103523508957446423) | Opus 5.5 | [@lewangx](https://x.com/lewangx) | 0:42 | — |
 | [Sofia travel mini-vlog edit](https://x.com/yulikay/status/2123499388605808890) | Opus 5.5 | [@yulikay](https://x.com/yulikay) | 0:36 | — |
 | [Custom video editor app built with AI](https://x.com/SoyMrBro/status/2103135398226735139) | Opus 5.5 | [@SoyMrBro](https://x.com/SoyMrBro) | 0:31 | — |
-| [Touhou-style music composition](https://x.com/arm1st1ce/status/2129366438200651814) | Opus 5.5 | [@arm1st1ce](https://x.com/arm1st1ce) | 1:39 | — |
 | [HappyWan character short with synced AI voice](https://x.com/seiiiiiiiiiiru/status/2130090319459016714) | Opus 5.5 | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) | 0:45 | — |
-| [Video editing workflow via MCP](https://x.com/eback_4u/status/2134266848669786131) | Opus 5.5 | [@eback_4u](https://x.com/eback_4u) | 0:29 | — |
+| [Touhou-style music composition](https://x.com/arm1st1ce/status/2129366438200651814) | Opus 5.5 | [@arm1st1ce](https://x.com/arm1st1ce) | 1:39 | — |
 | [Chinese diner cooking clip edited as comic book pages](https://x.com/aicreataro/status/2113252901405819014) | Opus 5.5 | [@aicreataro](https://x.com/aicreataro) | 0:30 | — |
 | [28-second short film](https://x.com/N01ennn/status/2112882581809025189) | Opus 5.5 | [@N01ennn](https://x.com/N01ennn) | 0:37 | — |
 | [GTA 5 to GTA 6 transition edit](https://x.com/Aygramm_/status/2125665054368702531) | Opus 5.5 | [@Aygramm_](https://x.com/Aygramm_) | 0:31 | — |
 | [Character animation set](https://x.com/theparuchh/status/2121644728886173704) | Opus 5.5 | [@theparuchh](https://x.com/theparuchh) | 0:51 | — |
 | [Making-of video for Carla Botcoin music video](https://x.com/WalkerAmerica/status/2110825075729727875) | Opus 5.5 | [@WalkerAmerica](https://x.com/WalkerAmerica) | 1:01 | — |
-| [Common video editing effects showcase](https://x.com/liu8in/status/2111678979413598560) | Opus 5.5 | [@liu8in](https://x.com/liu8in) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111678979413598560) |
 | [Neon glitch video treatment](https://x.com/aimikoda/status/2113344709682663503) | Opus 5.5 | [@aimikoda](https://x.com/aimikoda) | 0:07 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2113344709682663503) |
+| [Common video editing effects showcase](https://x.com/liu8in/status/2111678979413598560) | Opus 5.5 | [@liu8in](https://x.com/liu8in) | 0:17 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2111678979413598560) |
 | [PCB design pipeline demo](https://x.com/VectorCrossProd/status/2109610532365857198) | Opus 5.5 | [@VectorCrossProd](https://x.com/VectorCrossProd) | 1:00 | — |
-| [Article-to-video generation for social posting](https://x.com/affnom_y/status/2103722878697083380) | Opus 5.5 | [@affnom_y](https://x.com/affnom_y) | 0:26 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103722878697083380) |
 | [Full 3D VTuber live music video](https://x.com/LidaMidorin/status/2118159125398061237) | Opus 5.5 | [@LidaMidorin](https://x.com/LidaMidorin) | 0:49 | — |
+| [Article-to-video generation for social posting](https://x.com/affnom_y/status/2103722878697083380) | Opus 5.5 | [@affnom_y](https://x.com/affnom_y) | 0:26 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103722878697083380) |
 | [Continuous tracking shot with 3D blocking](https://x.com/Kiber_Alla/status/2123196686839197817) | Opus 5.5 | [@Kiber_Alla](https://x.com/Kiber_Alla) | 0:30 | — |
 | [Physics-modeled traditional Japanese instruments](https://x.com/BaronPotato/status/2129646180049338529) | Opus 5.5 | [@BaronPotato](https://x.com/BaronPotato) | 1:35 | — |
 | [Cinematic character video produced from an Android phone](https://x.com/bozzxyz/status/2113170819635609957) | Opus 5.5 | [@bozzxyz](https://x.com/bozzxyz) | 0:33 | — |
