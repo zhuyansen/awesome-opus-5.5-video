@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-28T10:56:13.205Z",
- "updated_at": "2026-12-28T10:56:13.205Z",
+ "stats_checked_at": "2026-12-29T01:17:27.791Z",
+ "updated_at": "2026-12-29T01:17:27.791Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -79343,6 +79343,40 @@
     "length": 2919,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112240323560645092"
    },
+   "resources": []
+  },
+  {
+   "id": "2137253245093613873",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "AI 制作原创短片",
+    "en": "AI-generated original short film"
+   },
+   "creator": {
+    "handle": "epppyyy",
+    "name": "eppy"
+   },
+   "original_post_url": "https://x.com/epppyyy/status/2137253245093613873",
+   "posted_at": "2026-12-27T18:24:16.000Z",
+   "language": "en",
+   "duration_seconds": 114,
+   "views": 14959,
+   "likes": 461,
+   "bookmarks": 69,
+   "views_checked_at": "2026-12-29T01:17:27.791Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137253168916627456/img/40aMAzzwuaxjmQxO.jpg",
+   "tools_reported": [
+    "Flux 3 Max",
+    "GPT Image",
+    "Tripo",
+    "Blender",
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {

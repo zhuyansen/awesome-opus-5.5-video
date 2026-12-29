@@ -1,6 +1,6 @@
 # Characters & stories
 
-299 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+300 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -232,6 +232,7 @@
 | [Girl and robot forest animation](https://x.com/ChrisGPT/status/2119140493091094672) | Opus 5.5 / Fable 5.5 (preview) | [@ChrisGPT](https://x.com/ChrisGPT) | 1:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2119140493091094672) |
 | [Clockwork bird short film](https://x.com/camperaigg/status/2117666378174050352) | Fable 5.5 (preview) | [@camperaigg](https://x.com/camperaigg) | 1:00 | — |
 | [Cinematic 2D storyboard short film "Rain Station"](https://x.com/zhu185178/status/2103757767727255661) | Opus 5.5 | [@zhu185178](https://x.com/zhu185178) | 0:30 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103757767727255661) |
+| [AI-generated original short film](https://x.com/epppyyy/status/2137253245093613873) | Opus 5.5 | [@epppyyy](https://x.com/epppyyy) | 1:54 | — |
 | [Strait of Hormuz debate animation](https://x.com/chetaslua/status/2106060047805792415) | Fable 5.5 (preview) | [@chetaslua](https://x.com/chetaslua) | 1:04 | — |
 | [Halloween trick-or-treat animated video](https://x.com/alexgreensh/status/2110404428691808308) | Opus 5.5 | [@alexgreensh](https://x.com/alexgreensh) | 1:12 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2110404428691808308) |
 | [Short story video remade from a reference](https://x.com/ugogofx/status/2117951332447359380) | Opus 5.5 | [@ugogofx](https://x.com/ugogofx) | 0:45 | — |
