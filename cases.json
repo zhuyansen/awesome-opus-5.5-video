@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-29T01:17:27.791Z",
- "updated_at": "2026-12-29T01:17:27.791Z",
+ "stats_checked_at": "2026-12-30T01:17:24.778Z",
+ "updated_at": "2026-12-30T01:17:24.778Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -3209,6 +3209,34 @@
     "length": 71,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102737776219168939"
    },
+   "resources": []
+  },
+  {
+   "id": "2137389200316268967",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "160片金属砖互动机械墙",
+    "en": "Interactive 160-tile motorized metal wall"
+   },
+   "creator": {
+    "handle": "sohailathon",
+    "name": "sohail"
+   },
+   "original_post_url": "https://x.com/sohailathon/status/2137389200316268967",
+   "posted_at": "2026-12-28T03:24:30.000Z",
+   "language": "en",
+   "duration_seconds": 34,
+   "views": 568520,
+   "likes": 6257,
+   "bookmarks": 3778,
+   "views_checked_at": "2026-12-30T01:17:24.778Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137388958313259008/img/EB1dkgRKLY2JM9Hp.jpg",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -22748,6 +22776,36 @@
    "resources": []
   },
   {
+   "id": "2137700694245388434",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "product",
+   "title": {
+    "zh": "古罗马风格个人追踪超级应用",
+    "en": "Roman-themed personal tracking super app"
+   },
+   "creator": {
+    "handle": "rahulb_co",
+    "name": "Rahul Bhardwaj"
+   },
+   "original_post_url": "https://x.com/rahulb_co/status/2137700694245388434",
+   "posted_at": "2026-12-29T00:02:16.000Z",
+   "language": "en",
+   "duration_seconds": 33,
+   "views": 90509,
+   "likes": 380,
+   "bookmarks": 634,
+   "views_checked_at": "2026-12-30T01:17:24.778Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137662105616855040/img/8TlNPLCos4bmAIGe.jpg",
+   "tools_reported": [
+    "Seedance"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2103036199774585026",
    "models": [
     "opus-5.5"
@@ -33139,6 +33197,36 @@
    "resources": []
   },
   {
+   "id": "2137676421413654920",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "production",
+   "title": {
+    "zh": "Akool MCP 自动生成视频",
+    "en": "Automated video generated via Akool MCP"
+   },
+   "creator": {
+    "handle": "AkoolInc",
+    "name": "Akool Inc"
+   },
+   "original_post_url": "https://x.com/AkoolInc/status/2137676421413654920",
+   "posted_at": "2026-12-28T22:25:49.000Z",
+   "language": "en",
+   "duration_seconds": 56,
+   "views": 59639,
+   "likes": 571,
+   "bookmarks": 26,
+   "views_checked_at": "2026-12-30T01:17:24.778Z",
+   "thumbnail_url": "https://pbs.twimg.com/media/HaqNYEqXsAA6kIV.jpg",
+   "tools_reported": [
+    "Akool MCP"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2125548561890771349",
    "models": [
     "opus-5.5"
@@ -37283,6 +37371,36 @@
     "length": 36,
     "page_url": "https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102552313134973187"
    },
+   "resources": []
+  },
+  {
+   "id": "2137580937458090493",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "由手绘草图生成的庭院住宅3D模型",
+    "en": "Courtyard house built in 3D from a pen sketch"
+   },
+   "creator": {
+    "handle": "Rovex404",
+    "name": "Rovex"
+   },
+   "original_post_url": "https://x.com/Rovex404/status/2137580937458090493",
+   "posted_at": "2026-12-28T16:06:24.000Z",
+   "language": "en",
+   "duration_seconds": 29,
+   "views": 51666,
+   "likes": 430,
+   "bookmarks": 832,
+   "views_checked_at": "2026-12-30T01:17:24.778Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137580714207932416/img/bqnQufqfPL6k3YoB.jpg",
+   "tools_reported": [
+    "Blender"
+   ],
+   "reference_assets": true,
+   "prompt": null,
    "resources": []
   },
   {
@@ -77040,6 +77158,40 @@
     "Fable"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2137410313087541465",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "stories",
+   "title": {
+    "zh": "AI制作3D动漫打斗场景",
+    "en": "AI-generated 3D anime fight scene"
+   },
+   "creator": {
+    "handle": "ulqion",
+    "name": "ulqi"
+   },
+   "original_post_url": "https://x.com/ulqion/status/2137410313087541465",
+   "posted_at": "2026-12-28T04:48:24.000Z",
+   "language": "en",
+   "duration_seconds": 85,
+   "views": 16006,
+   "likes": 335,
+   "bookmarks": 51,
+   "views_checked_at": "2026-12-30T01:17:24.778Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137410126474547200/img/babAHhO-DefE5ome.jpg",
+   "tools_reported": [
+    "Flux 3 Max",
+    "GPT Image",
+    "Tripo",
+    "Blender",
+    "Three.js"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },

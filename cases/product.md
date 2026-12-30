@@ -1,6 +1,6 @@
 # Product demos & ads
 
-302 works, 53 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+303 works, 53 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -74,6 +74,7 @@
 | [DocJev product teaser video](https://x.com/jerryjliu0/status/2102479924032577686) | Opus 5.5 | [@jerryjliu0](https://x.com/jerryjliu0) | 0:31 | — |
 | [Epic 3D game trailer](https://x.com/Saccc_c/status/2109630088782463077) | Opus 5.5 | [@Saccc_c](https://x.com/Saccc_c) | 0:33 | — |
 | [Mac app onboarding flow demo](https://x.com/dhruvalgolakiya/status/2102719130726285784) | Opus 5.5 | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) | 0:13 | — |
+| [Roman-themed personal tracking super app](https://x.com/rahulb_co/status/2137700694245388434) | Opus 5.5 | [@rahulb_co](https://x.com/rahulb_co) | 0:33 | — |
 | [Coded promotional film](https://x.com/GaoYipeng/status/2117045423378665704) | Opus 5.5 | [@GaoYipeng](https://x.com/GaoYipeng) | 0:30 | — |
 | [Escape-room game intro video](https://x.com/moya_vc/status/2103681038862147977) | Opus 5.5 | [@moya_vc](https://x.com/moya_vc) | 1:41 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2103681038862147977) |
 | [Subscription management app design](https://x.com/amine_prcs/status/2114678483213234526) | Opus 5.5 | [@amine_prcs](https://x.com/amine_prcs) | 0:46 | — |

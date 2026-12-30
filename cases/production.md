@@ -1,6 +1,6 @@
 # Music, editing & production
 
-225 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+226 works, 32 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -61,6 +61,7 @@
 | [AI ad video with voice and AE editing pipeline](https://x.com/seiiiiiiiiiiru/status/2103227982592831846) | Opus 5.5 | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) | 0:29 | — |
 | [Browser tape ambient drone machine](https://x.com/parhelion318/status/2120212304809918827) | Opus 5.5 | [@parhelion318](https://x.com/parhelion318) | 0:44 | — |
 | [Cyprus travel mini-vlog video edit](https://x.com/yulikay/status/2124144919287840954) | Opus 5.5 | [@yulikay](https://x.com/yulikay) | 0:59 | — |
+| [Automated video generated via Akool MCP](https://x.com/AkoolInc/status/2137676421413654920) | Opus 5.5 | [@AkoolInc](https://x.com/AkoolInc) | 0:56 | — |
 | [Bass music generated with code](https://x.com/aj_dev_smith/status/2102504509637587339) | Opus 5.5 | [@aj_dev_smith](https://x.com/aj_dev_smith) | 2:00 | [Brief](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102504509637587339) |
 | [AI-edited launch video from raw takes](https://x.com/gregpr07/status/2102984873351037161) | Opus 5.5 | [@gregpr07](https://x.com/gregpr07) | 0:18 | — |
 | [AI-composed electronic music video](https://x.com/leodavincs3/status/2103777099941060913) | Opus 5.5 | [@leodavincs3](https://x.com/leodavincs3) | 2:32 | — |

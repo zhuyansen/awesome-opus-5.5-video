@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-605 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+607 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@
 | [Procedural endless city running in browser](https://x.com/RyanSael/status/2108203997480063196) | Opus 5.5 | [@RyanSael](https://x.com/RyanSael) | 0:53 | — |
 | [Jelly watermelon slicing simulation](https://x.com/vib3coded/status/2104285370951012504) | Opus 5.5 | [@vib3coded](https://x.com/vib3coded) | 0:18 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2104285370951012504) |
 | [Tropical water simulation in virtual world](https://x.com/Data01/status/2104406657216237990) | Opus 5.5 | [@Data01](https://x.com/Data01) | 0:21 | — |
+| [Interactive 160-tile motorized metal wall](https://x.com/sohailathon/status/2137389200316268967) | Opus 5.5 | [@sohailathon](https://x.com/sohailathon) | 0:34 | — |
 | [Residential MEP routing simulation](https://x.com/Solvaix/status/2122759994672120184) | Opus 5.5 | [@Solvaix](https://x.com/Solvaix) | 0:28 | — |
 | [Garden scene rebuilt in Blender](https://x.com/gokayfem/status/2114314785575604491) | Opus 5.5 | [@gokayfem](https://x.com/gokayfem) | 1:00 | — |
 | [Playable boat scene through Japanese landscapes](https://x.com/MengTo/status/2102760783344189761) | Opus 5.5 | [@MengTo](https://x.com/MengTo) | 1:00 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2102760783344189761) |
@@ -201,6 +202,7 @@
 | [Procedural cheetah built in Three.js](https://x.com/majidmanzarpour/status/2103866429741400535) | Opus 5.5 | [@majidmanzarpour](https://x.com/majidmanzarpour) | 0:50 | — |
 | [Walkable 3D world from one image](https://x.com/lucianlamp/status/2118689081475703236) | Opus 5.5 | [@lucianlamp](https://x.com/lucianlamp) | 0:42 | — |
 | [Tenjin underground mall 3D walkthrough](https://x.com/soh__y/status/2105264440413405488) | Opus 5.5 | [@soh__y](https://x.com/soh__y) | 0:29 | — |
+| [Courtyard house built in 3D from a pen sketch](https://x.com/Rovex404/status/2137580937458090493) | Opus 5.5 | [@Rovex404](https://x.com/Rovex404) | 0:29 | — |
 | [Rigged character walk cycle from reference video](https://x.com/IsekaiBardGuild/status/2109401850655182861) | Opus 5.5 | [@IsekaiBardGuild](https://x.com/IsekaiBardGuild) | 0:16 | — |
 | [Simulated laundry folding task in MuJoCo](https://x.com/VectorWang2/status/2109844687720697994) | Opus 5.5 | [@VectorWang2](https://x.com/VectorWang2) | 0:30 | — |
 | [Detachable 3D robot octopus animation](https://x.com/NicoGarcia_IA/status/2126300067372077073) | Opus 5.5 | [@NicoGarcia_IA](https://x.com/NicoGarcia_IA) | 0:25 | — |

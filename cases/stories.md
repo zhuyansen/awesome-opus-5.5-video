@@ -1,6 +1,6 @@
 # Characters & stories
 
-300 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+301 works, 66 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -225,6 +225,7 @@
 | [Anime character animation drawn in JavaScript](https://x.com/doerstokyo342/status/2105794894383968649) | Opus 5.5 | [@doerstokyo342](https://x.com/doerstokyo342) | 0:30 | — |
 | [AI travel journal animation](https://x.com/arni0x9053/status/2103143902723096848) | Opus 5.5 | [@arni0x9053](https://x.com/arni0x9053) | 1:34 | — |
 | [Low-poly car fries-sharing skit](https://x.com/Classifiedv4/status/2117660101322698868) | Opus 5.5 | [@Classifiedv4](https://x.com/Classifiedv4) | 0:30 | — |
+| [AI-generated 3D anime fight scene](https://x.com/ulqion/status/2137410313087541465) | Opus 5.5 | [@ulqion](https://x.com/ulqion) | 1:25 | — |
 | [War Is the World short film](https://x.com/papadupapadu/status/2121701481204326632) | Opus 5.5 | [@papadupapadu](https://x.com/papadupapadu) | 1:40 | — |
 | [Human-centered documentary on the US-Iran war](https://x.com/sarpstar/status/2112592903809683527) | Opus 5.5 | [@sarpstar](https://x.com/sarpstar) | 9:52 | — |
 | [Ryu Street Fighter animation in Roblox Studio](https://x.com/JohnKlerAI/status/2127888722372784405) | Sonnet 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:12 | — |

@@ -1,6 +1,6 @@
 # 角色故事
 
-共 300 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 301 个作品，其中 66 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -225,6 +225,7 @@
 | [用JavaScript绘制的动画角色演出](https://x.com/doerstokyo342/status/2105794894383968649) | Opus 5.5 | [@doerstokyo342](https://x.com/doerstokyo342) | 0:30 | — |
 | [AI旅行日志动画](https://x.com/arni0x9053/status/2103143902723096848) | Opus 5.5 | [@arni0x9053](https://x.com/arni0x9053) | 1:34 | — |
 | [低多边形汽车分薯条短剧](https://x.com/Classifiedv4/status/2117660101322698868) | Opus 5.5 | [@Classifiedv4](https://x.com/Classifiedv4) | 0:30 | — |
+| [AI制作3D动漫打斗场景](https://x.com/ulqion/status/2137410313087541465) | Opus 5.5 | [@ulqion](https://x.com/ulqion) | 1:25 | — |
 | [《战争即世界》短片](https://x.com/papadupapadu/status/2121701481204326632) | Opus 5.5 | [@papadupapadu](https://x.com/papadupapadu) | 1:40 | — |
 | [以人为本的美伊战争纪录片](https://x.com/sarpstar/status/2112592903809683527) | Opus 5.5 | [@sarpstar](https://x.com/sarpstar) | 9:52 | — |
 | [Roblox Studio还原街头霸王隆动作](https://x.com/JohnKlerAI/status/2127888722372784405) | Sonnet 5.5 | [@JohnKlerAI](https://x.com/JohnKlerAI) | 0:12 | — |
