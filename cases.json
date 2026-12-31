@@ -3,8 +3,8 @@
  "model": "Claude 5.5 (Opus 5.5 · Sonnet 5.5 · Haiku 5.5 · Fable 5.5)",
  "inclusion_rule": "Original post by the creator, native video attached, >= 5000 views on that post, creator states it was made with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.5 (Fable 5.5 is in limited preview, not yet announced). Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-30T01:17:24.778Z",
- "updated_at": "2026-12-30T01:17:24.778Z",
+ "stats_checked_at": "2026-12-31T01:17:22.733Z",
+ "updated_at": "2026-12-31T01:17:22.733Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -29852,6 +29852,40 @@
    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110146934837235712/img/3zYdylleJG_NRARR.jpg",
    "tools_reported": [
     "Gemini 4 Argon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2137780736296190385",
+   "models": [
+    "opus-5.5"
+   ],
+   "category": "art3d",
+   "title": {
+    "zh": "AI制作的3D摔跤比赛动画",
+    "en": "3D wrestling match animation"
+   },
+   "creator": {
+    "handle": "imnotamark",
+    "name": "00000🇵🇸🇸🇩🇨🇩"
+   },
+   "original_post_url": "https://x.com/imnotamark/status/2137780736296190385",
+   "posted_at": "2026-12-29T05:20:20.000Z",
+   "language": "en",
+   "duration_seconds": 255,
+   "views": 67524,
+   "likes": 289,
+   "bookmarks": 83,
+   "views_checked_at": "2026-12-31T01:17:22.733Z",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135366754687766528/img/8F-oMQTYW6a14BHP.jpg",
+   "tools_reported": [
+    "Flux 3 Max",
+    "GPT Image",
+    "Tripo",
+    "Blender",
+    "Three.js"
    ],
    "reference_assets": false,
    "prompt": null,

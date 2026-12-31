@@ -1,6 +1,6 @@
 # 3D worlds & simulations
 
-607 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
+608 works, 120 with a prompt. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Model | Creator | Length | Prompt |
 |---|---|---|---|---|
@@ -155,6 +155,7 @@
 | [Interactive 3D house build visualization](https://x.com/techartist_/status/2105350783416021472) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:37 | — |
 | [Spider-Man cinematic scene built in code](https://x.com/Mr_Salio/status/2111590674961154433) | Opus 5.5 / Fable 5.5 (preview) | [@Mr_Salio](https://x.com/Mr_Salio) | 1:02 | — |
 | [Alpine lake scene built in code](https://x.com/LexnLin/status/2112560562609803311) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 1:00 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2112560562609803311) |
+| [3D wrestling match animation](https://x.com/imnotamark/status/2137780736296190385) | Opus 5.5 | [@imnotamark](https://x.com/imnotamark) | 4:15 | — |
 | [Walkable 3D Japanese house from floor plan](https://x.com/0x_elaro/status/2125683940803719343) | Opus 5.5 | [@0x_elaro](https://x.com/0x_elaro) | 0:24 | — |
 | [Browser-based 3D scene](https://x.com/KhalidDevLog/status/2106957256247902272) | Opus 5.5 | [@KhalidDevLog](https://x.com/KhalidDevLog) | 1:28 | — |
 | [Rigged and animated 3D forest boss](https://x.com/0xKense1/status/2129946540277928051) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:16 | [Full prompt](https://jasonzhu.ai/en/prompts/claude-opus-5-5/2129946540277928051) |

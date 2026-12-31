@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 607 个作品，其中 120 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 608 个作品，其中 120 个附提示词。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 模型 | 创作者 | 时长 | 提示词 |
 |---|---|---|---|---|
@@ -155,6 +155,7 @@
 | [交互式3D房屋建造可视化](https://x.com/techartist_/status/2105350783416021472) | Opus 5.5 | [@techartist_](https://x.com/techartist_) | 0:37 | — |
 | [纯代码构建的蜘蛛侠电影场景](https://x.com/Mr_Salio/status/2111590674961154433) | Opus 5.5 / Fable 5.5 (preview) | [@Mr_Salio](https://x.com/Mr_Salio) | 1:02 | — |
 | [纯代码生成的高山湖泊场景](https://x.com/LexnLin/status/2112560562609803311) | Opus 5.5 | [@LexnLin](https://x.com/LexnLin) | 1:00 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2112560562609803311) |
+| [AI制作的3D摔跤比赛动画](https://x.com/imnotamark/status/2137780736296190385) | Opus 5.5 | [@imnotamark](https://x.com/imnotamark) | 4:15 | — |
 | [手绘平面图生成可漫游日式房屋3D模型](https://x.com/0x_elaro/status/2125683940803719343) | Opus 5.5 | [@0x_elaro](https://x.com/0x_elaro) | 0:24 | — |
 | [浏览器三维场景](https://x.com/KhalidDevLog/status/2106957256247902272) | Opus 5.5 | [@KhalidDevLog](https://x.com/KhalidDevLog) | 1:28 | — |
 | [森林巨怪3D游戏Boss建模与绑定](https://x.com/0xKense1/status/2129946540277928051) | Opus 5.5 | [@0xKense1](https://x.com/0xKense1) | 0:16 | [完整提示词](https://jasonzhu.ai/zh/prompts/claude-opus-5-5/2129946540277928051) |
